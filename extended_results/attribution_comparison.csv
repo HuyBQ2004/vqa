@@ -1,0 +1,103 @@
+sample_idx,img_name,method,zero_map,coverage_top1,coverage_top5,random_top1
+14,xmlab125/source.jpg,Input x Gradient,False,0.0,0.0,0.002869898
+14,xmlab125/source.jpg,Integrated Gradients,False,0.0,0.0,0.002869898
+28,xmlab138/source.jpg,Input x Gradient,False,0.4375,1.4375,0.18734056
+28,xmlab138/source.jpg,Integrated Gradients,False,0.4375,1.875,0.18734056
+44,xmlab157/source.jpg,Input x Gradient,False,0.0,0.0,0.08370536
+44,xmlab157/source.jpg,Integrated Gradients,False,0.0,0.0,0.08370536
+53,xmlab163/source.jpg,Input x Gradient,False,0.0,0.0625,0.15632972
+53,xmlab163/source.jpg,Integrated Gradients,False,0.0,0.375,0.15632972
+62,xmlab168/source.jpg,Input x Gradient,False,0.0,0.0,0.0015943878
+62,xmlab168/source.jpg,Integrated Gradients,False,0.0,0.0,0.0015943878
+70,xmlab176/source.jpg,Input x Gradient,False,0.0,0.984375,0.20344388
+70,xmlab176/source.jpg,Integrated Gradients,False,0.5625,1.125,0.20344388
+78,xmlab192/source.jpg,Input x Gradient,False,0.0,0.0,0.06887755
+78,xmlab192/source.jpg,Integrated Gradients,False,0.0,0.76171875,0.06887755
+87,xmlab197/source.jpg,Input x Gradient,False,0.0,0.0,0.037308674
+87,xmlab197/source.jpg,Integrated Gradients,False,0.0,0.0,0.037308674
+96,xmlab198/source.jpg,Input x Gradient,False,0.0,0.0546875,0.049744897
+96,xmlab198/source.jpg,Integrated Gradients,False,0.0,0.0,0.049744897
+103,xmlab216/source.jpg,Input x Gradient,False,0.0,0.1953125,0.18702169
+103,xmlab216/source.jpg,Integrated Gradients,False,0.0,2.0,0.18702169
+117,xmlab217/source.jpg,Input x Gradient,False,0.0,0.0,0.20280612
+117,xmlab217/source.jpg,Integrated Gradients,False,0.0,0.0,0.20280612
+179,xmlab261/source.jpg,Input x Gradient,False,0.0,0.0,0.09247449
+179,xmlab261/source.jpg,Integrated Gradients,False,0.0,0.0,0.09247449
+185,xmlab261/source.jpg,Input x Gradient,False,0.0,0.0,0.00095663266
+185,xmlab261/source.jpg,Integrated Gradients,False,0.0,0.0,0.00095663266
+207,xmlab288/source.jpg,Input x Gradient,False,0.0,0.0,0.094866075
+207,xmlab288/source.jpg,Integrated Gradients,False,0.0,0.0,0.094866075
+221,xmlab289/source.jpg,Input x Gradient,False,0.0,0.0,0.23118623
+221,xmlab289/source.jpg,Integrated Gradients,False,0.0,0.09765625,0.23118623
+227,xmlab289/source.jpg,Input x Gradient,False,0.0,0.0,0.005500638
+227,xmlab289/source.jpg,Integrated Gradients,False,0.0,0.0,0.005500638
+232,xmlab289/source.jpg,Input x Gradient,False,0.0,0.0,0.23118623
+232,xmlab289/source.jpg,Integrated Gradients,False,0.0,0.09765625,0.23118623
+245,xmlab306/source.jpg,Input x Gradient,False,0.109375,2.109375,0.18080357
+245,xmlab306/source.jpg,Integrated Gradients,False,0.0,0.359375,0.18080357
+370,xmlab368/source.jpg,Input x Gradient,False,0.0,1.75,0.21524234
+370,xmlab368/source.jpg,Integrated Gradients,False,0.0,1.75,0.21524234
+371,xmlab368/source.jpg,Input x Gradient,False,0.0,1.75,0.21524234
+371,xmlab368/source.jpg,Integrated Gradients,False,0.0,2.125,0.21524234
+474,xmlab422/source.jpg,Input x Gradient,False,0.0,0.0,0.0007174745
+474,xmlab422/source.jpg,Integrated Gradients,False,0.0,0.0,0.0007174745
+475,xmlab422/source.jpg,Input x Gradient,False,0.0,0.0,0.0064572706
+475,xmlab422/source.jpg,Integrated Gradients,False,0.0,0.0,0.0064572706
+481,xmlab422/source.jpg,Input x Gradient,False,0.0,0.0,0.0064572706
+481,xmlab422/source.jpg,Integrated Gradients,False,0.0,0.0,0.0064572706
+493,xmlab431/source.jpg,Input x Gradient,False,0.0,0.0,0.0007971939
+493,xmlab431/source.jpg,Integrated Gradients,False,0.0,0.0,0.0007971939
+502,xmlab480/source.jpg,Input x Gradient,False,0.0,0.0,0.03898278
+502,xmlab480/source.jpg,Integrated Gradients,False,0.0,0.0,0.03898278
+555,xmlab533/source.jpg,Input x Gradient,False,0.0,0.0,0.0064572706
+555,xmlab533/source.jpg,Integrated Gradients,False,0.0,0.0,0.0064572706
+565,xmlab537/source.jpg,Input x Gradient,False,0.0,0.0,0.00095663266
+565,xmlab537/source.jpg,Integrated Gradients,False,0.0,0.046875,0.00095663266
+566,xmlab537/source.jpg,Input x Gradient,False,0.0,0.0,0.00095663266
+566,xmlab537/source.jpg,Integrated Gradients,False,0.0,0.046875,0.00095663266
+575,xmlab54/source.jpg,Input x Gradient,False,0.0,0.0,0.04910714
+575,xmlab54/source.jpg,Integrated Gradients,False,0.0,0.0,0.04910714
+635,xmlab632/source.jpg,Input x Gradient,False,0.0,0.0,0.05484694
+635,xmlab632/source.jpg,Integrated Gradients,False,0.0,1.4570312,0.05484694
+672,xmlab81/source.jpg,Input x Gradient,False,0.0,0.0,0.0012755102
+672,xmlab81/source.jpg,Integrated Gradients,False,0.0,0.0,0.0012755102
+683,xmlab87/source.jpg,Input x Gradient,False,0.0,0.0,0.0011957908
+683,xmlab87/source.jpg,Integrated Gradients,False,0.0,0.0,0.0011957908
+703,xmlab96/source.jpg,Input x Gradient,False,0.0,0.0,0.00390625
+703,xmlab96/source.jpg,Integrated Gradients,False,0.0,0.0,0.00390625
+709,xmlab229/source.jpg,Input x Gradient,False,0.0,0.0,0.050223213
+709,xmlab229/source.jpg,Integrated Gradients,False,0.0,0.0,0.050223213
+713,xmlab229/source.jpg,Input x Gradient,False,0.0,0.0,0.033163264
+713,xmlab229/source.jpg,Integrated Gradients,False,0.0,0.0,0.033163264
+763,xmlab258/source.jpg,Input x Gradient,False,0.0,0.05859375,0.018973215
+763,xmlab258/source.jpg,Integrated Gradients,False,0.0,0.0,0.018973215
+836,xmlab351/source.jpg,Input x Gradient,False,0.0,2.875,0.1796875
+836,xmlab351/source.jpg,Integrated Gradients,False,1.0,1.5625,0.1796875
+866,xmlab379/source.jpg,Input x Gradient,False,0.0,0.0,0.011479592
+866,xmlab379/source.jpg,Integrated Gradients,False,0.0,0.0,0.011479592
+899,xmlab426/source.jpg,Input x Gradient,False,0.0,0.0,0.0007174745
+899,xmlab426/source.jpg,Integrated Gradients,False,0.0,0.0,0.0007174745
+908,xmlab448/source.jpg,Input x Gradient,False,0.0,0.28125,0.047353316
+908,xmlab448/source.jpg,Integrated Gradients,False,0.0,0.28125,0.047353316
+916,xmlab482/source.jpg,Input x Gradient,False,0.0,0.0,0.095663264
+916,xmlab482/source.jpg,Integrated Gradients,False,0.0,0.0,0.095663264
+924,xmlab488/source.jpg,Input x Gradient,False,0.0,0.0,0.06935587
+924,xmlab488/source.jpg,Integrated Gradients,False,0.0,0.0,0.06935587
+953,xmlab613/source.jpg,Input x Gradient,False,0.0,0.0,0.038504463
+953,xmlab613/source.jpg,Integrated Gradients,False,0.0625,0.0625,0.038504463
+962,xmlab639/source.jpg,Input x Gradient,False,0.0,0.0,0.025510205
+962,xmlab639/source.jpg,Integrated Gradients,False,0.0,0.14453125,0.025510205
+980,xmlab103/source.jpg,Input x Gradient,False,0.0,0.0,0.0011957908
+980,xmlab103/source.jpg,Integrated Gradients,False,0.0,0.0,0.0011957908
+987,xmlab124/source.jpg,Input x Gradient,False,0.25,1.484375,0.17410715
+987,xmlab124/source.jpg,Integrated Gradients,False,0.0,0.484375,0.17410715
+995,xmlab148/source.jpg,Input x Gradient,False,0.0,0.75,0.15625
+995,xmlab148/source.jpg,Integrated Gradients,False,0.0,0.75,0.15625
+1001,xmlab160/source.jpg,Input x Gradient,False,0.0,0.0,0.004464286
+1001,xmlab160/source.jpg,Integrated Gradients,False,0.0,0.0,0.004464286
+1009,xmlab173/source.jpg,Input x Gradient,False,0.0,0.0,0.062181123
+1009,xmlab173/source.jpg,Integrated Gradients,False,0.0,0.0,0.062181123
+1016,xmlab224/source.jpg,Input x Gradient,False,0.0,0.0,0.2360491
+1016,xmlab224/source.jpg,Integrated Gradients,False,0.0,0.17578125,0.2360491
+1064,xmlab532/source.jpg,Input x Gradient,False,0.0,0.0,0.018973215
+1064,xmlab532/source.jpg,Integrated Gradients,False,0.0,0.0,0.018973215

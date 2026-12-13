@@ -1,0 +1,2 @@
+sample_idx,img_name,question_type,true_id,pred_id,correct,ce_confidence,target_fraction,kl_target,kl_control,delta_kl,target_pred_changed,control_pred_changed
+21,xmlab137/source.jpg,pathology_identification,-1,41,0,0.0761192291975021,0.0416932397959183,0.0035889749415218,5.079898983240128e-06,0.0035838950425386,0,0

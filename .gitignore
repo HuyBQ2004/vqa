@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+DATA/
+*.log
+*.aux
+*.out
