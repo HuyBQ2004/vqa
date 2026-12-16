@@ -1,0 +1,11 @@
+﻿3.14.7 (tags/v3.14.7:823f032, Aug  5 2026, 10:51:32) [MSC v.1944 64 bit (AMD64)]
+numpy==2.5.4
+scipy==1.18.1
+pandas==3.1.0
+scikit-learn==1.10.0
+torch==2.15.0
+torchvision==0.29.2
+Pillow==13.0.0
+python-docx==1.2.0
+transformers==5.27.1
+gguf==0.19.0

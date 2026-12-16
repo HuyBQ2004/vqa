@@ -1,6 +1,18 @@
 # Failure detection in medical VQA
 
-Reproduction package for *Assessing the Incremental Value of Visual Sensitivity for Failure Detection in Medical VQA*. The primary PathVQA test includes 6,109 questions on 858 images. Adding mean-color sensitivity to the joint uncertainty baseline changes correctness AUROC by +0.000125 (paired 95% image-bootstrap interval -0.000051 to +0.000300).
+Reproduction package for *When Does Visual Sensitivity Help Detect Errors in Medical Visual Question Answering?*. The primary PathVQA test includes 6,109 questions on 858 images. Adding mean-color sensitivity to the joint uncertainty baseline changes correctness AUROC by +0.000125 (paired 95% image-bootstrap interval -0.000051 to +0.000300).
+
+## Revision archive
+
+[Download the reproducibility package](https://github.com/HuyBQ2004/vqa/raw/main/MedVQA_reproducibility.zip) ? [SHA-256](MedVQA_reproducibility.zip.sha256) ? [Reanalysis instructions](major_revision/REANALYSIS.md)
+
+The ZIP preserves the original analysis snapshot, including checksums for 98 files. The repository also provides a standalone verification script below. For the new analyses, follow the reanalysis instructions either in the extracted archive or in this checkout.
+
+- [Question groups and feature ablations](major_revision/strata.csv), [correlations](major_revision/rho.csv) and [per-question scores](major_revision/audit_test.csv)
+- [Image shuffling](major_revision/shuffled.csv) and [control matching](major_revision/controls.csv)
+- [MedGemma and LLaVA-Med pilot](major_revision/pilot_scored.csv) on four SLAKE images with one repeated question. This is a generation check only. The [expert review form](major_revision/expert_form.csv) is unscored.
+
+The new analyses are exploratory. The primary protocol and original predictions remain unchanged. The archived VQA-RAD seeds are 2026, 2027 and 2028.
 
 ## Verify the primary result from saved predictions
 

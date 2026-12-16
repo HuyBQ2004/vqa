@@ -1,0 +1,10 @@
+image,question,answer,GRU,MedGemma,LLaVA,GRU_correct,MedGemma_correct,LLaVA_correct
+xmlab104/source.jpg,what diseases are included in the picture,lung cancer,liver cancer,lung cancer,"The image includes a variety of diseases, such as tuberculosis, sarcoidosis,",0,1,0
+xmlab108/source.jpg,what diseases are included in the picture,lung cancer,none,"pulmonary nodules
+lung cancer
+pneumonia
+bronchiectasis
+interstitial lung disease
+card","The image includes a variety of diseases, such as pulmonary tuberculosis, pulmon",0,0,0
+xmlab126/source.jpg,what diseases are included in the picture,atelectasis,infiltration,None visible.,"The picture includes a variety of diseases, such as tuberculosis, leprosy, and",0,0,0
+xmlab133/source.jpg,what diseases are included in the picture,pneumonia,nodule,The image shows a chest X-ray. The patient has a central venous catheter in place. There,"The picture includes a variety of diseases, such as tuberculosis, leprosy, and",0,0,0

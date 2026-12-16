@@ -1,0 +1,18 @@
+0.00.566.959 W load: control-looking token:    212 '</s>' was not control-type; this is probably a bug in the model. its type will be overridden
+0.03.019.437 I cmn          init: llama threadpool init, n_threads = 4
+0.04.576.000 I mtmd_cli_context: chat template example:
+<start_of_turn>user
+You are a helpful assistant
+
+Hello<end_of_turn>
+<start_of_turn>model
+Hi there<end_of_turn>
+<start_of_turn>user
+How are you?<end_of_turn>
+<start_of_turn>model
+
+0.04.576.005 I main: loading model: cpumedgemma-1.5-4b-it-Q4_K_M.gguf
+0.04.576.035 W WARN: This is an experimental CLI for testing multimodal capability.
+0.04.576.035 W       For normal use cases, please use the standard llama-cli
+0.04.860.369 I encoding mtmd batch, n_chunks = 1 (done = 1, total = 3)
+1.06.436.765 I mtmd batch encoding done in 61576 ms

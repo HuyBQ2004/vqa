@@ -1,0 +1,5 @@
+model,image,prompt,raw,reference
+llava.gguf,xmlab104/source.jpg,Answer the medical question with a short noun phrase only. what diseases are included in the picture?,"The image includes a variety of diseases, such as tuberculosis, sarcoidosis,",lung cancer
+llava.gguf,xmlab108/source.jpg,Answer the medical question with a short noun phrase only. what diseases are included in the picture?,"The image includes a variety of diseases, such as pulmonary tuberculosis, pulmon",lung cancer
+llava.gguf,xmlab126/source.jpg,Answer the medical question with a short noun phrase only. what diseases are included in the picture?,"The picture includes a variety of diseases, such as tuberculosis, leprosy, and",atelectasis
+llava.gguf,xmlab133/source.jpg,Answer the medical question with a short noun phrase only. what diseases are included in the picture?,"The picture includes a variety of diseases, such as tuberculosis, leprosy, and",pneumonia

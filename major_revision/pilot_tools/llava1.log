@@ -1,0 +1,10 @@
+0.40.135.450 I cmn          init: llama threadpool init, n_threads = 4
+0.43.711.334 I mtmd_cli_context: chat template example:
+ [INST] You are a helpful assistant
+
+Hello [/INST] Hi there</s> [INST] How are you? [/INST]
+0.43.711.338 I main: loading model: llava.gguf
+0.43.711.362 W WARN: This is an experimental CLI for testing multimodal capability.
+0.43.711.362 W       For normal use cases, please use the standard llama-cli
+0.44.276.959 I encoding mtmd batch, n_chunks = 1 (done = 1, total = 3)
+0.47.731.163 I mtmd batch encoding done in 3454 ms

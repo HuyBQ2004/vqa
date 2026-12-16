@@ -1,0 +1,10 @@
+model,image,prompt,raw,reference
+cpumedgemma-1.5-4b-it-Q4_K_M.gguf,xmlab104/source.jpg,Answer the medical question with a short noun phrase only. what diseases are included in the picture?,lung cancer,lung cancer
+cpumedgemma-1.5-4b-it-Q4_K_M.gguf,xmlab108/source.jpg,Answer the medical question with a short noun phrase only. what diseases are included in the picture?,"pulmonary nodules
+lung cancer
+pneumonia
+bronchiectasis
+interstitial lung disease
+card",lung cancer
+cpumedgemma-1.5-4b-it-Q4_K_M.gguf,xmlab126/source.jpg,Answer the medical question with a short noun phrase only. what diseases are included in the picture?,None visible.,atelectasis
+cpumedgemma-1.5-4b-it-Q4_K_M.gguf,xmlab133/source.jpg,Answer the medical question with a short noun phrase only. what diseases are included in the picture?,The image shows a chest X-ray. The patient has a central venous catheter in place. There,pneumonia
