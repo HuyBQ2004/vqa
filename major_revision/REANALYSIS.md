@@ -1,4 +1,4 @@
-# Reanalysis accompanying the Word revision
+# Reanalysis accompanying
 
 The primary dataset, split and comparison are unchanged. See major_revision/protocol.md for the original specification and major_revision/README.md for the original model runs. All additional analyses are exploratory. The older TeX and notebook outputs predate these Word edits.
 
