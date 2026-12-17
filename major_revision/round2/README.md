@@ -1,0 +1,39 @@
+# Second-round MedVQA analyses
+
+This directory supplements [commit c20bab9](https://github.com/HuyBQ2004/vqa/tree/c20bab9330dbd82bb8f0370bf630af992c82cc56). When using the repository, check out the commit containing this directory. All commands run from major_revision/round2. Outputs are already included. Keep a separate copy of this archive before rerunning. The original protocol and the new exploratory analyses have different scopes.
+
+## Quick checks
+
+- Run python verify.py with network access. It fetches the pinned ZIP and verification script. It checks the external and embedded digests, extracts into a temporary directory and recomputes the original AUROC contrast. See verification.json. This checks the saved-prediction result on the same computer.
+- Run python score.py to recreate vlm_metrics.csv and vlm_curves.csv from the archived per-view outputs and original first-token logits. Model weights and images are unnecessary for this step. Undefined results are blank. The single-class safeguards apply separately to fitting and evaluation.
+- Run python test_agreement.py to test the adjudication code on artificial ratings in a temporary folder. No artificial judgments are retained. There are no real clinical ratings in this archive.
+- Verify the checksums in SHA256SUMS.txt from the directory containing this file. They apply only to the files listed and may change if line endings are converted.
+
+## Setup and original resources
+
+Use Python 3.14, the packages in ../versions.txt and PyArrow. See ../README.md, ../REANALYSIS.md and ../pathvqa_files.csv in the repository for input sources. Use the original Slake.zip as SLAKE_ZIP and the directory containing the seven PathVQA parquet files and resnet.pth as VQA_DATA. Set VQA_MODELS to the folder containing the llama.cpp b13361 Windows x64 CPU binaries (llama subfolder), the MedGemma GGUF and F16 projector, and the LLaVA-Med GGUF and converted projector. The previous pilot_tools instructions explain their preparation. The software uses the b13361 Windows x64 calling convention. Use only that ABI for vlm.py. The locally converted models have not been validated against full-precision outputs. The benchmark includes no patient care decisions.
+
+## Medical generation
+
+1. Read specification.md. Run python cohort.py to reconstruct the ordered 26 validation and 23 test questions. It validates the six validation/test shard digests, hashes decoded pixels, and writes the four selected images into %TEMP%/vqa_round2. The training shard is only used by the GRU.
+2. For new inference, use a fresh working directory without cached per-view JSON files. Run python vlm.py llava and python vlm.py medgemma separately. Existing per-view JSONs are treated as checkpoints requiring their corresponding temporary logits from the same run. Allow several GB of RAM. A full CPU run can take over half an hour. The model-specific image prompt is cached for each image and view. Question and answer KV states are discarded between questions. Each edited forward pass uses the question followed by the unedited answer prefix. Original token IDs, generated text, uncertainty features, first-token logits and full-distribution KL summaries are retained. The JSON j field indexes cohort.csv starting at zero. The model input uses only image and question. Labels for temperature fitting are tokenized after generation.
+3. Run python score.py. M1 contains first-token maximum, negative entropy, probability margin, temperature-scaled maximum and sequence log probability. M2 adds the signed log transform of target minus control KL. The temperature and logistic models use validation rows only. The leading rule is a secondary post-hoc scoring check. GRU archived retains its original full calibration and original selector. No model ranking or equivalence inference is justified from two test images.
+4. Run python seeds.py to generate independent GRU fits for seeds 2027 and 2028. The frozen image representations are shared in a temporary cache with the original image order. The fitting and bootstrap code uses the original pipeline. The frozen ResNet constructor is replayed before head initialization to consume the same random draws. The CPU thread count for feature extraction was reduced to one. The head uses three threads. The bootstrap RNG remains fixed at 2026. Remove stale temporary feature caches before changing datasets.
+
+5. For the matched GRU row, run python matched_gru.py before python score.py. This refits seed 2026, using the same 12-step limit, question set, calibration split and gradient tile criterion as the two medical models. The four PNGs created by cohort.py must be available. For a score-only replay this step is unnecessary because matched JSON and NPZ outputs are included. The GRU, LLaVA-Med and MedGemma use different visual preprocessors. The small cohort is for exploratory comparisons only.
+
+## Anatomy and controls
+
+Run python anatomy.py, python box_check.py and python groups.py. Only the local test image list defines evaluation membership. The public metadata files are combined to recover content labels and modality for this local split. The test outcomes are never used to choose a patch. The local classifier and original embeddings are in the base repository.
+
+- modality.csv and within_modality.npz give the 500 modality-specific donor maps, original and swapped outcomes. The paired 95% intervals resample source images, conditional on the maps.
+- mask_ledger.csv records all 57 original questions and rejected cases. The coordinates refer to the 112-pixel view. local_kl.csv, interaction.csv and box_interaction.csv give raw response comparisons on fixed images. Label masks remain proxy annotations. Organ-only matches are separate from lesion-to-host comparisons. A patch outside labeled disease need not be medically irrelevant.
+- group_detection.csv gives descriptive, unadjusted, image-resampled intervals conditional on existing scores. Group sizes refer to the 325 prediction-selected SLAKE test questions. group_shuffling.csv uses the entire 1,028-question cohort. The presence template overrides the source content label.
+
+## Terminology and independent review
+
+Download [MeSH 2026 XML descriptors](https://nlmpubs.nlm.nih.gov/projects/mesh/MESH_FILES/xmlmesh/desc2026.gz) to %TEMP%/vqa_round2/desc2026.gz. Run python mesh.py. A positive automated match requires a shared unique MeSH ConceptUI for the whole normalized answer or an existing exact match. This lexical sensitivity analysis does not adjudicate medical correctness.
+
+Run python review_pack.py to generate two offline HTML files with different case orders. Each HTML contains full image data. Keep these forms local to authorized reviewers and comply with dataset terms. Do not disclose review_key.csv to reviewers. It contains sampling weights, model scores and identifiers. The two ratings files must be independently completed and exported as ratings_A.json and ratings_B.json into one directory. Run python agreement.py DIRECTORY. For disagreements the script creates adjudicate.csv for a third reviewer. Enter final and reason for each row, then rerun. The four accepted category labels are equivalent, partial, incorrect and indeterminate. Only equivalent counts as correct. The script computes unweighted raw agreement and Cohen's kappa on all 153 before adjudication, and sampling-weighted accuracy and AUROC on the same adjudicable subset for both endpoints. It holds the original model scores fixed. Do not report expert results until independent reviews and adjudication exist.
+
+The public snapshot omits review_key.csv, embedded reviewer images and private ratings. Run review_pack.py locally to reconstruct the key and reviewer forms. Use the parent ../pilot_tools instructions in ../REANALYSIS.md to prepare the external checkpoints.

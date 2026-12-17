@@ -1,0 +1,218 @@
+[
+ {
+  "j": 10,
+  "answer": "breast cancer metastasis to bone marrow",
+  "tile": 0,
+  "tokens": [
+   95,
+   108,
+   452,
+   738,
+   91,
+   433,
+   2
+  ],
+  "confidence": 0.20774118196235436,
+  "neg_entropy": -3.3778788550064087,
+  "prob_margin": 0.11863881360999168,
+  "seq_logp": -0.24569333887310812
+ },
+ {
+  "j": 11,
+  "answer": "yes",
+  "tile": 0,
+  "tokens": [
+   809,
+   2
+  ],
+  "confidence": 0.9995455566915075,
+  "neg_entropy": -0.005518894757558118,
+  "prob_margin": 0.9994228561911491,
+  "seq_logp": -0.0002366482686110021
+ },
+ {
+  "j": 12,
+  "answer": "no",
+  "tile": 0,
+  "tokens": [
+   496,
+   2
+  ],
+  "confidence": 0.9981061287400167,
+  "neg_entropy": -0.018667886187079527,
+  "prob_margin": 0.9972588904163253,
+  "seq_logp": -0.0009510795414599941
+ },
+ {
+  "j": 13,
+  "answer": "hematologic",
+  "tile": 0,
+  "tokens": [
+   309,
+   2
+  ],
+  "confidence": 0.20497266187148255,
+  "neg_entropy": -2.792038088014804,
+  "prob_margin": 0.02264516413987172,
+  "seq_logp": -0.7924675255702084
+ },
+ {
+  "j": 14,
+  "answer": "yes",
+  "tile": 0,
+  "tokens": [
+   809,
+   2
+  ],
+  "confidence": 0.9994079829905076,
+  "neg_entropy": -0.0065333762363432215,
+  "prob_margin": 0.9991494955548335,
+  "seq_logp": -0.00030136901373580867
+ },
+ {
+  "j": 15,
+  "answer": "yes",
+  "tile": 0,
+  "tokens": [
+   809,
+   2
+  ],
+  "confidence": 0.9702515900252123,
+  "neg_entropy": -0.15765543609593233,
+  "prob_margin": 0.9444675571062312,
+  "seq_logp": -0.015102621818263919
+ },
+ {
+  "j": 16,
+  "answer": "hematologic",
+  "tile": 0,
+  "tokens": [
+   309,
+   2
+  ],
+  "confidence": 0.20497266187148255,
+  "neg_entropy": -2.792038088014804,
+  "prob_margin": 0.02264516413987172,
+  "seq_logp": -0.7924675255702084
+ },
+ {
+  "j": 17,
+  "answer": "yes",
+  "tile": 0,
+  "tokens": [
+   809,
+   2
+  ],
+  "confidence": 0.9457627688388641,
+  "neg_entropy": -0.24329062342810778,
+  "prob_margin": 0.8965765820409997,
+  "seq_logp": -0.027884673953038185
+ },
+ {
+  "j": 18,
+  "answer": "yes",
+  "tile": 0,
+  "tokens": [
+   809,
+   2
+  ],
+  "confidence": 0.9817017371425639,
+  "neg_entropy": -0.11212233002423103,
+  "prob_margin": 0.9670811611525497,
+  "seq_logp": -0.009236732305964477
+ },
+ {
+  "j": 19,
+  "answer": "hematologic",
+  "tile": 0,
+  "tokens": [
+   309,
+   2
+  ],
+  "confidence": 0.20497266187148255,
+  "neg_entropy": -2.792038088014804,
+  "prob_margin": 0.02264516413987172,
+  "seq_logp": -0.7924675255702084
+ },
+ {
+  "j": 20,
+  "answer": "yes",
+  "tile": 0,
+  "tokens": [
+   809,
+   2
+  ],
+  "confidence": 0.9457627688388641,
+  "neg_entropy": -0.24329062342810778,
+  "prob_margin": 0.8965765820409997,
+  "seq_logp": -0.027884673953038185
+ },
+ {
+  "j": 21,
+  "answer": "yes",
+  "tile": 0,
+  "tokens": [
+   809,
+   2
+  ],
+  "confidence": 0.9457627688388641,
+  "neg_entropy": -0.24329062342810778,
+  "prob_margin": 0.8965765820409997,
+  "seq_logp": -0.027884673953038185
+ },
+ {
+  "j": 22,
+  "answer": "gastrointestinal system",
+  "tile": 0,
+  "tokens": [
+   287,
+   714,
+   2
+  ],
+  "confidence": 0.9655025345937973,
+  "neg_entropy": -0.2535757827946884,
+  "prob_margin": 0.9564399918737396,
+  "seq_logp": -0.013781025774864024
+ },
+ {
+  "j": 23,
+  "answer": "no",
+  "tile": 0,
+  "tokens": [
+   496,
+   2
+  ],
+  "confidence": 0.6241080692418399,
+  "neg_entropy": -0.735976254306819,
+  "prob_margin": 0.25695239596741004,
+  "seq_logp": -0.23571806786358906
+ },
+ {
+  "j": 24,
+  "answer": "central necrosis",
+  "tile": 0,
+  "tokens": [
+   128,
+   485,
+   2
+  ],
+  "confidence": 0.13903645287686706,
+  "neg_entropy": -3.8723319736998527,
+  "prob_margin": 0.03147587214131839,
+  "seq_logp": -0.6880845871574652
+ },
+ {
+  "j": 25,
+  "answer": "central necrosis",
+  "tile": 0,
+  "tokens": [
+   128,
+   485,
+   2
+  ],
+  "confidence": 0.12175931151410083,
+  "neg_entropy": -3.835651826106662,
+  "prob_margin": 0.03681146285022685,
+  "seq_logp": -0.7204587366029697
+ }
+]

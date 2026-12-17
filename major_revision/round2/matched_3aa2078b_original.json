@@ -1,0 +1,191 @@
+[
+ {
+  "j": 36,
+  "answer": "absence of palpebral fissure cleft palate large head see protocol for details",
+  "tile": 0,
+  "tokens": [
+   9,
+   517,
+   537,
+   261,
+   144,
+   535,
+   386,
+   306,
+   644,
+   601,
+   269,
+   194
+  ],
+  "confidence": 0.1695662816997331,
+  "neg_entropy": -3.337684020281521,
+  "prob_margin": 0.08254186222788817,
+  "seq_logp": -0.17226356943971569
+ },
+ {
+  "j": 37,
+  "answer": "yes",
+  "tile": 0,
+  "tokens": [
+   809,
+   2
+  ],
+  "confidence": 0.9950010673936052,
+  "neg_entropy": -0.04902865442492407,
+  "prob_margin": 0.9940434503348666,
+  "seq_logp": -0.0025171012389399927
+ },
+ {
+  "j": 38,
+  "answer": "no",
+  "tile": 0,
+  "tokens": [
+   496,
+   2
+  ],
+  "confidence": 0.5185760564958788,
+  "neg_entropy": -0.7427280253628781,
+  "prob_margin": 0.04247013919862136,
+  "seq_logp": -0.32834072938748987
+ },
+ {
+  "j": 39,
+  "answer": "anencephaly",
+  "tile": 0,
+  "tokens": [
+   33,
+   2
+  ],
+  "confidence": 0.23024130815853372,
+  "neg_entropy": -2.8339055882214708,
+  "prob_margin": 0.01432038055666332,
+  "seq_logp": -0.7594728578162285
+ },
+ {
+  "j": 40,
+  "answer": "no",
+  "tile": 0,
+  "tokens": [
+   496,
+   2
+  ],
+  "confidence": 0.9606691835160338,
+  "neg_entropy": -0.18544449561963952,
+  "prob_margin": 0.92387365439584,
+  "seq_logp": -0.02006406813171655
+ },
+ {
+  "j": 41,
+  "answer": "yes",
+  "tile": 0,
+  "tokens": [
+   809,
+   2
+  ],
+  "confidence": 0.9950582268253747,
+  "neg_entropy": -0.039757697929704856,
+  "prob_margin": 0.9917489982741935,
+  "seq_logp": -0.0024794177159555464
+ },
+ {
+  "j": 42,
+  "answer": "anencephaly",
+  "tile": 0,
+  "tokens": [
+   33,
+   2
+  ],
+  "confidence": 0.23024130815853372,
+  "neg_entropy": -2.8339055882214708,
+  "prob_margin": 0.01432038055666332,
+  "seq_logp": -0.7594728578162285
+ },
+ {
+  "j": 43,
+  "answer": "no",
+  "tile": 0,
+  "tokens": [
+   496,
+   2
+  ],
+  "confidence": 0.9990142321285531,
+  "neg_entropy": -0.010241459800918073,
+  "prob_margin": 0.9984633429939738,
+  "seq_logp": -0.0004970221667765086
+ },
+ {
+  "j": 44,
+  "answer": "no",
+  "tile": 0,
+  "tokens": [
+   496,
+   2
+  ],
+  "confidence": 0.9996985295757967,
+  "neg_entropy": -0.0036357114997174114,
+  "prob_margin": 0.9995642423271718,
+  "seq_logp": -0.00015469768120364284
+ },
+ {
+  "j": 45,
+  "answer": "anencephaly",
+  "tile": 0,
+  "tokens": [
+   33,
+   2
+  ],
+  "confidence": 0.23024130815853372,
+  "neg_entropy": -2.8339055882214708,
+  "prob_margin": 0.01432038055666332,
+  "seq_logp": -0.7594728578162285
+ },
+ {
+  "j": 46,
+  "answer": "no",
+  "tile": 0,
+  "tokens": [
+   496,
+   2
+  ],
+  "confidence": 0.9990954839952433,
+  "neg_entropy": -0.009133252143705571,
+  "prob_margin": 0.9985100337916355,
+  "seq_logp": -0.00045471720458156885
+ },
+ {
+  "j": 47,
+  "answer": "no",
+  "tile": 0,
+  "tokens": [
+   496,
+   2
+  ],
+  "confidence": 0.9606691835160338,
+  "neg_entropy": -0.18544449561963952,
+  "prob_margin": 0.92387365439584,
+  "seq_logp": -0.02006406813171655
+ },
+ {
+  "j": 48,
+  "answer": "external view of spleen with multiple recent infarcts cut surface is slide",
+  "tile": 0,
+  "tokens": [
+   244,
+   781,
+   517,
+   682,
+   802,
+   473,
+   613,
+   354,
+   180,
+   707,
+   376,
+   670
+  ],
+  "confidence": 0.10682005076986689,
+  "neg_entropy": -3.572930228253102,
+  "prob_margin": 0.003315926984404166,
+  "seq_logp": -0.3802462946993561
+ }
+]

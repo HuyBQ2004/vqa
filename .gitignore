@@ -5,3 +5,7 @@ DATA/
 *.log
 *.aux
 *.out
+**/review_key.csv
+**/ratings_*.json
+**/adjudicate.csv
+**/Reviewer_*.html

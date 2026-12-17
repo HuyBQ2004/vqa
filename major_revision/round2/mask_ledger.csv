@@ -1,0 +1,58 @@
+idx,img_name,reference,status,kind,width,y,x,out_y,out_x,candidates,outside_dist,organ,cy,cx,matched_dist,avg_dist
+7,xmlab104/source.jpg,lung cancer,no_organ_label,lesion,8.0,54.0,40.0,79.0,44.0,0.0,0.17982519657194657,,,,,
+17,xmlab108/source.jpg,lung cancer,no_organ_label,lesion,4.0,78.0,70.0,27.0,40.0,0.0,0.03163528536786341,,,,,
+31,xmlab126/source.jpg,atelectasis,noncategorical,,,,,,,,,,,,,
+39,xmlab133/source.jpg,pneumonia,noncategorical,,,,,,,,,,,,,
+46,xmlab136/source.jpg,atelectasis,noncategorical,,,,,,,,,,,,,
+55,xmlab149/source.jpg,pneumonia,noncategorical,,,,,,,,,,,,,
+62,xmlab158/source.jpg,cardiomegaly,noncategorical,,,,,,,,,,,,,
+70,xmlab161/source.jpg,cardiomegaly,noncategorical,,,,,,,,,,,,,
+77,xmlab167/source.jpg,atelectasis,noncategorical,,,,,,,,,,,,,
+92,xmlab171/source.jpg,nodule,noncategorical,,,,,,,,,,,,,
+123,xmlab200/source.jpg,liver,matched,organ,8.0,40.0,32.0,62.0,76.0,858.0,0.08302337647314527,liver,49.0,28.0,0.011973296634074301,0.07332857158501277
+137,xmlab204/source.jpg,liver cancer,matched,lesion,2.0,38.0,43.0,56.0,27.0,506.0,0.06641579257875388,liver,35.0,66.0,0.025156618766007544,0.11704944744014306
+154,xmlab218/source.jpg,liver cancer,matched,lesion,3.0,46.0,49.0,57.0,56.0,1278.0,0.11486018868736937,liver,46.0,62.0,0.015872094593085678,0.18210755816567434
+163,xmlab249/source.jpg,liver,matched,organ,8.0,40.0,31.0,35.0,64.0,417.0,0.12094825448627214,liver,50.0,28.0,0.0031639614662187154,0.06181623938112021
+171,xmlab249/source.jpg,liver,matched,organ,8.0,40.0,31.0,35.0,64.0,417.0,0.12094825448627214,liver,50.0,28.0,0.0031639614662187154,0.06181623938112021
+191,xmlab271/source.jpg,liver,matched,organ,6.0,47.0,17.0,56.0,87.0,18.0,0.03370309712935968,liver,65.0,21.0,0.023800381779116395,0.05104739308729128
+197,xmlab271/source.jpg,liver cancer,matched,lesion,4.0,58.0,20.0,79.0,34.0,189.0,0.026835827494848353,liver,44.0,20.0,0.11434908887496444,0.13095978324982718
+202,xmlab271/source.jpg,liver,matched,organ,6.0,47.0,17.0,56.0,87.0,18.0,0.03370309712935968,liver,65.0,21.0,0.023800381779116395,0.05104739308729128
+209,xmlab286/source.jpg,liver,matched,organ,8.0,42.0,23.0,43.0,88.0,98.0,0.19119522486045243,liver,53.0,21.0,0.010292875166799574,0.038917668059885356
+243,xmlab290/source.jpg,liver,matched,organ,8.0,49.0,24.0,82.0,42.0,67.0,0.085993445487156,liver,57.0,23.0,0.01597544337301487,0.06999349269557532
+389,xmlab373/source.jpg,pneumonia,noncategorical,,,,,,,,,,,,,
+456,xmlab417/source.jpg,spinal cord,no_pair,organ,2.0,53.0,51.0,58.0,59.0,0.0,0.023702976926904085,,,,,
+463,xmlab423/source.jpg,larynx,matched,organ,3.0,43.0,51.0,44.0,62.0,2.0,0.028481847281785006,larynx,44.0,48.0,0.11076357517743426,0.19359100697553067
+469,xmlab423/source.jpg,larynx,matched,organ,3.0,43.0,51.0,44.0,62.0,2.0,0.028481847281785006,larynx,44.0,48.0,0.11076357517743426,0.19359100697553067
+481,xmlab425/source.jpg,spinal cord,no_pair,organ,2.0,54.0,51.0,58.0,53.0,0.0,0.049998742721819894,,,,,
+498,xmlab454/source.jpg,brain edema,no_organ_label,lesion,8.0,66.0,72.0,25.0,52.0,0.0,0.06339647883690312,,,,,
+515,xmlab491/source.jpg,"brain edema, brain enhancing tumor, brain non-enhancing tumor",no_organ_label,lesion,2.0,56.0,40.0,41.0,58.0,0.0,0.01201397348823051,,,,,
+533,xmlab504/source.jpg,"brain edema, brain enhancing tumor, brain non-enhancing tumor",no_organ_label,lesion,,,,,,,,,,,,
+551,xmlab516/source.jpg,"brain edema, brain enhancing tumor, brain non-enhancing tumor",no_organ_label,lesion,3.0,75.0,42.0,33.0,64.0,0.0,0.004754872299259942,,,,,
+556,xmlab545/source.jpg,colon,matched,organ,6.0,38.0,60.0,77.0,53.0,18.0,0.06688232734597505,colon,46.0,69.0,0.11264934443594585,0.22047061377407276
+564,xmlab545/source.jpg,colon,matched,organ,6.0,38.0,60.0,77.0,53.0,18.0,0.06688232734597505,colon,46.0,69.0,0.11264934443594585,0.22047061377407276
+584,xmlab559/source.jpg,spinal cord,no_pair,organ,2.0,62.0,51.0,61.0,47.0,0.0,0.047469156996322176,,,,,
+611,xmlab571/source.jpg,stomach,matched,organ,6.0,34.0,60.0,72.0,44.0,23.0,0.01674728730936673,stomach,34.0,54.0,0.02456503710057415,0.15514463115030852
+619,xmlab571/source.jpg,stomach,matched,organ,6.0,34.0,60.0,72.0,44.0,23.0,0.01674728730936673,stomach,34.0,54.0,0.02456503710057415,0.15514463115030852
+640,xmlab601/source.jpg,rectum,matched,organ,2.0,57.0,53.0,53.0,53.0,5.0,0.0067785916216906205,rectum,59.0,53.0,0.023432592314816265,0.027538882999738983
+651,xmlab612/source.jpg,"rectum, small bowel",matched,organ,2.0,66.0,54.0,61.0,70.0,56.0,0.05503965790624337,small bowel,64.0,59.0,0.018790641403887434,0.1163263948207424
+655,xmlab615/source.jpg,bladder,matched,organ,6.0,49.0,50.0,62.0,43.0,48.0,0.1641606290670774,bladder,49.0,56.0,0.0031674998352112568,0.03049879360072201
+658,xmlab615/source.jpg,bladder,matched,organ,6.0,49.0,50.0,62.0,43.0,48.0,0.1641606290670774,bladder,49.0,56.0,0.0031674998352112568,0.03049879360072201
+660,xmlab615/source.jpg,bladder,matched,organ,6.0,49.0,50.0,62.0,43.0,48.0,0.1641606290670774,bladder,49.0,56.0,0.0031674998352112568,0.03049879360072201
+719,xmlab119/source.jpg,lung cancer,no_organ_label,lesion,4.0,36.0,32.0,28.0,36.0,0.0,0.049865193527618486,,,,,
+727,xmlab164/source.jpg,cardiomegaly,noncategorical,,,,,,,,,,,,,
+734,xmlab196/source.jpg,cardiomegaly,noncategorical,,,,,,,,,,,,,
+741,xmlab22/source.jpg,liver,matched,organ,8.0,58.0,30.0,66.0,76.0,123.0,0.08558515013234438,liver,45.0,29.0,0.015416445674825944,0.041099962471386114
+760,xmlab238/source.jpg,liver,matched,organ,3.0,51.0,32.0,30.0,66.0,15.0,0.11488297040733053,liver,48.0,32.0,0.03448310502685278,0.13355051653534708
+798,xmlab424/source.jpg,spinal cord,no_pair,organ,2.0,54.0,51.0,55.0,62.0,0.0,0.048019656609744256,,,,,
+804,xmlab424/source.jpg,spinal cord,no_pair,organ,2.0,54.0,51.0,55.0,62.0,0.0,0.048019656609744256,,,,,
+813,xmlab458/source.jpg,"brain edema, brain enhancing tumor, brain non-enhancing tumor",no_organ_label,lesion,3.0,72.0,67.0,33.0,53.0,0.0,0.014990755048188708,,,,,
+832,xmlab609/source.jpg,bladder,matched,organ,6.0,52.0,51.0,64.0,52.0,11.0,0.17257125664679046,bladder,52.0,57.0,0.01992411574487571,0.043237874735030296
+844,xmlab142/source.jpg,cardiomegaly,noncategorical,,,,,,,,,,,,,
+859,xmlab152/source.jpg,cardiomegaly,noncategorical,,,,,,,,,,,,,
+866,xmlab169/source.jpg,atelectasis,noncategorical,,,,,,,,,,,,,
+874,xmlab18/source.jpg,liver,matched,organ,8.0,54.0,30.0,59.0,71.0,166.0,0.02850717853862994,liver,45.0,31.0,0.0072987241130226385,0.08324620825732347
+888,xmlab320/source.jpg,cardiomegaly,noncategorical,,,,,,,,,,,,,
+961,xmlab436/source.jpg,"brain edema, brain enhancing tumor",no_organ_label,lesion,3.0,63.0,42.0,33.0,54.0,0.0,0.06848477251275085,,,,,
+979,xmlab49/source.jpg,brain edema,no_organ_label,lesion,3.0,81.0,65.0,25.0,57.0,0.0,0.030069557487649407,,,,,
+997,xmlab498/source.jpg,"brain edema, brain enhancing tumor, brain non-enhancing tumor",no_organ_label,lesion,4.0,61.0,61.0,62.0,52.0,0.0,0.025241769012620537,,,,,
+1017,xmlab573/source.jpg,spleen,matched,organ,8.0,55.0,72.0,59.0,33.0,7.0,0.041226176999869406,spleen,47.0,75.0,0.039342820021667654,0.05158806924095257

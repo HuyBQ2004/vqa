@@ -1,0 +1,137 @@
+[
+ {
+  "j": 26,
+  "answer": "typical histology for colon adenocarcinoma",
+  "tile": 2,
+  "tokens": [
+   761,
+   323,
+   269,
+   152,
+   13,
+   2
+  ],
+  "confidence": 0.14313655170870535,
+  "neg_entropy": -3.708143717248917,
+  "prob_margin": 0.06817311598359384,
+  "seq_logp": -0.5516883496606338
+ },
+ {
+  "j": 27,
+  "answer": "yes",
+  "tile": 2,
+  "tokens": [
+   809,
+   2
+  ],
+  "confidence": 0.999829438071704,
+  "neg_entropy": -0.0022584214041863754,
+  "prob_margin": 0.9997850198152416,
+  "seq_logp": -9.3863370139137e-05
+ },
+ {
+  "j": 28,
+  "answer": "no",
+  "tile": 2,
+  "tokens": [
+   496,
+   2
+  ],
+  "confidence": 0.9996973943404881,
+  "neg_entropy": -0.00328692347035185,
+  "prob_margin": 0.9994831150132144,
+  "seq_logp": -0.00015318135777288918
+ },
+ {
+  "j": 29,
+  "answer": "colon",
+  "tile": 2,
+  "tokens": [
+   152,
+   2
+  ],
+  "confidence": 0.3670304651968658,
+  "neg_entropy": -2.1672374112184043,
+  "prob_margin": 0.07736362182658363,
+  "seq_logp": -0.503233968009177
+ },
+ {
+  "j": 30,
+  "answer": "yes",
+  "tile": 2,
+  "tokens": [
+   809,
+   2
+  ],
+  "confidence": 0.9988298431826603,
+  "neg_entropy": -0.01105360137776631,
+  "prob_margin": 0.9979862720120505,
+  "seq_logp": -0.0005876062879796951
+ },
+ {
+  "j": 31,
+  "answer": "no",
+  "tile": 2,
+  "tokens": [
+   496,
+   2
+  ],
+  "confidence": 0.5968797855868899,
+  "neg_entropy": -0.7033347464080799,
+  "prob_margin": 0.19674633161218374,
+  "seq_logp": -0.258021573831972
+ },
+ {
+  "j": 32,
+  "answer": "colon",
+  "tile": 2,
+  "tokens": [
+   152,
+   2
+  ],
+  "confidence": 0.3670304651968658,
+  "neg_entropy": -2.1672374112184043,
+  "prob_margin": 0.07736362182658363,
+  "seq_logp": -0.503233968009177
+ },
+ {
+  "j": 33,
+  "answer": "yes",
+  "tile": 2,
+  "tokens": [
+   809,
+   2
+  ],
+  "confidence": 0.999530273666133,
+  "neg_entropy": -0.005426846408356915,
+  "prob_margin": 0.9993284280040415,
+  "seq_logp": -0.00024034600495108818
+ },
+ {
+  "j": 34,
+  "answer": "yes",
+  "tile": 2,
+  "tokens": [
+   809,
+   2
+  ],
+  "confidence": 0.9988298431848149,
+  "neg_entropy": -0.011053601350448911,
+  "prob_margin": 0.9979862720142032,
+  "seq_logp": -0.0005876062868891653
+ },
+ {
+  "j": 35,
+  "answer": "gastrointestinal system",
+  "tile": 2,
+  "tokens": [
+   287,
+   714,
+   2
+  ],
+  "confidence": 0.9683757652130885,
+  "neg_entropy": -0.23465491341633582,
+  "prob_margin": 0.9598789802781469,
+  "seq_logp": -0.012622397627826869
+ }
+]

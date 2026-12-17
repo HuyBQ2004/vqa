@@ -1,0 +1,6 @@
+{
+  "commit": "c20bab9330dbd82bb8f0370bf630af992c82cc56",
+  "digest": "e63036dc9243d02235bad2f65669afda1a9cc2a630f6b5fafe51594051d3832c",
+  "passed": 98,
+  "verify_primary": "6109 QA, 858 images: M1=0.857357, M2=0.857482, delta=+0.000125, 95% CI [-0.000051, +0.000300]\n"
+}

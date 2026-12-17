@@ -2,9 +2,13 @@
 
 Reproduction package for *When Does Visual Sensitivity Help Detect Errors in Medical Visual Question Answering?*. The primary PathVQA test includes 6,109 questions on 858 images. Adding mean-color sensitivity to the joint uncertainty baseline changes correctness AUROC by +0.000125 (paired 95% image-bootstrap interval -0.000051 to +0.000300).
 
-## Revision archive
+## Round 2
 
-[Download the reproducibility package](https://github.com/HuyBQ2004/vqa/raw/main/MedVQA_reproducibility.zip) ? [SHA-256](MedVQA_reproducibility.zip.sha256) ? [Reanalysis instructions](major_revision/REANALYSIS.md)
+The [Round 2 analyses](major_revision/round2/README.md) include a four-image PathVQA pilot, repeated GRU training seeds, segmentation and question controls, within-modality shuffling, and a MeSH lexical check. Run score.py in that directory to recompute [the pilot results](major_revision/round2/vlm_metrics.csv). The pilot does not establish performance on a larger population. Independent clinician judgments are pending.
+
+## Original revision archive
+
+[Download the reproducibility package](https://github.com/HuyBQ2004/vqa/raw/main/MedVQA_reproducibility.zip) | [SHA-256](MedVQA_reproducibility.zip.sha256) | [Reanalysis instructions](major_revision/REANALYSIS.md)
 
 The ZIP preserves the original analysis snapshot, including checksums for 98 files. The repository also provides a standalone verification script below. For the new analyses, follow the reanalysis instructions either in the extracted archive or in this checkout.
 

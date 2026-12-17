@@ -1,0 +1,1029 @@
+img_name,question,true_id,pred_ce_only,correct_ce_only,pred_ce_continue,correct_ce_continue,pred_poe,correct_poe,pred_question_only,correct_question_only,swap_correct,swap_change,modality,within,loss,flip
+xmlab104/source.jpg,What modality is used to take this image?,59,59,1,59,1,59,1,59,1,0.278,0.722,CT,0.924,0.07599999999999996,0.076
+xmlab104/source.jpg,Which part of the body does this image belong to?,45,45,1,45,1,45,1,9,0,0.414,0.586,CT,0.162,0.838,0.838
+xmlab104/source.jpg,What is the main organ in the image?,113,113,1,113,1,113,1,113,1,0.4,0.6,CT,0.162,0.838,0.838
+xmlab104/source.jpg,What is the largest organ in the picture?,113,113,1,113,1,113,1,113,1,0.428,0.572,CT,0.21,0.79,0.79
+xmlab104/source.jpg,Does the picture contain liver?,128,204,0,204,0,204,0,204,0,0.012,0.012,CT,0.0,0.0,0.0
+xmlab104/source.jpg,Does the picture contain lung?,204,128,0,128,0,128,0,204,1,0.896,0.896,CT,0.732,-0.732,0.732
+xmlab104/source.jpg,Does the picture contain heart?,128,128,1,128,1,128,1,128,1,0.654,0.346,CT,1.0,0.0,0.0
+xmlab104/source.jpg,What diseases are included in the picture?,114,114,1,114,1,114,1,102,0,0.04,0.96,CT,0.096,0.904,0.904
+xmlab104/source.jpg,Does the lung look abnormal?,204,204,1,204,1,204,1,204,1,1.0,0.0,CT,1.0,0.0,0.0
+xmlab104/source.jpg,Where is/are the abnormality located?,161,160,0,160,0,160,0,95,0,0.048,0.966,CT,0.0,0.0,0.928
+xmlab108/source.jpg,What modality is used to take this image?,59,59,1,59,1,59,1,59,1,0.326,0.674,CT,0.928,0.07199999999999995,0.072
+xmlab108/source.jpg,Which part of the body does this image belong to?,45,45,1,45,1,45,1,9,0,0.386,0.614,CT,0.2,0.8,0.8
+xmlab108/source.jpg,What is the main organ in the image?,115,113,0,113,0,113,0,113,0,0.0,0.63,CT,0.0,0.0,0.8
+xmlab108/source.jpg,What is the largest organ in the picture?,113,113,1,113,1,113,1,113,1,0.398,0.602,CT,0.23,0.77,0.77
+xmlab108/source.jpg,Does the picture contain liver?,128,204,0,204,0,128,1,204,0,0.008,0.008,CT,0.0,0.0,0.0
+xmlab108/source.jpg,Does the picture contain lung?,204,128,0,128,0,128,0,204,1,0.88,0.88,CT,0.674,-0.674,0.674
+xmlab108/source.jpg,Does the picture contain heart?,204,128,0,128,0,128,0,128,0,0.334,0.334,CT,0.0,0.0,0.0
+xmlab108/source.jpg,What diseases are included in the picture?,114,114,1,114,1,114,1,102,0,0.048,0.952,CT,0.148,0.852,0.852
+xmlab108/source.jpg,Does the lung look normal?,128,128,1,128,1,128,1,204,0,0.108,0.892,CT,0.326,0.6739999999999999,0.674
+xmlab108/source.jpg,Where is/are the abnormality located?,95,160,0,160,0,160,0,95,1,0.272,0.962,CT,0.0,0.0,0.878
+xmlab108/source.jpg,"Which is the bigger in this image, lung or heart?",113,113,1,113,1,113,1,113,1,0.438,0.562,CT,0.316,0.6839999999999999,0.684
+xmlab12/source.jpg,What modality is used to take this image?,125,125,1,125,1,125,1,59,0,0.346,0.654,MRI,1.0,0.0,0.0
+xmlab12/source.jpg,Which part of the body does this image belong to?,9,9,1,9,1,9,1,9,1,0.368,0.632,MRI,0.31,0.69,0.69
+xmlab12/source.jpg,What is the mr weighting in this image?,182,182,1,182,1,182,1,182,1,0.522,0.478,MRI,1.0,0.0,0.0
+xmlab12/source.jpg,Does the picture contain liver?,128,204,0,204,0,204,0,204,0,0.006,0.006,MRI,0.0,0.0,0.0
+xmlab12/source.jpg,Does the picture contain kidney?,128,204,0,204,0,204,0,204,0,0.482,0.482,MRI,0.0,0.0,0.0
+xmlab12/source.jpg,Does the picture contain spleen?,128,204,0,204,0,204,0,204,0,0.408,0.408,MRI,0.0,0.0,0.0
+xmlab12/source.jpg,Where is the liver?,131,89,0,89,0,89,0,89,0,0.0,0.626,MRI,0.0,0.0,0.69
+xmlab126/source.jpg,What modality is used to take this image?,203,203,1,203,1,203,1,59,0,0.358,0.642,X-Ray,1.0,0.0,0.0
+xmlab126/source.jpg,Which part of the body does this image belong to?,45,45,1,45,1,45,1,9,0,0.438,0.562,X-Ray,1.0,0.0,0.0
+xmlab126/source.jpg,What is the largest organ in the picture?,113,113,1,113,1,113,1,113,1,0.448,0.552,X-Ray,1.0,0.0,0.0
+xmlab126/source.jpg,What diseases are included in the picture?,15,41,0,41,0,41,0,102,0,0.054,0.696,X-Ray,0.118,-0.118,0.118
+xmlab126/source.jpg,Where is/are the abnormality located?,161,95,0,95,0,161,1,95,0,0.064,0.706,X-Ray,0.154,-0.154,0.154
+xmlab126/source.jpg,Are there abnormalities in this image?,204,204,1,204,1,204,1,204,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab126/source.jpg,Does the lung look healthy?,128,204,0,204,0,204,0,128,1,0.044,0.044,X-Ray,0.0,0.0,0.0
+xmlab133/source.jpg,What modality is used to take this image?,203,203,1,203,1,203,1,59,0,0.324,0.676,X-Ray,1.0,0.0,0.0
+xmlab133/source.jpg,Which part of the body does this image belong to?,45,45,1,45,1,45,1,9,0,0.378,0.622,X-Ray,1.0,0.0,0.0
+xmlab133/source.jpg,Are there abnormalities in this image?,204,204,1,204,1,204,1,204,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab133/source.jpg,What is the largest organ in the picture?,113,113,1,113,1,113,1,113,1,0.386,0.614,X-Ray,1.0,0.0,0.0
+xmlab133/source.jpg,What diseases are included in the picture?,142,41,0,41,0,41,0,102,0,0.0,0.704,X-Ray,0.0,0.0,0.114
+xmlab133/source.jpg,Where is/are the abnormality located?,95,95,1,95,1,161,0,95,1,0.286,0.714,X-Ray,0.86,0.14,0.14
+xmlab133/source.jpg,Is the lung healthy?,128,128,1,128,1,128,1,128,1,0.572,0.428,X-Ray,1.0,0.0,0.0
+xmlab133/source.jpg,"Which organ is abnormal, heart or lung?",113,113,1,113,1,113,1,113,1,0.48,0.52,X-Ray,1.0,0.0,0.0
+xmlab136/source.jpg,What modality is used to take this image?,203,203,1,203,1,203,1,59,0,0.322,0.678,X-Ray,1.0,0.0,0.0
+xmlab136/source.jpg,Which part of the body does this image belong to?,45,45,1,45,1,45,1,9,0,0.386,0.614,X-Ray,1.0,0.0,0.0
+xmlab136/source.jpg,What is the largest organ in the picture?,113,113,1,113,1,113,1,113,1,0.394,0.606,X-Ray,1.0,0.0,0.0
+xmlab136/source.jpg,What diseases are included in the picture?,15,15,1,15,1,15,1,102,0,0.028,0.972,X-Ray,0.102,0.898,0.898
+xmlab136/source.jpg,Where is/are the abnormality located?,95,161,0,161,0,161,0,95,1,0.274,0.952,X-Ray,0.864,-0.864,0.864
+xmlab136/source.jpg,Are there abnormalities in this image?,204,204,1,204,1,204,1,204,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab136/source.jpg,Does the lung look abnormal?,204,204,1,204,1,204,1,204,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab136/source.jpg,"Which organ is abnormal, heart or lung?",113,113,1,113,1,113,1,113,1,0.494,0.506,X-Ray,1.0,0.0,0.0
+xmlab149/source.jpg,What modality is used to take this image?,203,203,1,203,1,203,1,59,0,0.334,0.666,X-Ray,1.0,0.0,0.0
+xmlab149/source.jpg,Which part of the body does this image belong to?,45,45,1,45,1,45,1,9,0,0.39,0.61,X-Ray,1.0,0.0,0.0
+xmlab149/source.jpg,Are there abnormalities in this image?,204,204,1,204,1,204,1,204,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab149/source.jpg,What is the largest organ in the picture?,113,113,1,113,1,113,1,113,1,0.4,0.6,X-Ray,1.0,0.0,0.0
+xmlab149/source.jpg,What diseases are included in the picture?,142,41,0,41,0,41,0,102,0,0.0,0.698,X-Ray,0.0,0.0,0.114
+xmlab149/source.jpg,Where is/are the abnormality located?,95,95,1,95,1,161,0,95,1,0.294,0.706,X-Ray,0.854,0.14600000000000002,0.146
+xmlab149/source.jpg,Is the lung healthy?,128,128,1,128,1,128,1,128,1,0.614,0.386,X-Ray,1.0,0.0,0.0
+xmlab149/source.jpg,"Which organ is abnormal, heart or lung?",113,113,1,113,1,113,1,113,1,0.484,0.516,X-Ray,1.0,0.0,0.0
+xmlab158/source.jpg,What modality is used to take this image?,203,203,1,203,1,203,1,59,0,0.326,0.674,X-Ray,1.0,0.0,0.0
+xmlab158/source.jpg,Which part of the body does this image belong to?,45,45,1,45,1,45,1,9,0,0.39,0.61,X-Ray,1.0,0.0,0.0
+xmlab158/source.jpg,What is the largest organ in the picture?,113,113,1,113,1,113,1,113,1,0.404,0.596,X-Ray,1.0,0.0,0.0
+xmlab158/source.jpg,What diseases are included in the picture?,41,41,1,41,1,15,0,102,0,0.286,0.714,X-Ray,0.868,0.132,0.132
+xmlab158/source.jpg,Where is/are the abnormality located?,43,95,0,95,0,161,0,95,0,0.0,0.72,X-Ray,0.0,0.0,0.162
+xmlab158/source.jpg,Are there abnormalities in this image?,204,204,1,204,1,204,1,204,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab158/source.jpg,"Which organ is abnormal, heart or lung?",75,113,0,113,0,113,0,113,0,0.008,0.51,X-Ray,0.0,0.0,0.0
+xmlab161/source.jpg,What modality is used to take this image?,203,203,1,203,1,203,1,59,0,0.296,0.704,X-Ray,1.0,0.0,0.0
+xmlab161/source.jpg,Which part of the body does this image belong to?,45,45,1,45,1,45,1,9,0,0.368,0.632,X-Ray,1.0,0.0,0.0
+xmlab161/source.jpg,Does this image look abnormal?,204,204,1,204,1,204,1,204,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab161/source.jpg,What is the largest organ in the picture?,113,113,1,113,1,113,1,113,1,0.374,0.626,X-Ray,1.0,0.0,0.0
+xmlab161/source.jpg,What diseases are included in the picture?,41,41,1,41,1,41,1,102,0,0.25,0.75,X-Ray,0.88,0.12,0.12
+xmlab161/source.jpg,Where is/are the abnormality located?,43,95,0,95,0,95,0,95,0,0.0,0.77,X-Ray,0.0,0.0,0.146
+xmlab161/source.jpg,"Which organ is abnormal, heart or lung?",75,113,0,113,0,113,0,113,0,0.032,0.514,X-Ray,0.0,0.0,0.0
+xmlab167/source.jpg,What modality is used to take this image?,203,203,1,203,1,203,1,59,0,0.354,0.646,X-Ray,1.0,0.0,0.0
+xmlab167/source.jpg,Which part of the body does this image belong to?,45,45,1,45,1,45,1,9,0,0.406,0.594,X-Ray,1.0,0.0,0.0
+xmlab167/source.jpg,Does this image look abnormal?,204,204,1,204,1,204,1,204,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab167/source.jpg,What is the largest organ in the picture?,113,113,1,113,1,113,1,113,1,0.422,0.578,X-Ray,1.0,0.0,0.0
+xmlab167/source.jpg,What diseases are included in the picture?,15,41,0,15,1,15,1,102,0,0.056,0.702,X-Ray,0.12,-0.12,0.12
+xmlab167/source.jpg,Where is/are the abnormality located?,95,95,1,95,1,161,0,95,1,0.284,0.716,X-Ray,0.826,0.17400000000000004,0.174
+xmlab167/source.jpg,Is the lung healthy?,128,128,1,128,1,128,1,128,1,0.626,0.374,X-Ray,1.0,0.0,0.0
+xmlab167/source.jpg,Are there abnormalities in this image?,204,204,1,204,1,204,1,204,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab167/source.jpg,"Which organ is abnormal, heart or lung?",113,113,1,113,1,113,1,113,1,0.516,0.484,X-Ray,1.0,0.0,0.0
+xmlab17/source.jpg,What modality is used to take this image?,125,125,1,125,1,125,1,59,0,0.334,0.666,MRI,1.0,0.0,0.0
+xmlab17/source.jpg,Which part of the body does this image belong to?,9,9,1,9,1,9,1,9,1,0.328,0.672,MRI,0.306,0.694,0.694
+xmlab17/source.jpg,What is the mr weighting in this image?,182,182,1,182,1,182,1,182,1,0.51,0.49,MRI,1.0,0.0,0.0
+xmlab17/source.jpg,Does the picture contain liver?,128,204,0,204,0,204,0,204,0,0.014,0.014,MRI,0.0,0.0,0.0
+xmlab17/source.jpg,Does the picture contain kidney?,128,204,0,204,0,204,0,204,0,0.528,0.528,MRI,0.0,0.0,0.0
+xmlab17/source.jpg,Does the picture contain spleen?,128,204,0,204,0,204,0,204,0,0.428,0.428,MRI,0.0,0.0,0.0
+xmlab171/source.jpg,What modality is used to take this image?,203,203,1,203,1,203,1,59,0,0.3,0.7,X-Ray,1.0,0.0,0.0
+xmlab171/source.jpg,Which part of the body does this image belong to?,45,45,1,45,1,45,1,9,0,0.36,0.64,X-Ray,1.0,0.0,0.0
+xmlab171/source.jpg,Does this image look abnormal?,204,204,1,204,1,204,1,204,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab171/source.jpg,What is the largest organ in the picture?,113,113,1,113,1,113,1,113,1,0.374,0.626,X-Ray,1.0,0.0,0.0
+xmlab171/source.jpg,What diseases are included in the picture?,129,41,0,41,0,41,0,102,0,0.0,0.744,X-Ray,0.0,0.0,0.136
+xmlab171/source.jpg,Where is/are the abnormality located?,96,95,0,95,0,95,0,95,0,0.0,0.756,X-Ray,0.0,0.0,0.164
+xmlab171/source.jpg,Is the lung healthy?,128,128,1,128,1,128,1,128,1,0.602,0.398,X-Ray,1.0,0.0,0.0
+xmlab171/source.jpg,Are there abnormalities in this image?,204,204,1,204,1,204,1,204,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab171/source.jpg,"Which organ is abnormal, heart or lung?",113,113,1,113,1,113,1,113,1,0.488,0.512,X-Ray,1.0,0.0,0.0
+xmlab172/source.jpg,What modality is used to take this image?,203,203,1,203,1,203,1,59,0,0.336,0.664,X-Ray,1.0,0.0,0.0
+xmlab172/source.jpg,Which part of the body does this image belong to?,45,45,1,45,1,45,1,9,0,0.418,0.582,X-Ray,1.0,0.0,0.0
+xmlab172/source.jpg,Does this image look abnormal?,204,204,1,204,1,204,1,204,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab172/source.jpg,What is the largest organ in the picture?,113,113,1,113,1,113,1,113,1,0.43,0.57,X-Ray,1.0,0.0,0.0
+xmlab172/source.jpg,What diseases are included in the picture?,81,41,0,41,0,41,0,102,0,0.0,0.72,X-Ray,0.0,0.0,0.138
+xmlab172/source.jpg,Where is/are the abnormality located?,95,95,1,95,1,95,1,95,1,0.264,0.736,X-Ray,0.836,0.16400000000000003,0.164
+xmlab172/source.jpg,Is the lung healthy?,128,128,1,128,1,128,1,128,1,0.606,0.394,X-Ray,1.0,0.0,0.0
+xmlab172/source.jpg,Are there abnormalities in this image?,204,204,1,204,1,204,1,204,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab172/source.jpg,"Which organ is abnormal, heart or lung?",113,113,1,113,1,113,1,113,1,0.506,0.494,X-Ray,1.0,0.0,0.0
+xmlab19/source.jpg,What modality is used to take this image?,125,125,1,125,1,125,1,59,0,0.322,0.678,MRI,1.0,0.0,0.0
+xmlab19/source.jpg,Which part of the body does this image belong to?,9,9,1,9,1,9,1,9,1,0.354,0.646,MRI,0.29,0.71,0.71
+xmlab19/source.jpg,What is the mr weighting in this image?,182,182,1,182,1,182,1,182,1,0.502,0.498,MRI,1.0,0.0,0.0
+xmlab19/source.jpg,How many kidneys are there in this image?,3,3,1,3,1,3,1,1,0,0.862,0.138,MRI,0.982,0.018000000000000016,0.018
+xmlab19/source.jpg,Does the picture contain liver?,204,204,1,204,1,204,1,204,1,0.992,0.008,MRI,1.0,0.0,0.0
+xmlab19/source.jpg,Does the picture contain kidney?,204,204,1,204,1,204,1,204,1,0.522,0.478,MRI,1.0,0.0,0.0
+xmlab19/source.jpg,Does the picture contain spleen?,128,204,0,204,0,204,0,204,0,0.4,0.4,MRI,0.0,0.0,0.0
+xmlab19/source.jpg,What modality is used to take this image?,125,125,1,125,1,125,1,59,0,0.322,0.678,MRI,1.0,0.0,0.0
+xmlab19/source.jpg,Which part of the body does this image belong to?,9,9,1,9,1,9,1,9,1,0.354,0.646,MRI,0.29,0.71,0.71
+xmlab19/source.jpg,What is the mr weighting in this image?,182,182,1,182,1,182,1,182,1,0.502,0.498,MRI,1.0,0.0,0.0
+xmlab19/source.jpg,How many kidneys are there in this image?,3,3,1,3,1,3,1,1,0,0.862,0.138,MRI,0.982,0.018000000000000016,0.018
+xmlab19/source.jpg,Does the picture contain liver?,204,204,1,204,1,204,1,204,1,0.992,0.008,MRI,1.0,0.0,0.0
+xmlab19/source.jpg,Does the picture contain kidney?,204,204,1,204,1,204,1,204,1,0.522,0.478,MRI,1.0,0.0,0.0
+xmlab19/source.jpg,Does the picture contain spleen?,128,204,0,204,0,204,0,204,0,0.4,0.4,MRI,0.0,0.0,0.0
+xmlab19/source.jpg,What is the organ on the left of the right kidney?,100,100,1,100,1,100,1,100,1,0.356,0.644,MRI,0.258,0.742,0.742
+xmlab200/source.jpg,What modality is used to take this image?,59,59,1,59,1,59,1,59,1,0.33,0.67,CT,0.932,0.06799999999999995,0.068
+xmlab200/source.jpg,Which part of the body does this image belong to?,9,9,1,9,1,9,1,9,1,0.324,0.676,CT,0.704,0.29600000000000004,0.296
+xmlab200/source.jpg,What is the largest organ in the picture?,100,100,1,100,1,100,1,113,0,0.29,0.71,CT,0.614,0.386,0.386
+xmlab200/source.jpg,Does the picture contain liver?,204,204,1,204,1,204,1,204,1,0.982,0.018,CT,1.0,0.0,0.0
+xmlab200/source.jpg,Does the picture contain kidney?,128,204,0,204,0,204,0,204,0,0.49,0.49,CT,0.456,-0.456,0.456
+xmlab200/source.jpg,Does the picture contain spleen?,204,204,1,204,1,204,1,204,1,0.588,0.412,CT,0.544,0.45599999999999996,0.456
+xmlab200/source.jpg,Is the liver healthy?,204,204,1,204,1,204,1,204,1,0.922,0.078,CT,0.77,0.22999999999999998,0.23
+xmlab200/source.jpg,What is the organ on the left side of this image?,100,100,1,100,1,100,1,100,1,0.342,0.658,CT,0.736,0.264,0.264
+xmlab204/source.jpg,What modality is used to take this image?,59,59,1,59,1,59,1,59,1,0.274,0.726,CT,0.928,0.07199999999999995,0.072
+xmlab204/source.jpg,Which part of the body does this image belong to?,9,9,1,9,1,9,1,9,1,0.318,0.682,CT,0.714,0.28600000000000003,0.286
+xmlab204/source.jpg,Does this image look normal?,128,128,1,128,1,128,1,128,1,0.612,0.388,CT,1.0,0.0,0.0
+xmlab204/source.jpg,What is the largest organ in the picture?,113,113,1,113,1,113,1,113,1,0.404,0.596,CT,0.214,0.786,0.786
+xmlab204/source.jpg,Does the picture contain liver?,204,204,1,204,1,204,1,204,1,0.992,0.008,CT,1.0,0.0,0.0
+xmlab204/source.jpg,Does the picture contain kidney?,128,128,1,128,1,128,1,204,0,0.448,0.552,CT,0.456,0.544,0.544
+xmlab204/source.jpg,Does the picture contain spleen?,128,128,1,128,1,128,1,204,0,0.374,0.626,CT,0.456,0.544,0.544
+xmlab204/source.jpg,Does the picture contain lung?,204,204,1,204,1,204,1,204,1,0.916,0.084,CT,0.658,0.34199999999999997,0.342
+xmlab204/source.jpg,What diseases are included in the picture?,102,102,1,102,1,102,1,102,1,0.268,0.732,CT,0.734,0.266,0.266
+xmlab204/source.jpg,Where is the liver?,185,89,0,89,0,89,0,89,0,0.0,0.684,CT,0.0,0.0,0.308
+xmlab204/source.jpg,Where is/are the abnormality located?,-1,100,0,100,0,100,0,95,0,0.0,0.73,CT,0.0,0.0,0.31
+xmlab204/source.jpg,How many kidneys in this image?,1,3,0,3,0,3,0,1,1,0.09,0.09,CT,0.348,-0.348,0.348
+xmlab204/source.jpg,Is the liver healthy?,128,204,0,204,0,204,0,204,0,0.058,0.058,CT,0.254,-0.254,0.254
+xmlab204/source.jpg,"Which is bigger in this image, lung or liver?",113,100,0,100,0,100,0,100,0,0.404,0.752,CT,0.214,-0.214,0.362
+xmlab204/source.jpg,What is the organ on the top of the body in this image?,100,113,0,113,0,75,0,75,0,0.132,0.94,CT,0.364,-0.364,0.76
+xmlab204/source.jpg,What is the scanning plane of this image?,187,187,1,187,1,187,1,187,1,0.29,0.71,CT,0.884,0.11599999999999999,0.116
+xmlab218/source.jpg,What modality is used to take this image?,59,59,1,59,1,59,1,59,1,0.318,0.682,CT,0.934,0.06599999999999995,0.066
+xmlab218/source.jpg,Which part of the body does this image belong to?,9,9,1,9,1,9,1,9,1,0.356,0.644,CT,0.716,0.28400000000000003,0.284
+xmlab218/source.jpg,Does this image look normal?,128,128,1,128,1,128,1,128,1,0.646,0.354,CT,1.0,0.0,0.0
+xmlab218/source.jpg,What is the largest organ in the picture?,113,100,0,100,0,100,0,113,1,0.444,0.716,CT,0.25,-0.25,0.394
+xmlab218/source.jpg,Does the picture contain liver?,204,204,1,204,1,204,1,204,1,0.992,0.008,CT,1.0,0.0,0.0
+xmlab218/source.jpg,Does the picture contain kidney?,128,204,0,128,1,128,1,204,0,0.506,0.506,CT,0.448,-0.448,0.448
+xmlab218/source.jpg,Does the picture contain spleen?,128,204,0,204,0,204,0,204,0,0.422,0.422,CT,0.448,-0.448,0.448
+xmlab218/source.jpg,Does the picture contain lung?,204,204,1,204,1,204,1,204,1,0.864,0.136,CT,0.676,0.32399999999999995,0.324
+xmlab218/source.jpg,Does the picture contain heart?,128,128,1,128,1,128,1,128,1,0.69,0.31,CT,1.0,0.0,0.0
+xmlab218/source.jpg,What diseases are included in the picture?,102,102,1,102,1,102,1,102,1,0.3,0.7,CT,0.748,0.252,0.252
+xmlab218/source.jpg,Where is the liver?,185,89,0,89,0,89,0,89,0,0.0,0.65,CT,0.0,0.0,0.284
+xmlab218/source.jpg,Where is/are the abnormality located?,100,100,1,100,1,100,1,95,0,0.304,0.696,CT,0.696,0.30400000000000005,0.304
+xmlab218/source.jpg,Is the liver healthy?,128,204,0,204,0,204,0,204,0,0.086,0.086,CT,0.23,-0.23,0.23
+xmlab218/source.jpg,What is the rightmost organ in this image?,93,100,0,100,0,100,0,100,0,0.0,0.688,CT,0.0,0.0,0.32
+xmlab218/source.jpg,What is the organ on the left side of this image?,160,100,0,100,0,100,0,100,0,0.05,0.634,CT,0.12,-0.12,0.252
+xmlab218/source.jpg,What is the scanning plane of this image?,187,187,1,187,1,187,1,187,1,0.346,0.654,CT,0.898,0.10199999999999998,0.102
+xmlab249/source.jpg,What modality is used to take this image?,59,59,1,59,1,59,1,59,1,0.29,0.71,CT,0.93,0.06999999999999995,0.07
+xmlab249/source.jpg,Which part of the body does this image belong to?,9,9,1,9,1,9,1,9,1,0.312,0.688,CT,0.72,0.28,0.28
+xmlab249/source.jpg,What is the largest organ in the picture?,100,100,1,100,1,100,1,113,0,0.262,0.738,CT,0.62,0.38,0.38
+xmlab249/source.jpg,Does the picture contain liver?,204,204,1,204,1,204,1,204,1,0.99,0.01,CT,1.0,0.0,0.0
+xmlab249/source.jpg,Does the picture contain kidney?,128,204,0,204,0,204,0,204,0,0.466,0.466,CT,0.47,-0.47,0.47
+xmlab249/source.jpg,Does the picture contain spleen?,128,204,0,204,0,204,0,204,0,0.376,0.376,CT,0.47,-0.47,0.47
+xmlab249/source.jpg,Does the picture contain lung?,204,204,1,204,1,204,1,204,1,0.872,0.128,CT,0.644,0.356,0.356
+xmlab249/source.jpg,Does the picture contain heart?,128,128,1,128,1,128,1,128,1,0.628,0.372,CT,1.0,0.0,0.0
+xmlab249/source.jpg,Where is the liver?,89,89,1,89,1,89,1,89,1,0.306,0.694,CT,0.712,0.28800000000000003,0.288
+xmlab249/source.jpg,How many kidneys in this image?,1,1,1,1,1,1,1,1,1,0.09,0.91,CT,0.328,0.6719999999999999,0.672
+xmlab249/source.jpg,What organ is the gray part on the left of the image?,100,100,1,100,1,100,1,100,1,0.332,0.668,CT,0.77,0.22999999999999998,0.23
+xmlab249/source.jpg,What organ is the black part on the lower right of the image?,93,100,0,100,0,160,0,100,0,0.0,0.75,CT,0.0,0.0,0.408
+xmlab249/source.jpg,What is the scanning plane of this image?,187,187,1,187,1,187,1,187,1,0.304,0.696,CT,0.898,0.10199999999999998,0.102
+xmlab255/source.jpg,What modality is used to take this image?,59,59,1,59,1,59,1,59,1,0.29,0.71,CT,0.958,0.04200000000000004,0.042
+xmlab255/source.jpg,Which part of the body does this image belong to?,9,45,0,45,0,45,0,9,1,0.324,0.57,CT,0.732,-0.732,0.774
+xmlab255/source.jpg,What is the largest organ in the picture?,113,113,1,113,1,113,1,113,1,0.438,0.562,CT,0.262,0.738,0.738
+xmlab255/source.jpg,Does the picture contain liver?,128,204,0,204,0,204,0,204,0,0.016,0.016,CT,0.0,0.0,0.0
+xmlab255/source.jpg,Does the picture contain kidney?,128,128,1,128,1,128,1,204,0,0.5,0.5,CT,0.438,0.562,0.562
+xmlab255/source.jpg,Does the picture contain spleen?,128,128,1,128,1,128,1,204,0,0.41,0.59,CT,0.438,0.562,0.562
+xmlab255/source.jpg,Does the picture contain lung?,204,204,1,204,1,204,1,204,1,0.858,0.142,CT,0.648,0.352,0.352
+xmlab255/source.jpg,Does the picture contain heart?,204,128,0,128,0,128,0,128,0,0.314,0.314,CT,0.0,0.0,0.0
+xmlab255/source.jpg,"Which is bigger in this image, heart or lung?",113,113,1,113,1,113,1,113,1,0.442,0.558,CT,0.286,0.714,0.714
+xmlab255/source.jpg,What organ is the black part on the right of the image?,93,160,0,160,0,160,0,100,0,0.0,0.898,CT,0.0,0.0,0.72
+xmlab255/source.jpg,What organ is the black part on the left of the image?,160,160,1,160,1,160,1,100,0,0.084,0.916,CT,0.292,0.708,0.708
+xmlab255/source.jpg,What is the organ on the top of the body in this image?,75,113,0,113,0,75,1,75,1,0.0,0.916,CT,0.0,0.0,0.694
+xmlab255/source.jpg,What is the scanning plane of this image?,187,187,1,187,1,187,1,187,1,0.312,0.688,CT,0.92,0.07999999999999996,0.08
+xmlab255/source.jpg,What are the white points in the black part of the body?,145,9,0,145,1,145,1,145,1,0.05,0.826,CT,0.148,-0.148,0.61
+xmlab271/source.jpg,What modality is used to take this image?,59,59,1,59,1,59,1,59,1,0.276,0.724,CT,0.938,0.062000000000000055,0.062
+xmlab271/source.jpg,Which part of the body does this image belong to?,9,9,1,9,1,9,1,9,1,0.306,0.694,CT,0.718,0.28200000000000003,0.282
+xmlab271/source.jpg,Does this image look normal?,128,128,1,128,1,128,1,128,1,0.602,0.398,CT,1.0,0.0,0.0
+xmlab271/source.jpg,What is the largest organ in the picture?,100,100,1,100,1,100,1,113,0,0.26,0.74,CT,0.62,0.38,0.38
+xmlab271/source.jpg,Does the picture contain liver?,204,204,1,204,1,204,1,204,1,0.98,0.02,CT,1.0,0.0,0.0
+xmlab271/source.jpg,Does the picture contain kidney?,204,204,1,204,1,204,1,204,1,0.506,0.494,CT,0.558,0.44199999999999995,0.442
+xmlab271/source.jpg,Does the picture contain spleen?,204,204,1,204,1,204,1,204,1,0.608,0.392,CT,0.558,0.44199999999999995,0.442
+xmlab271/source.jpg,Does the picture contain lung?,128,204,0,204,0,204,0,204,0,0.136,0.136,CT,0.318,-0.318,0.318
+xmlab271/source.jpg,Does the picture contain heart?,128,128,1,128,1,128,1,128,1,0.656,0.344,CT,1.0,0.0,0.0
+xmlab271/source.jpg,What diseases are included in the picture?,102,102,1,102,1,102,1,102,1,0.272,0.728,CT,0.738,0.262,0.262
+xmlab271/source.jpg,Where is the liver?,89,100,0,89,1,89,1,89,1,0.316,0.99,CT,0.712,-0.712,0.948
+xmlab271/source.jpg,Where is/are the abnormality located?,100,100,1,100,1,100,1,95,0,0.264,0.736,CT,0.704,0.29600000000000004,0.296
+xmlab271/source.jpg,How many kidneys in this image?,3,1,0,1,0,1,0,1,0,0.914,0.914,CT,0.662,-0.662,0.662
+xmlab271/source.jpg,"Which is the biggest in this image, liver, spleen or kidney?",100,100,1,100,1,100,1,100,1,0.32,0.68,CT,0.772,0.22799999999999998,0.228
+xmlab271/source.jpg,What organ is the gray part on the left of the image?,100,100,1,100,1,100,1,100,1,0.32,0.68,CT,0.772,0.22799999999999998,0.228
+xmlab271/source.jpg,What is the scanning plane of this image?,187,187,1,187,1,187,1,187,1,0.298,0.702,CT,0.904,0.09599999999999997,0.096
+xmlab271/source.jpg,What is the shape of the kidney in the picture?,84,100,0,100,0,84,1,84,1,0.144,0.872,CT,0.428,-0.428,0.69
+xmlab271/source.jpg,Which is the kidney?,178,100,0,100,0,178,1,178,1,0.008,0.894,CT,0.036,-0.036,0.666
+xmlab286/source.jpg,What modality is used to take this image?,59,59,1,59,1,59,1,59,1,0.332,0.668,CT,0.922,0.07799999999999996,0.078
+xmlab286/source.jpg,Which part of the body does this image belong to?,9,9,1,9,1,9,1,9,1,0.38,0.62,CT,0.702,0.29800000000000004,0.298
+xmlab286/source.jpg,Is this image abnormal?,204,204,1,204,1,204,1,204,1,1.0,0.0,CT,1.0,0.0,0.0
+xmlab286/source.jpg,What is the largest organ in the picture?,100,100,1,100,1,100,1,113,0,0.336,0.664,CT,0.602,0.398,0.398
+xmlab286/source.jpg,Does the picture contain liver?,204,204,1,204,1,204,1,204,1,0.992,0.008,CT,1.0,0.0,0.0
+xmlab286/source.jpg,Does the picture contain kidney?,204,204,1,204,1,204,1,204,1,0.53,0.47,CT,0.53,0.47,0.47
+xmlab286/source.jpg,Does the picture contain spleen?,128,204,0,204,0,204,0,204,0,0.384,0.384,CT,0.47,-0.47,0.47
+xmlab286/source.jpg,Does the picture contain lung?,128,204,0,204,0,204,0,204,0,0.112,0.112,CT,0.34,-0.34,0.34
+xmlab286/source.jpg,Does the picture contain heart?,128,128,1,128,1,128,1,128,1,0.678,0.322,CT,1.0,0.0,0.0
+xmlab286/source.jpg,What diseases are included in the picture?,-1,102,0,102,0,102,0,102,0,0.0,0.664,CT,0.0,0.0,0.262
+xmlab286/source.jpg,Where is/are the abnormality located?,-1,100,0,100,0,100,0,95,0,0.0,0.654,CT,0.0,0.0,0.304
+xmlab286/source.jpg,How many kidneys in this image?,2,1,0,1,0,1,0,1,0,0.0,0.88,CT,0.0,0.0,0.694
+xmlab286/source.jpg,Is the kidney healthy?,128,204,0,128,1,204,0,128,1,0.512,0.512,CT,0.638,-0.638,0.638
+xmlab286/source.jpg,Does the kidneys look abnormal?,204,204,1,204,1,204,1,204,1,1.0,0.0,CT,1.0,0.0,0.0
+xmlab286/source.jpg,What is the rightmost organ in this image?,91,100,0,100,0,100,0,100,0,0.0,0.648,CT,0.0,0.0,0.34
+xmlab286/source.jpg,What is the scanning plane of this image?,187,187,1,187,1,187,1,187,1,0.374,0.626,CT,0.88,0.12,0.12
+xmlab286/source.jpg,Which is the liver?,89,100,0,100,0,100,0,89,1,0.234,0.866,CT,0.342,-0.342,0.662
+xmlab286/source.jpg,Does the patient have liver cancer?,204,204,1,204,1,204,1,204,1,1.0,0.0,CT,1.0,0.0,0.0
+xmlab29/source.jpg,What modality is used to take this image?,125,125,1,59,0,125,1,59,0,0.342,0.658,MRI,1.0,0.0,0.0
+xmlab29/source.jpg,Which part of the body does this image belong to?,9,9,1,9,1,9,1,9,1,0.3,0.7,MRI,0.31,0.69,0.69
+xmlab29/source.jpg,What is the mr weighting in this image?,181,182,0,182,0,181,1,182,0,0.006,0.52,MRI,0.0,0.0,0.0
+xmlab29/source.jpg,Does the picture contain liver?,204,204,1,204,1,204,1,204,1,0.994,0.006,MRI,1.0,0.0,0.0
+xmlab29/source.jpg,Does the picture contain kidney?,128,204,0,204,0,204,0,204,0,0.528,0.528,MRI,0.0,0.0,0.0
+xmlab29/source.jpg,Does the picture contain spleen?,204,204,1,204,1,204,1,204,1,0.574,0.426,MRI,1.0,0.0,0.0
+xmlab29/source.jpg,Where is the liver?,89,89,1,89,1,89,1,89,1,0.296,0.704,MRI,0.31,0.69,0.69
+xmlab29/source.jpg,Is the liver healthy?,204,204,1,204,1,204,1,204,1,0.916,0.084,MRI,1.0,0.0,0.0
+xmlab29/source.jpg,Does the spleen look normal?,204,204,1,204,1,204,1,204,1,0.944,0.056,MRI,1.0,0.0,0.0
+xmlab29/source.jpg,What is the organ on the right side of this image?,172,100,0,100,0,100,0,100,0,0.0,0.692,MRI,0.0,0.0,0.69
+xmlab290/source.jpg,What modality is used to take this image?,59,59,1,59,1,59,1,59,1,0.306,0.694,CT,0.938,0.062000000000000055,0.062
+xmlab290/source.jpg,Which part of the body does this image belong to?,9,9,1,9,1,9,1,9,1,0.362,0.638,CT,0.722,0.278,0.278
+xmlab290/source.jpg,Does the picture contain liver?,204,204,1,204,1,204,1,204,1,0.984,0.016,CT,1.0,0.0,0.0
+xmlab290/source.jpg,Does the picture contain kidney?,128,204,0,204,0,204,0,204,0,0.482,0.482,CT,0.436,-0.436,0.436
+xmlab290/source.jpg,Does the picture contain spleen?,204,204,1,204,1,204,1,204,1,0.614,0.386,CT,0.564,0.43600000000000005,0.436
+xmlab290/source.jpg,Does the picture contain lung?,128,204,0,204,0,204,0,204,0,0.124,0.124,CT,0.318,-0.318,0.318
+xmlab290/source.jpg,Does the picture contain heart?,128,128,1,128,1,128,1,128,1,0.674,0.326,CT,1.0,0.0,0.0
+xmlab290/source.jpg,How many kidneys in this image?,3,1,0,1,0,1,0,1,0,0.882,0.882,CT,0.67,-0.67,0.67
+xmlab290/source.jpg,What is the rightmost organ in this image?,172,100,0,100,0,100,0,100,0,0.0,0.666,CT,0.0,0.0,0.314
+xmlab290/source.jpg,What organ is the gray part on the left of the image?,100,100,1,100,1,100,1,100,1,0.372,0.628,CT,0.776,0.22399999999999998,0.224
+xmlab290/source.jpg,What is the organ on the top of the body in this image?,87,100,0,100,0,100,0,75,0,0.0,0.856,CT,0.0,0.0,0.688
+xmlab290/source.jpg,What is the scanning plane of this image?,187,187,1,187,1,187,1,187,1,0.324,0.676,CT,0.902,0.09799999999999998,0.098
+xmlab290/source.jpg,Does the patient have liver cancer?,128,204,0,204,0,204,0,204,0,0.0,0.0,CT,0.0,0.0,0.0
+xmlab295/source.jpg,Is this an MRI scan?,128,128,1,128,1,204,0,128,1,0.962,0.038,X-Ray,0.892,0.10799999999999998,0.108
+xmlab295/source.jpg,Is this sagittal plane?,128,128,1,128,1,128,1,128,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab295/source.jpg,Which part of the body does this image belong to?,45,45,1,45,1,45,1,9,0,0.42,0.58,X-Ray,1.0,0.0,0.0
+xmlab295/source.jpg,Which lobe is abnormal in this image?,156,75,0,75,0,36,0,156,1,0.282,0.76,X-Ray,0.078,-0.078,0.3
+xmlab295/source.jpg,What part of the lung is the nodule located in?,199,56,0,109,0,43,0,160,0,0.0,1.0,X-Ray,0.0,0.0,1.0
+xmlab295/source.jpg,What organ system is primarily present in this image?,45,45,1,45,1,45,1,45,1,0.328,0.672,X-Ray,1.0,0.0,0.0
+xmlab295/source.jpg,Which organs appear in pairs?,113,113,1,113,1,113,1,113,1,0.462,0.538,X-Ray,0.738,0.262,0.262
+xmlab295/source.jpg,Is/Are there abnormalities in the patient's left lung?,128,204,0,204,0,204,0,204,0,0.0,0.0,X-Ray,0.0,0.0,0.0
+xmlab295/source.jpg,Is this image normal?,128,128,1,128,1,128,1,128,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab295/source.jpg,Can nodule be observed on the lower left lung in this picture?,128,204,0,204,0,204,0,128,1,0.34,0.34,X-Ray,0.038,-0.038,0.038
+xmlab295/source.jpg,What color is the lung in the picture?,20,20,1,20,1,20,1,20,1,0.518,0.482,X-Ray,1.0,0.0,0.0
+xmlab295/source.jpg,How many organs are there in this image?,3,3,1,3,1,3,1,3,1,0.932,0.068,X-Ray,1.0,0.0,0.0
+xmlab295/source.jpg,What is the effect of the main organ in this picture?,36,36,1,36,1,36,1,36,1,0.408,0.592,X-Ray,1.0,0.0,0.0
+xmlab295/source.jpg,How to prevent the occurrence of the disease on the upper right lobe of lung in this image?,151,124,0,124,0,124,0,136,0,0.0,0.672,X-Ray,0.0,0.0,0.0
+xmlab295/source.jpg,Which organs/organ in the picture belong to the circulatory system?,75,75,1,75,1,75,1,75,1,0.416,0.584,X-Ray,0.972,0.028000000000000025,0.028
+xmlab297/source.jpg,What modality is shown in this image?,203,203,1,203,1,203,1,59,0,0.32,0.68,X-Ray,1.0,0.0,0.0
+xmlab297/source.jpg,What is the scanning plane of this image?,56,56,1,56,1,56,1,187,0,0.32,0.68,X-Ray,1.0,0.0,0.0
+xmlab297/source.jpg,Do the organs in the image exist in the chest?,204,128,0,128,0,128,0,128,0,0.0,0.0,X-Ray,0.0,0.0,0.0
+xmlab297/source.jpg,Where is the abnormality in this image?,75,109,0,109,0,109,0,109,0,0.0,0.688,X-Ray,0.0,0.0,0.028
+xmlab297/source.jpg,Where is/are the cardiomegaly located?,75,36,0,36,0,112,0,75,1,0.072,0.862,X-Ray,0.16,-0.16,0.62
+xmlab297/source.jpg,What organ system is pictured?,45,45,1,45,1,45,1,45,1,0.32,0.68,X-Ray,1.0,0.0,0.0
+xmlab297/source.jpg,What organ system is primarily present in this image?,45,45,1,45,1,45,1,45,1,0.32,0.68,X-Ray,1.0,0.0,0.0
+xmlab297/source.jpg,Is/Are there abnormalities in the patient's left lung?,128,204,0,204,0,204,0,204,0,0.0,0.0,X-Ray,0.0,0.0,0.0
+xmlab297/source.jpg,Is/Are there abnormalities in the patient's right lung?,128,204,0,204,0,204,0,204,0,0.0,0.0,X-Ray,0.0,0.0,0.0
+xmlab297/source.jpg,Can cardiomegaly be observed on the lower right lung in this picture?,128,204,0,204,0,204,0,204,0,0.22,0.22,X-Ray,0.0,0.0,0.0
+xmlab297/source.jpg,What color does the right lung show in the picture?,20,20,1,20,1,20,1,20,1,0.454,0.546,X-Ray,1.0,0.0,0.0
+xmlab297/source.jpg,How many lungs are shown in this image?,3,3,1,3,1,3,1,3,1,0.944,0.056,X-Ray,1.0,0.0,0.0
+xmlab297/source.jpg,What is the function of the main organ in this picture?,36,36,1,36,1,36,1,36,1,0.31,0.69,X-Ray,0.606,0.394,0.394
+xmlab297/source.jpg,How to prevent the occurrence of the disease on the center of this image?,99,203,0,203,0,203,0,123,0,0.0,0.67,X-Ray,0.0,0.0,0.0
+xmlab297/source.jpg,Which organs/organ is part of the respiratory system in this image?,113,113,1,113,1,113,1,113,1,0.46,0.54,X-Ray,0.974,0.026000000000000023,0.026
+xmlab302/source.jpg,What imaging modality was used?,203,203,1,203,1,203,1,125,0,0.306,0.694,X-Ray,1.0,0.0,0.0
+xmlab302/source.jpg,Is this a transverse plane?,128,128,1,128,1,128,1,128,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab302/source.jpg,Where does the picture show?,45,45,1,45,1,45,1,74,0,0.356,0.644,X-Ray,1.0,0.0,0.0
+xmlab302/source.jpg,"Which side of lung is abnormal in this image,left or right?",89,75,0,75,0,36,0,156,0,0.304,0.8,X-Ray,0.0,0.0,0.398
+xmlab302/source.jpg,Where is/are the infiltration located?,109,109,1,109,1,109,1,109,1,0.106,0.894,X-Ray,0.356,0.644,0.644
+xmlab302/source.jpg,What organ system is primarily present in this image?,45,45,1,45,1,45,1,45,1,0.306,0.694,X-Ray,1.0,0.0,0.0
+xmlab302/source.jpg,Is this a study of the chest?,204,128,0,128,0,128,0,128,0,0.326,0.326,X-Ray,0.19,-0.19,0.19
+xmlab302/source.jpg,Is the lung abnormal?,204,204,1,204,1,204,1,204,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab302/source.jpg,What diseases are included in the picture?,-1,41,0,41,0,41,0,102,0,0.0,0.734,X-Ray,0.0,0.0,0.15
+xmlab302/source.jpg,Can infiltration be observed on the upper right lung in this picture?,128,204,0,204,0,204,0,128,1,0.08,0.08,X-Ray,0.0,0.0,0.0
+xmlab302/source.jpg,What color does the right lung show in the picture?,20,20,1,20,1,20,1,20,1,0.436,0.564,X-Ray,1.0,0.0,0.0
+xmlab302/source.jpg,How many existing lungs in this image?,3,3,1,3,1,3,1,3,1,0.804,0.196,X-Ray,1.0,0.0,0.0
+xmlab302/source.jpg,What is the effect of the main organ in this picture?,36,36,1,36,1,36,1,36,1,0.354,0.646,X-Ray,1.0,0.0,0.0
+xmlab302/source.jpg,What is the main cause of the disease on the lower left of the lung in the picture?,-1,36,0,36,0,15,0,75,0,0.0,0.89,X-Ray,0.0,0.0,0.636
+xmlab302/source.jpg,Which organs/organ in the picture belong to the respiratory system?,113,45,0,113,1,75,0,113,1,0.222,0.818,X-Ray,0.39,-0.39,0.39
+xmlab318/source.jpg,What modality is shown in this image?,203,203,1,203,1,203,1,59,0,0.326,0.674,X-Ray,1.0,0.0,0.0
+xmlab318/source.jpg,What scanning plane does this image belong to?,56,56,1,56,1,56,1,188,0,0.326,0.674,X-Ray,1.0,0.0,0.0
+xmlab318/source.jpg,Which part of the human body is the organ located in the image?,45,45,1,45,1,45,1,74,0,0.398,0.602,X-Ray,1.0,0.0,0.0
+xmlab318/source.jpg,Which lobe is normal in this image?,156,113,0,113,0,36,0,156,1,0.14,0.646,X-Ray,0.0,0.0,0.09
+xmlab318/source.jpg,Which part of the chest is the effusion located in?,89,45,0,45,0,109,0,75,0,0.2,0.674,X-Ray,0.0,0.0,0.0
+xmlab318/source.jpg,What organ system is primarily present in this image?,45,45,1,45,1,45,1,45,1,0.326,0.674,X-Ray,1.0,0.0,0.0
+xmlab318/source.jpg,Which organ system is imaged?,45,45,1,45,1,45,1,74,0,0.326,0.674,X-Ray,1.0,0.0,0.0
+xmlab318/source.jpg,What diseases are included in the picture?,141,41,0,41,0,41,0,102,0,0.0,0.714,X-Ray,0.0,0.0,0.126
+xmlab318/source.jpg,Is/Are there abnormalities in the patient's left chest?,204,204,1,204,1,204,1,204,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab318/source.jpg,Can effusion be observed on the right chest in this picture?,128,204,0,204,0,204,0,204,0,0.076,0.076,X-Ray,0.0,0.0,0.0
+xmlab318/source.jpg,What color is the lung in the picture?,20,20,1,20,1,20,1,20,1,0.498,0.502,X-Ray,1.0,0.0,0.0
+xmlab318/source.jpg,How many lungs are shown in this image?,3,3,1,3,1,3,1,3,1,0.94,0.06,X-Ray,1.0,0.0,0.0
+xmlab318/source.jpg,What can the organ with black color in this image be used for?,36,45,0,45,0,45,0,36,1,0.014,0.674,X-Ray,0.0,0.0,0.0
+xmlab318/source.jpg,What is the main cause of the disease on the left of the chest in the picture?,82,15,0,15,0,15,0,148,0,0.0,0.852,X-Ray,0.0,0.0,0.508
+xmlab318/source.jpg,Which organs/organ is part of the circulatory system in this image?,75,75,1,75,1,75,1,75,1,0.266,0.734,X-Ray,0.646,0.354,0.354
+xmlab323/source.jpg,What imaging modality was used?,203,203,1,203,1,203,1,125,0,0.292,0.708,X-Ray,1.0,0.0,0.0
+xmlab323/source.jpg,"Which plane is the image scanned, transverse plane or coronal plane?",56,56,1,56,1,56,1,56,1,0.292,0.708,X-Ray,1.0,0.0,0.0
+xmlab323/source.jpg,Do the organs in the image exist in the chest?,204,128,0,128,0,128,0,128,0,0.0,0.0,X-Ray,0.0,0.0,0.0
+xmlab323/source.jpg,Where is the abnormality in this image?,109,109,1,109,1,109,1,109,1,0.276,0.724,X-Ray,0.954,0.04600000000000004,0.046
+xmlab323/source.jpg,Where is the pneumonia in the lung of this image?,109,109,1,109,1,109,1,109,1,0.292,0.708,X-Ray,1.0,0.0,0.0
+xmlab323/source.jpg,Which organ system is imaged?,45,45,1,45,1,45,1,74,0,0.292,0.708,X-Ray,1.0,0.0,0.0
+xmlab323/source.jpg,What organ system is primarily present in this image?,45,45,1,45,1,45,1,45,1,0.292,0.708,X-Ray,1.0,0.0,0.0
+xmlab323/source.jpg,Does the patient have any abnormalities?,204,204,1,204,1,204,1,204,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab323/source.jpg,Is the lung normal appearing?,128,204,0,204,0,204,0,128,1,0.438,0.438,X-Ray,0.308,-0.308,0.308
+xmlab323/source.jpg,Can pneumonia be observed on the upper right lung in this picture?,128,204,0,204,0,204,0,128,1,0.202,0.202,X-Ray,0.026,-0.026,0.026
+xmlab323/source.jpg,What color does the right lung show in the picture?,20,20,1,20,1,20,1,20,1,0.422,0.578,X-Ray,1.0,0.0,0.0
+xmlab323/source.jpg,How many existing lungs in this image?,3,3,1,3,1,3,1,3,1,0.834,0.166,X-Ray,1.0,0.0,0.0
+xmlab323/source.jpg,What can the organ with black color in this image be used for?,36,45,0,45,0,36,1,36,1,0.008,0.708,X-Ray,0.0,0.0,0.0
+xmlab323/source.jpg,What is the main cause of the disease on the lower left of the lung in the picture?,17,36,0,36,0,15,0,75,0,0.0,0.898,X-Ray,0.0,0.0,0.64
+xmlab323/source.jpg,Which organs/organ in the picture belong to the circulatory system?,75,75,1,75,1,36,0,75,1,0.374,0.626,X-Ray,0.966,0.03400000000000003,0.034
+xmlab333/source.jpg,Is this an MRI scan?,128,128,1,128,1,128,1,128,1,0.962,0.038,X-Ray,0.898,0.10199999999999998,0.102
+xmlab333/source.jpg,What is the scanning plane of this image?,56,56,1,56,1,56,1,187,0,0.33,0.67,X-Ray,1.0,0.0,0.0
+xmlab333/source.jpg,Do the organs in the image exist in the chest?,204,128,0,128,0,128,0,128,0,0.0,0.0,X-Ray,0.0,0.0,0.0
+xmlab333/source.jpg,Which lobe is abnormal in this image?,23,36,0,36,0,36,0,156,0,0.0,0.948,X-Ray,0.0,0.0,0.806
+xmlab333/source.jpg,What part of the lung is the mass located in in this image?,160,113,0,36,0,36,0,160,1,0.044,0.958,X-Ray,0.0,0.0,0.966
+xmlab333/source.jpg,Is this a study of the chest?,204,128,0,128,0,128,0,128,0,0.28,0.28,X-Ray,0.18,-0.18,0.18
+xmlab333/source.jpg,What organ system is pictured?,45,45,1,45,1,45,1,45,1,0.33,0.67,X-Ray,1.0,0.0,0.0
+xmlab333/source.jpg,Is the lung healthy?,128,128,1,128,1,128,1,128,1,0.632,0.368,X-Ray,1.0,0.0,0.0
+xmlab333/source.jpg,Is/Are there abnormalities in the patient's right lung?,204,204,1,204,1,204,1,204,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab333/source.jpg,Can mass be observed on the right lung in this picture?,204,128,0,128,0,128,0,128,0,0.41,0.41,X-Ray,0.276,-0.276,0.276
+xmlab333/source.jpg,What color is the lung in the picture?,20,20,1,20,1,20,1,20,1,0.516,0.484,X-Ray,1.0,0.0,0.0
+xmlab333/source.jpg,How many lungs are shown in this image?,3,3,1,3,1,3,1,3,1,0.95,0.05,X-Ray,1.0,0.0,0.0
+xmlab333/source.jpg,How much damage will be caused to the body taking such an image?,8,203,0,8,1,8,1,126,0,0.174,0.88,X-Ray,0.452,-0.452,0.6
+xmlab333/source.jpg,How to prevent the occurrence of the disease on the right lobe of lung in this image?,85,124,0,124,0,124,0,135,0,0.0,0.67,X-Ray,0.0,0.0,0.0
+xmlab333/source.jpg,Which organs/organ is part of the circulatory system in this image?,75,113,0,75,1,75,1,75,1,0.31,0.788,X-Ray,0.638,-0.638,0.638
+xmlab356/source.jpg,"Which type of modality is shown about this image, MRI, CT or X-Ray?",203,203,1,203,1,203,1,125,0,0.344,0.656,X-Ray,1.0,0.0,0.0
+xmlab356/source.jpg,"Which plane is the image scanned, transverse plane or coronal plane?",56,56,1,56,1,56,1,56,1,0.344,0.656,X-Ray,1.0,0.0,0.0
+xmlab356/source.jpg,Where does the image represent in the body?,45,45,1,45,1,45,1,74,0,0.408,0.592,X-Ray,1.0,0.0,0.0
+xmlab356/source.jpg,Which side of chest is abnormal in this image?,43,156,0,156,0,156,0,156,0,0.0,0.76,X-Ray,0.0,0.0,0.748
+xmlab356/source.jpg,Where is/are the cardiomegaly located?,75,109,0,109,0,109,0,75,1,0.09,0.864,X-Ray,0.13,-0.13,0.586
+xmlab356/source.jpg,What organ system is primarily present in this image?,45,45,1,45,1,45,1,45,1,0.344,0.656,X-Ray,1.0,0.0,0.0
+xmlab356/source.jpg,Is this a study of the chest?,204,204,1,204,1,204,1,128,0,0.318,0.682,X-Ray,0.154,0.846,0.846
+xmlab356/source.jpg,Are there abnormalities in this image?,204,204,1,204,1,204,1,204,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab356/source.jpg,Is the lung healthy?,128,128,1,128,1,128,1,128,1,0.616,0.384,X-Ray,1.0,0.0,0.0
+xmlab356/source.jpg,Can cardiomegaly be observed on the heart in this picture?,204,204,1,204,1,204,1,204,1,0.786,0.214,X-Ray,1.0,0.0,0.0
+xmlab356/source.jpg,What color is the lung in the picture?,20,20,1,20,1,20,1,20,1,0.516,0.484,X-Ray,1.0,0.0,0.0
+xmlab356/source.jpg,How many organs are there in this image?,3,3,1,3,1,3,1,3,1,0.938,0.062,X-Ray,1.0,0.0,0.0
+xmlab356/source.jpg,What is the effect of the center organ in this picture?,144,36,0,36,0,36,0,144,1,0.0,0.592,X-Ray,0.0,0.0,0.0
+xmlab356/source.jpg,How to prevent the occurrence of the disease on the heart in this image?,99,20,0,20,0,20,0,128,0,0.0,0.656,X-Ray,0.0,0.0,0.0
+xmlab356/source.jpg,Which organs/organ is part of the circulatory system in this image?,75,75,1,75,1,75,1,75,1,0.324,0.676,X-Ray,0.622,0.378,0.378
+xmlab369/source.jpg,How was this image taken?,203,203,1,203,1,203,1,203,1,0.35,0.65,X-Ray,1.0,0.0,0.0
+xmlab369/source.jpg,"Which plane is the image scanned, transverse plane or coronal plane?",56,56,1,56,1,56,1,56,1,0.35,0.65,X-Ray,1.0,0.0,0.0
+xmlab369/source.jpg,Do the organs in the image exist in the neck?,128,128,1,128,1,128,1,128,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab369/source.jpg,Where is the heart in this image?,43,45,0,45,0,109,0,75,0,0.0,0.65,X-Ray,0.0,0.0,0.0
+xmlab369/source.jpg,Where is the effusion?,93,45,0,45,0,45,0,74,0,0.0,0.644,X-Ray,0.0,0.0,0.0
+xmlab369/source.jpg,Which organ system is imaged?,45,45,1,45,1,45,1,74,0,0.35,0.65,X-Ray,1.0,0.0,0.0
+xmlab369/source.jpg,Is this a study of the head?,128,128,1,128,1,128,1,128,1,0.69,0.31,X-Ray,1.0,0.0,0.0
+xmlab369/source.jpg,Is the lung normal appearing?,128,204,0,128,1,204,0,128,1,0.398,0.398,X-Ray,0.342,-0.342,0.342
+xmlab369/source.jpg,What diseases are included in the picture?,141,41,0,41,0,41,0,102,0,0.0,0.682,X-Ray,0.0,0.0,0.146
+xmlab369/source.jpg,Can effusion be observed on the left lung in this picture?,204,204,1,204,1,204,1,204,1,0.944,0.056,X-Ray,1.0,0.0,0.0
+xmlab369/source.jpg,What color is the lung in the picture?,20,20,1,20,1,20,1,20,1,0.498,0.502,X-Ray,1.0,0.0,0.0
+xmlab369/source.jpg,How many lungs are shown in this image?,3,3,1,3,1,3,1,3,1,0.94,0.06,X-Ray,1.0,0.0,0.0
+xmlab369/source.jpg,What is the effect of the center organ in this picture?,144,36,0,36,0,36,0,144,1,0.0,0.606,X-Ray,0.0,0.0,0.0
+xmlab369/source.jpg,How to treat the disease located on the left of lung in this image?,124,124,1,124,1,124,1,124,1,0.35,0.65,X-Ray,1.0,0.0,0.0
+xmlab369/source.jpg,Which organs/organ in the picture belong to the respiratory system?,113,45,0,113,1,113,1,113,1,0.214,0.756,X-Ray,0.364,-0.364,0.364
+xmlab370/source.jpg,"Which type of modality is shown about this image, MRI, CT or X-Ray?",203,203,1,203,1,203,1,125,0,0.296,0.704,X-Ray,1.0,0.0,0.0
+xmlab370/source.jpg,Is this sagittal plane?,128,128,1,128,1,128,1,128,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab370/source.jpg,Which part do the organs in this image locate from the aspect of the whole body?,45,45,1,45,1,45,1,45,1,0.38,0.62,X-Ray,1.0,0.0,0.0
+xmlab370/source.jpg,Where is the abnormality in this image?,160,109,0,109,0,109,0,109,0,0.096,0.716,X-Ray,0.0,0.0,0.036
+xmlab370/source.jpg,Where is the pneumothorax in the lung?,160,45,0,109,0,109,0,109,0,0.044,0.792,X-Ray,0.0,0.0,0.314
+xmlab370/source.jpg,Is this a study of the chest?,204,128,0,128,0,128,0,128,0,0.296,0.296,X-Ray,0.222,-0.222,0.222
+xmlab370/source.jpg,Which organs appear in pairs?,113,113,1,113,1,113,1,113,1,0.446,0.554,X-Ray,0.746,0.254,0.254
+xmlab370/source.jpg,Does the patient have any abnormalities?,204,204,1,204,1,204,1,204,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab370/source.jpg,Is/Are there abnormalities in the patient's right lung?,204,204,1,204,1,204,1,204,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab370/source.jpg,Can pneumothorax be observed on the right lung in this picture?,204,204,1,204,1,204,1,128,0,0.616,0.384,X-Ray,0.792,0.20799999999999996,0.208
+xmlab370/source.jpg,What color does the left lung show in the picture?,20,20,1,20,1,20,1,20,1,0.426,0.574,X-Ray,1.0,0.0,0.0
+xmlab370/source.jpg,How many lungs are shown in this image?,3,3,1,3,1,3,1,3,1,0.95,0.05,X-Ray,1.0,0.0,0.0
+xmlab370/source.jpg,How much damage will be caused to the body taking such an image?,8,8,1,8,1,8,1,126,0,0.122,0.878,X-Ray,0.472,0.528,0.528
+xmlab370/source.jpg,What kind of symptoms will the disease on the right lung bring to the patient?,47,15,0,15,0,15,0,201,0,0.0,0.954,X-Ray,0.0,0.0,0.852
+xmlab370/source.jpg,Which organs/organ in the picture belong to the circulatory system?,75,75,1,75,1,75,1,75,1,0.388,0.612,X-Ray,0.97,0.030000000000000027,0.03
+xmlab373/source.jpg,Is this image taken via X-Ray?,204,204,1,204,1,204,1,128,0,0.592,0.408,X-Ray,0.972,0.028000000000000025,0.028
+xmlab373/source.jpg,What is the scanning plane of this image?,56,56,1,56,1,56,1,187,0,0.29,0.71,X-Ray,1.0,0.0,0.0
+xmlab373/source.jpg,Do the organs in the image exist in the chest?,204,128,0,128,0,128,0,128,0,0.0,0.0,X-Ray,0.0,0.0,0.0
+xmlab373/source.jpg,Which lobe is abnormal in this image?,156,75,0,75,0,36,0,156,1,0.288,0.8,X-Ray,0.082,-0.082,0.32
+xmlab373/source.jpg,What part of the lung is the pneumonia located in?,112,45,0,45,0,109,0,160,0,0.0,0.736,X-Ray,0.0,0.0,0.1
+xmlab373/source.jpg,Is this a study of the chest?,204,128,0,128,0,128,0,128,0,0.318,0.318,X-Ray,0.218,-0.218,0.218
+xmlab373/source.jpg,Which organs appear in pairs?,113,113,1,113,1,113,1,113,1,0.426,0.574,X-Ray,0.726,0.274,0.274
+xmlab373/source.jpg,What diseases are included in the picture?,142,41,0,41,0,41,0,102,0,0.0,0.756,X-Ray,0.0,0.0,0.138
+xmlab373/source.jpg,Is/Are there abnormalities in the patient's right lung?,204,204,1,204,1,204,1,204,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab373/source.jpg,Can pneumonia be observed on the upper left lung in this picture?,128,204,0,204,0,204,0,128,1,0.188,0.188,X-Ray,0.028,-0.028,0.028
+xmlab373/source.jpg,What color does the left lung show in the picture?,20,20,1,20,1,20,1,20,1,0.424,0.576,X-Ray,1.0,0.0,0.0
+xmlab373/source.jpg,How many organs are there in this image?,3,3,1,3,1,3,1,3,1,0.928,0.072,X-Ray,1.0,0.0,0.0
+xmlab373/source.jpg,What is the effect of the center organ in this picture?,144,36,0,36,0,36,0,144,1,0.0,0.634,X-Ray,0.0,0.0,0.0
+xmlab373/source.jpg,What is the main cause of the disease on the lower right of the lung in the picture?,17,109,0,109,0,15,0,148,0,0.0,0.71,X-Ray,0.0,0.0,0.0
+xmlab373/source.jpg,Which organs/organ is part of the respiratory system in this image?,113,113,1,113,1,113,1,113,1,0.448,0.552,X-Ray,0.962,0.038000000000000034,0.038
+xmlab387/source.jpg,What modality is shown in this image?,203,203,1,203,1,203,1,59,0,0.32,0.68,X-Ray,1.0,0.0,0.0
+xmlab387/source.jpg,Is this a transverse plane?,128,128,1,128,1,128,1,128,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab387/source.jpg,Where does the image represent in the body?,45,45,1,45,1,45,1,74,0,0.372,0.628,X-Ray,1.0,0.0,0.0
+xmlab387/source.jpg,Where is the abnormality in this image?,75,109,0,109,0,109,0,109,0,0.0,0.69,X-Ray,0.0,0.0,0.036
+xmlab387/source.jpg,What part of the chest is the cardiomegaly located in?,75,20,0,20,0,8,0,75,1,0.0,0.68,X-Ray,0.0,0.0,0.0
+xmlab387/source.jpg,What is the main organ in the image?,113,45,0,113,1,45,0,113,1,0.392,1.0,X-Ray,1.0,-1.0,1.0
+xmlab387/source.jpg,What is the organ system visualized?,45,45,1,45,1,45,1,74,0,0.406,0.594,X-Ray,1.0,0.0,0.0
+xmlab387/source.jpg,Is the lung abnormal?,204,204,1,204,1,204,1,204,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab387/source.jpg,Is the lung healthy?,128,128,1,128,1,128,1,128,1,0.602,0.398,X-Ray,1.0,0.0,0.0
+xmlab387/source.jpg,Can cardiomegaly be observed in this picture?,204,204,1,204,1,204,1,204,1,0.858,0.142,X-Ray,1.0,0.0,0.0
+xmlab387/source.jpg,What color is the lung in the picture?,20,20,1,20,1,20,1,20,1,0.508,0.492,X-Ray,1.0,0.0,0.0
+xmlab387/source.jpg,How many lungs are shown in this image?,3,3,1,3,1,3,1,3,1,0.96,0.04,X-Ray,1.0,0.0,0.0
+xmlab387/source.jpg,What is the effect of the center organ in this picture?,144,36,0,36,0,144,1,144,1,0.0,0.616,X-Ray,0.0,0.0,0.0
+xmlab387/source.jpg,What kind of symptoms will the disease on the heart bring to the patient?,48,20,0,20,0,41,0,128,0,0.0,0.69,X-Ray,0.0,0.0,0.036
+xmlab387/source.jpg,Which organs/organ in the picture belong to the circulatory system?,75,75,1,75,1,75,1,75,1,0.41,0.59,X-Ray,0.98,0.020000000000000018,0.02
+xmlab393/source.jpg,Is this image taken via X-Ray?,204,204,1,204,1,204,1,128,0,0.56,0.44,X-Ray,0.976,0.02400000000000002,0.024
+xmlab393/source.jpg,In what plane is this image scanned?,56,56,1,56,1,56,1,188,0,0.252,0.748,X-Ray,1.0,0.0,0.0
+xmlab393/source.jpg,Where does the image represent in the body?,45,45,1,45,1,45,1,74,0,0.296,0.704,X-Ray,1.0,0.0,0.0
+xmlab393/source.jpg,Where is the heart in this image?,43,45,0,45,0,109,0,75,0,0.0,0.748,X-Ray,0.0,0.0,0.0
+xmlab393/source.jpg,What part of the chest is the effusion located in?,109,45,0,45,0,109,1,109,1,0.0,0.748,X-Ray,0.0,0.0,0.0
+xmlab393/source.jpg,Which organs appear in pairs?,113,113,1,113,1,113,1,113,1,0.394,0.606,X-Ray,0.766,0.23399999999999999,0.234
+xmlab393/source.jpg,Which organ system is imaged?,45,45,1,45,1,45,1,74,0,0.252,0.748,X-Ray,1.0,0.0,0.0
+xmlab393/source.jpg,Is/Are there abnormalities in the patient's left lung?,204,204,1,204,1,204,1,204,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab393/source.jpg,Is this image normal?,128,128,1,128,1,128,1,128,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab393/source.jpg,Can effusion be observed on the upper right lung in this picture?,128,204,0,204,0,204,0,204,0,0.102,0.102,X-Ray,0.0,0.0,0.0
+xmlab393/source.jpg,What color does the right lung show in the picture?,20,20,1,20,1,20,1,20,1,0.376,0.624,X-Ray,1.0,0.0,0.0
+xmlab393/source.jpg,How many lungs are shown in this image?,3,3,1,3,1,3,1,3,1,0.936,0.064,X-Ray,1.0,0.0,0.0
+xmlab393/source.jpg,What is the function of the main organ in this picture?,36,36,1,36,1,36,1,36,1,0.274,0.726,X-Ray,0.59,0.41000000000000003,0.41
+xmlab393/source.jpg,How to prevent the occurrence of the disease on the lower left lobe of lung in this image?,99,124,0,124,0,124,0,136,0,0.0,0.748,X-Ray,0.0,0.0,0.0
+xmlab393/source.jpg,Which organs/organ in the picture belong to the respiratory system?,113,113,1,113,1,113,1,113,1,0.204,0.796,X-Ray,0.348,0.652,0.652
+xmlab40/source.jpg,What modality is used to take this image?,125,125,1,125,1,125,1,59,0,0.34,0.66,MRI,1.0,0.0,0.0
+xmlab40/source.jpg,Which part of the body does this image belong to?,9,9,1,9,1,9,1,9,1,0.378,0.622,MRI,0.346,0.654,0.654
+xmlab40/source.jpg,What is the mr weighting in this image?,181,182,0,182,0,181,1,182,0,0.01,0.486,MRI,0.0,0.0,0.0
+xmlab40/source.jpg,Does the picture contain liver?,204,204,1,204,1,204,1,204,1,0.992,0.008,MRI,1.0,0.0,0.0
+xmlab40/source.jpg,Does the picture contain kidney?,204,204,1,204,1,204,1,204,1,0.512,0.488,MRI,1.0,0.0,0.0
+xmlab40/source.jpg,Does the picture contain spleen?,128,204,0,204,0,204,0,204,0,0.4,0.4,MRI,0.0,0.0,0.0
+xmlab40/source.jpg,Where is the liver?,89,89,1,89,1,89,1,89,1,0.382,0.618,MRI,0.346,0.654,0.654
+xmlab40/source.jpg,How many kidneys in this image?,3,3,1,1,0,1,0,1,0,0.898,0.102,MRI,1.0,0.0,0.0
+xmlab40/source.jpg,Is the liver healthy?,204,204,1,204,1,204,1,204,1,0.916,0.084,MRI,1.0,0.0,0.0
+xmlab40/source.jpg,Does the kidneys look normal?,204,204,1,204,1,204,1,204,1,0.942,0.058,MRI,1.0,0.0,0.0
+xmlab41/source.jpg,What modality is used to take this image?,125,125,1,125,1,125,1,59,0,0.358,0.642,MRI,1.0,0.0,0.0
+xmlab41/source.jpg,Which part of the body does this image belong to?,27,74,0,74,0,74,0,9,0,0.0,0.776,MRI,0.0,0.0,0.338
+xmlab41/source.jpg,What is the mr weighting in this image?,182,182,1,182,1,182,1,182,1,0.524,0.476,MRI,1.0,0.0,0.0
+xmlab41/source.jpg,What is the main organ in the image?,27,27,1,27,1,27,1,113,0,0.246,0.754,MRI,0.644,0.356,0.356
+xmlab41/source.jpg,What is the largest organ in the picture?,27,27,1,27,1,27,1,113,0,0.272,0.728,MRI,0.716,0.28400000000000003,0.284
+xmlab41/source.jpg,Does the picture contain brian?,204,204,1,204,1,204,1,204,1,0.854,0.146,MRI,1.0,0.0,0.0
+xmlab41/source.jpg,What diseases are included in the picture?,32,30,0,30,0,30,0,102,0,0.0,0.844,MRI,0.0,0.0,0.586
+xmlab41/source.jpg,Does the brain look abnormal?,204,204,1,204,1,204,1,204,1,1.0,0.0,MRI,1.0,0.0,0.0
+xmlab41/source.jpg,Where is/are the abnormality located?,193,92,0,92,0,92,0,95,0,0.0,0.8,MRI,0.0,0.0,0.374
+xmlab417/source.jpg,Is this image taken via CT?,204,128,0,128,0,128,0,128,0,0.0,0.0,CT,0.0,0.0,0.0
+xmlab417/source.jpg,Is this a transverse section?,204,128,0,128,0,128,0,204,1,0.418,0.418,CT,0.034,-0.034,0.034
+xmlab417/source.jpg,Which part of the body does this image belong to?,74,9,0,9,0,9,0,9,0,0.262,0.664,CT,0.066,-0.066,0.302
+xmlab417/source.jpg,What organ is the white part on the top of the image?,119,27,0,27,0,137,0,100,0,0.0,0.734,CT,0.0,0.0,0.934
+xmlab417/source.jpg,Which organ system is imaged?,74,74,1,74,1,74,1,74,1,0.334,0.666,CT,0.152,0.848,0.848
+xmlab417/source.jpg,Is there a liver in the image?,128,128,1,128,1,128,1,204,0,0.142,0.858,CT,0.394,0.606,0.606
+xmlab417/source.jpg,Is there an esophagus in this image?,128,128,1,128,1,128,1,204,0,0.108,0.892,CT,0.274,0.726,0.726
+xmlab417/source.jpg,What color does the spinal cord show in the picture?,71,20,0,20,0,71,1,71,1,0.188,0.53,CT,0.524,-0.524,0.586
+xmlab417/source.jpg,What is the largest organ in the picture?,27,27,1,27,1,27,1,113,0,0.3,0.7,CT,0.096,0.904,0.904
+xmlab417/source.jpg,How much damage will be caused to the body taking such an image?,126,130,0,130,0,130,0,126,1,0.264,0.706,CT,0.812,-0.812,0.934
+xmlab417/source.jpg,Which organs/organ in the picture belong to nervous system?,171,74,0,74,0,74,0,45,0,0.066,0.664,CT,0.2,-0.2,0.848
+xmlab417/source.jpg,Does the picture contain the organ that could be used for digesting food?,128,128,1,128,1,128,1,128,1,0.794,0.206,CT,1.0,0.0,0.0
+xmlab423/source.jpg,How was this image taken?,59,59,1,59,1,59,1,203,0,0.31,0.69,CT,0.9,0.09999999999999998,0.1
+xmlab423/source.jpg,In what plane is this image scanned?,188,188,1,188,1,188,1,188,1,0.696,0.304,CT,1.0,0.0,0.0
+xmlab423/source.jpg,Do the organs in the image exist in the neck?,204,128,0,128,0,128,0,128,0,0.0,0.0,CT,0.0,0.0,0.0
+xmlab423/source.jpg,Which is larynx in this image?,21,128,0,128,0,128,0,128,0,0.0,0.642,CT,0.0,0.0,0.378
+xmlab423/source.jpg,Is this a study of the pelvic cavity?,128,128,1,128,1,128,1,128,1,1.0,0.0,CT,1.0,0.0,0.0
+xmlab423/source.jpg,What organ is the on the top of the image?,88,100,0,100,0,137,0,100,0,0.0,0.678,CT,0.0,0.0,0.384
+xmlab423/source.jpg,Are/Is there kidneys in the picture?,128,128,1,128,1,128,1,128,1,0.896,0.104,CT,1.0,0.0,0.0
+xmlab423/source.jpg,Does the temporal lobe appear in this image?,128,128,1,128,1,128,1,204,0,0.28,0.72,CT,0.804,0.19599999999999995,0.196
+xmlab423/source.jpg,What color does the spinal cord show in the picture?,71,20,0,20,0,71,1,71,1,0.204,0.558,CT,0.486,-0.486,0.562
+xmlab423/source.jpg,What is the shape of larynx about this patient?,84,52,0,52,0,52,0,84,1,0.054,0.714,CT,0.144,-0.144,0.506
+xmlab423/source.jpg,What is the effect of the black hollow tissue in this picture?,200,102,0,102,0,102,0,202,0,0.0,0.696,CT,0.0,0.0,0.384
+xmlab423/source.jpg,Which organs/organ is part of the respiratory system in this image?,88,75,0,75,0,171,0,113,0,0.0,0.926,CT,0.0,0.0,0.742
+xmlab423/source.jpg,Are there some organs controlling heartbeat and breathing in this image?,128,128,1,128,1,128,1,128,1,0.906,0.094,CT,1.0,0.0,0.0
+xmlab423/source.jpg,Are there organs in the picture that can deliver food?,204,128,0,128,0,128,0,128,0,0.082,0.082,CT,0.0,0.0,0.0
+xmlab425/source.jpg,What imaging modality was used?,59,59,1,59,1,59,1,125,0,0.29,0.71,CT,0.902,0.09799999999999998,0.098
+xmlab425/source.jpg,Is this a transverse plane?,204,128,0,128,0,128,0,128,0,0.0,0.0,CT,0.0,0.0,0.0
+xmlab425/source.jpg,Do the organs in the image exist in the neck?,204,128,0,128,0,128,0,128,0,0.0,0.0,CT,0.0,0.0,0.0
+xmlab425/source.jpg,Which is larynx in this image?,21,128,0,128,0,128,0,128,0,0.0,0.672,CT,0.0,0.0,0.434
+xmlab425/source.jpg,What organ system is pictured?,127,74,0,128,0,128,0,45,0,0.0,0.674,CT,0.0,0.0,0.834
+xmlab425/source.jpg,Does the picture contain brain stem?,128,128,1,128,1,128,1,204,0,0.324,0.676,CT,0.638,0.362,0.362
+xmlab425/source.jpg,Does the trachea exist in this picture?,128,128,1,128,1,128,1,128,1,0.57,0.43,CT,0.798,0.20199999999999996,0.202
+xmlab425/source.jpg,What is the shape of spinal cord in this image?,84,52,0,52,0,52,0,52,0,0.0,0.644,CT,0.0,0.0,0.098
+xmlab425/source.jpg,What role does the black hollow tissue play in the human body?,200,137,0,137,0,137,0,36,0,0.0,0.848,CT,0.0,0.0,0.48
+xmlab425/source.jpg,Which organs/organ in the picture belong to the nervous system?,171,74,0,74,0,171,1,45,0,0.05,0.686,CT,0.178,-0.178,0.834
+xmlab425/source.jpg,Does the picture contain the organ that could be used for discharging waste?,128,128,1,128,1,128,1,128,1,0.922,0.078,CT,1.0,0.0,0.0
+xmlab425/source.jpg,Are there organs in the picture that can perceive things?,128,128,1,128,1,128,1,128,1,0.53,0.47,CT,1.0,0.0,0.0
+xmlab441/source.jpg,What type of medical image is this?,125,125,1,125,1,125,1,125,1,0.178,0.822,MRI,0.488,0.512,0.512
+xmlab441/source.jpg,Is this a T1 weighted or T2 weighted MRI image?,182,182,1,182,1,181,0,182,1,0.156,0.844,MRI,0.508,0.492,0.492
+xmlab441/source.jpg,Is this sagittal plane?,128,128,1,128,1,128,1,128,1,1.0,0.0,MRI,1.0,0.0,0.0
+xmlab441/source.jpg,Which part of the human body is the organ located in the image?,74,74,1,74,1,74,1,74,1,0.328,0.672,MRI,0.78,0.21999999999999997,0.22
+xmlab441/source.jpg,Where is the brain tumor?,194,74,0,92,0,92,0,92,0,0.0,0.926,MRI,0.0,0.0,0.816
+xmlab441/source.jpg,What organ system is pictured?,74,74,1,74,1,74,1,45,0,0.362,0.638,MRI,0.86,0.14,0.14
+xmlab441/source.jpg,Is the brain healthy?,128,204,0,204,0,204,0,204,0,0.194,0.194,MRI,0.0,0.0,0.0
+xmlab441/source.jpg,What kind of symptoms will the disease on the upper left lobe of organ in the picture bring to the patient?,201,74,0,74,0,74,0,75,0,0.0,0.756,MRI,0.0,0.0,0.342
+xmlab454/source.jpg,Is this an MRI?,204,128,0,128,0,128,0,128,0,0.136,0.136,MRI,0.314,-0.314,0.314
+xmlab454/source.jpg,"Which kind of weighting is this image generated with, t1 or t2?",182,182,1,182,1,182,1,182,1,0.372,0.628,MRI,0.964,0.03600000000000003,0.036
+xmlab454/source.jpg,Is this a coronal section?,128,128,1,128,1,128,1,128,1,0.946,0.054,MRI,0.872,0.128,0.128
+xmlab454/source.jpg,Which part do the organs in this image locate from the aspect of the whole body?,74,74,1,74,1,27,0,45,0,0.294,0.706,MRI,0.714,0.28600000000000003,0.286
+xmlab454/source.jpg,Where is the brain edema?,92,92,1,92,1,92,1,92,1,0.124,0.876,MRI,0.368,0.632,0.632
+xmlab454/source.jpg,What organ system is primarily present in this image?,74,74,1,74,1,74,1,45,0,0.346,0.654,MRI,0.892,0.10799999999999998,0.108
+xmlab454/source.jpg,What diseases are included in the picture?,28,30,0,30,0,30,0,102,0,0.0,0.842,MRI,0.0,0.0,0.542
+xmlab454/source.jpg,What kind of symptoms will the disease on the left lobe of brain in the picture bring to the patient?,67,201,0,201,0,201,0,201,0,0.0,0.756,MRI,0.0,0.0,0.336
+xmlab47/source.jpg,What modality is used to take this image?,125,125,1,125,1,125,1,59,0,0.36,0.64,MRI,1.0,0.0,0.0
+xmlab47/source.jpg,Which part of the body does this image belong to?,27,74,0,74,0,27,1,9,0,0.0,0.752,MRI,0.0,0.0,0.378
+xmlab47/source.jpg,What is the mr weighting in this image?,182,182,1,182,1,182,1,182,1,0.534,0.466,MRI,1.0,0.0,0.0
+xmlab47/source.jpg,What is the main organ in the image?,27,27,1,27,1,27,1,113,0,0.256,0.744,MRI,0.662,0.33799999999999997,0.338
+xmlab47/source.jpg,What is the largest organ in the picture?,27,27,1,27,1,27,1,113,0,0.278,0.722,MRI,0.71,0.29000000000000004,0.29
+xmlab47/source.jpg,Does the picture contain brian?,204,204,1,204,1,204,1,204,1,0.834,0.166,MRI,1.0,0.0,0.0
+xmlab47/source.jpg,What diseases are included in the picture?,32,130,0,130,0,30,0,102,0,0.0,0.886,MRI,0.0,0.0,0.734
+xmlab47/source.jpg,Is the brain healthy?,128,204,0,204,0,204,0,204,0,0.192,0.192,MRI,0.0,0.0,0.0
+xmlab47/source.jpg,Where is/are the abnormality located?,89,92,0,92,0,92,0,95,0,0.092,0.784,MRI,0.17,-0.17,0.4
+xmlab491/source.jpg,Is this a CT scan?,128,128,1,128,1,128,1,128,1,0.892,0.108,MRI,0.714,0.28600000000000003,0.286
+xmlab491/source.jpg,What is the mr weighting in this image?,181,182,0,182,0,182,0,182,0,0.02,0.49,MRI,0.0,0.0,0.0
+xmlab491/source.jpg,What is the scanning plane of this image?,188,188,1,188,1,188,1,187,0,0.302,0.698,MRI,0.884,0.11599999999999999,0.116
+xmlab491/source.jpg,Which part of the human body is the organ located in the image?,74,74,1,74,1,74,1,74,1,0.298,0.702,MRI,0.78,0.21999999999999997,0.22
+xmlab491/source.jpg,Where is the brain edema located?,159,89,0,89,0,92,0,92,0,0.0,0.576,MRI,0.0,0.0,0.676
+xmlab491/source.jpg,What organ system is pictured?,74,74,1,74,1,74,1,45,0,0.33,0.67,MRI,0.888,0.11199999999999999,0.112
+xmlab491/source.jpg,What disease is/are shown on the right of brain?,30,30,1,30,1,30,1,30,1,0.196,0.804,MRI,0.676,0.32399999999999995,0.324
+xmlab491/source.jpg,What is the color of abnormality in this image?,71,4,0,4,0,4,0,202,0,0.0,0.804,MRI,0.0,0.0,0.324
+xmlab491/source.jpg,How to prevent the occurrence of the disease on the right lobe of brain in this image?,135,135,1,135,1,135,1,135,1,0.224,0.776,MRI,0.676,0.32399999999999995,0.324
+xmlab492/source.jpg,Is this an MRI?,204,128,0,128,0,204,1,128,0,0.104,0.104,MRI,0.322,-0.322,0.322
+xmlab492/source.jpg,What is the mr weighting in this image?,181,182,0,182,0,182,0,182,0,0.012,0.474,MRI,0.0,0.0,0.0
+xmlab492/source.jpg,In what plane is this image scanned?,188,188,1,188,1,188,1,188,1,0.684,0.316,MRI,1.0,0.0,0.0
+xmlab492/source.jpg,Which part of the human body is the organ located in the image?,74,74,1,74,1,74,1,74,1,0.32,0.68,MRI,0.794,0.20599999999999996,0.206
+xmlab492/source.jpg,Where is the brain non-enhancing tumor?,111,92,0,92,0,92,0,92,0,0.0,0.784,MRI,0.0,0.0,0.314
+xmlab492/source.jpg,Is this a study of the head?,204,204,1,128,0,204,1,128,0,0.284,0.716,MRI,0.884,0.11599999999999999,0.116
+xmlab492/source.jpg,Does the patient have brain tumor?,204,204,1,204,1,204,1,204,1,0.966,0.034,MRI,1.0,0.0,0.0
+xmlab492/source.jpg,How many kinds of abnormalities are there in this image?,4,4,1,4,1,4,1,4,1,0.096,0.904,MRI,0.406,0.594,0.594
+xmlab492/source.jpg,What kind of symptoms will the disease on the lower right lobe of brain in the picture bring to the patient?,201,201,1,201,1,201,1,201,1,0.23,0.77,MRI,0.686,0.31399999999999995,0.314
+xmlab504/source.jpg,How was this image taken?,125,125,1,125,1,125,1,203,0,0.396,0.604,MRI,1.0,0.0,0.0
+xmlab504/source.jpg,Is this an MRI image with T1 weighted?,204,128,0,128,0,128,0,128,0,0.0,0.0,MRI,0.0,0.0,0.0
+xmlab504/source.jpg,Is this a transverse plane?,204,128,0,128,0,128,0,128,0,0.0,0.0,MRI,0.0,0.0,0.0
+xmlab504/source.jpg,Where does the picture show?,74,74,1,74,1,74,1,74,1,0.324,0.676,MRI,0.79,0.20999999999999996,0.21
+xmlab504/source.jpg,Where is/are the abnormality located?,198,92,0,92,0,92,0,95,0,0.0,0.782,MRI,0.0,0.0,0.364
+xmlab504/source.jpg,Which organ system is imaged?,74,74,1,74,1,74,1,74,1,0.354,0.646,MRI,0.812,0.18799999999999994,0.188
+xmlab504/source.jpg,What diseases are included in the picture?,30,30,1,30,1,30,1,102,0,0.15,0.85,MRI,0.472,0.528,0.528
+xmlab504/source.jpg,How many kinds of abnormalities are there in this image?,4,4,1,4,1,4,1,4,1,0.124,0.876,MRI,0.354,0.646,0.646
+xmlab504/source.jpg,How to treat the most severe disease in this image?,123,123,1,123,1,123,1,123,1,0.226,0.774,MRI,0.674,0.32599999999999996,0.326
+xmlab51/source.jpg,What modality is used to take this image?,125,125,1,125,1,125,1,59,0,0.346,0.654,MRI,1.0,0.0,0.0
+xmlab51/source.jpg,Which part of the body does this image belong to?,27,74,0,74,0,27,1,9,0,0.0,0.764,MRI,0.0,0.0,0.336
+xmlab51/source.jpg,What is the mr weighting in this image?,182,182,1,182,1,182,1,182,1,0.502,0.498,MRI,1.0,0.0,0.0
+xmlab51/source.jpg,What is the main organ in the image?,27,27,1,27,1,27,1,113,0,0.262,0.738,MRI,0.64,0.36,0.36
+xmlab51/source.jpg,What is the largest organ in the picture?,27,27,1,27,1,27,1,113,0,0.284,0.716,MRI,0.712,0.28800000000000003,0.288
+xmlab51/source.jpg,Does the picture contain brian?,204,204,1,204,1,204,1,204,1,0.848,0.152,MRI,1.0,0.0,0.0
+xmlab51/source.jpg,What diseases are included in the picture?,32,30,0,30,0,30,0,102,0,0.0,0.84,MRI,0.0,0.0,0.57
+xmlab51/source.jpg,Does the brain look abnormal?,128,204,0,204,0,204,0,204,0,0.0,0.0,MRI,0.0,0.0,0.0
+xmlab51/source.jpg,Where is/are the abnormality located?,106,92,0,92,0,92,0,95,0,0.0,0.782,MRI,0.0,0.0,0.382
+xmlab516/source.jpg,How was this image taken?,125,125,1,125,1,125,1,203,0,0.366,0.634,MRI,1.0,0.0,0.0
+xmlab516/source.jpg,Is this a T1 weighted or T2 weighted MRI image?,181,128,0,128,0,181,1,182,0,0.066,0.374,MRI,0.178,-0.178,0.662
+xmlab516/source.jpg,Is this a transverse plane?,204,128,0,128,0,128,0,128,0,0.0,0.0,MRI,0.0,0.0,0.0
+xmlab516/source.jpg,Do the organs in the image exist in the pelvic cavity?,128,128,1,128,1,128,1,128,1,1.0,0.0,MRI,1.0,0.0,0.0
+xmlab516/source.jpg,Where is the brain edema?,111,74,0,74,0,92,0,92,0,0.0,0.92,MRI,0.0,0.0,0.79
+xmlab516/source.jpg,What organ system is primarily present in this image?,74,74,1,74,1,74,1,45,0,0.372,0.628,MRI,0.928,0.07199999999999995,0.072
+xmlab516/source.jpg,What disease is/are shown on the right of brain?,30,30,1,30,1,30,1,30,1,0.226,0.774,MRI,0.614,0.386,0.386
+xmlab516/source.jpg,What is the color of brain enhancing tumor in this image?,202,130,0,130,0,202,1,202,1,0.0,0.938,MRI,0.0,0.0,0.812
+xmlab516/source.jpg,What is the main cause of the disease on the lower right lobe of brain in this picture?,33,201,0,201,0,201,0,33,1,0.0,0.834,MRI,0.0,0.0,0.592
+xmlab545/source.jpg,In what plane is this image scanned?,188,188,1,188,1,188,1,188,1,0.678,0.322,CT,1.0,0.0,0.0
+xmlab545/source.jpg,Where is the liver in this image?,193,89,0,89,0,89,0,89,0,0.0,0.612,CT,0.0,0.0,0.244
+xmlab545/source.jpg,What organ is the black hollow in the upper right corner?,53,100,0,100,0,160,0,160,0,0.0,0.814,CT,0.0,0.0,0.67
+xmlab545/source.jpg,Does the picture contain spinal cord?,204,204,1,128,0,204,1,128,0,0.438,0.562,CT,0.04,0.96,0.96
+xmlab545/source.jpg,Is there small bowel in this image?,128,204,0,204,0,204,0,128,1,0.18,0.18,CT,0.55,-0.55,0.55
+xmlab545/source.jpg,"Which is bigger in this image,left lung or left kidney?",91,100,0,100,0,86,0,113,0,0.0,0.802,CT,0.0,0.0,0.652
+xmlab545/source.jpg,How many lungs have existed in this image?,3,1,0,1,0,1,0,3,1,0.73,0.73,CT,0.456,-0.456,0.456
+xmlab545/source.jpg,What is the shape of kidney in the picture?,133,100,0,84,0,84,0,84,0,0.0,0.834,CT,0.0,0.0,0.714
+xmlab545/source.jpg,What is the effect of the leftmost gray organ in this picture?,19,100,0,100,0,165,0,36,0,0.0,0.88,CT,0.0,0.0,0.652
+xmlab545/source.jpg,Which organs/organ in the picture belong to the respiratory system?,113,171,0,171,0,171,0,113,1,0.212,0.906,CT,0.37,-0.37,0.714
+xmlab545/source.jpg,Which organs/organ in the picture belong to the digestive system?,53,100,0,171,0,171,0,75,0,0.0,0.932,CT,0.0,0.0,0.766
+xmlab545/source.jpg,Are there some organs controlling heartbeat and breathing in this image?,128,128,1,128,1,128,1,128,1,0.904,0.096,CT,1.0,0.0,0.0
+xmlab545/source.jpg,Are there organs in the picture that can digest food?,204,128,0,128,0,128,0,128,0,0.258,0.258,CT,0.0,0.0,0.0
+xmlab55/source.jpg,What modality is used to take this image?,125,125,1,125,1,125,1,59,0,0.396,0.604,MRI,1.0,0.0,0.0
+xmlab55/source.jpg,Which part of the body does this image belong to?,27,74,0,74,0,27,1,9,0,0.0,0.724,MRI,0.0,0.0,0.316
+xmlab55/source.jpg,What is the mr weighting in this image?,182,182,1,182,1,182,1,182,1,0.556,0.444,MRI,1.0,0.0,0.0
+xmlab55/source.jpg,What is the main organ in the image?,27,27,1,27,1,27,1,113,0,0.3,0.7,MRI,0.682,0.31799999999999995,0.318
+xmlab55/source.jpg,What is the largest organ in the picture?,27,27,1,27,1,27,1,113,0,0.324,0.676,MRI,0.752,0.248,0.248
+xmlab55/source.jpg,Does the picture contain brian?,204,204,1,204,1,204,1,204,1,0.842,0.158,MRI,1.0,0.0,0.0
+xmlab55/source.jpg,What diseases are included in the picture?,130,30,0,30,0,30,0,102,0,0.15,0.826,MRI,0.352,-0.352,0.566
+xmlab55/source.jpg,Is the brain healthy?,204,204,1,204,1,204,1,204,1,0.806,0.194,MRI,1.0,0.0,0.0
+xmlab559/source.jpg,Which part of the body does this image belong to?,9,9,1,9,1,9,1,9,1,0.354,0.646,CT,0.712,0.28800000000000003,0.288
+xmlab559/source.jpg,Which is the kidney in this image?,179,86,0,86,0,11,0,178,0,0.0,0.928,CT,0.0,0.0,0.812
+xmlab559/source.jpg,What is the organ on the center of the body in this image?,64,100,0,100,0,137,0,45,0,0.0,0.87,CT,0.0,0.0,0.646
+xmlab559/source.jpg,Does the picture contain spinal cord?,204,128,0,128,0,128,0,128,0,0.42,0.42,CT,0.054,-0.054,0.054
+xmlab559/source.jpg,Does the parotid appear in the image?,128,128,1,128,1,128,1,128,1,0.626,0.374,CT,1.0,0.0,0.0
+xmlab559/source.jpg,What color does the right kidney show in the picture?,71,128,0,128,0,71,1,71,1,0.114,0.878,CT,0.262,-0.262,0.642
+xmlab559/source.jpg,"Which is smaller in this image, small bowel or right kidney?",158,86,0,86,0,86,0,128,0,0.0,0.938,CT,0.0,0.0,0.844
+xmlab559/source.jpg,How many organs are there in this image?,6,3,0,1,0,1,0,3,0,0.0,0.06,CT,0.0,0.0,0.1
+xmlab559/source.jpg,What is the effect of the leftmost organ in this picture?,19,100,0,100,0,11,0,36,0,0.0,0.84,CT,0.0,0.0,0.646
+xmlab559/source.jpg,Which organs/organ in the picture belong to the nervous system?,171,9,0,171,1,171,1,45,0,0.048,0.852,CT,0.208,-0.208,0.746
+xmlab559/source.jpg,Are there organs in the picture that can perceive things?,128,128,1,128,1,128,1,128,1,0.56,0.44,CT,1.0,0.0,0.0
+xmlab559/source.jpg,Do any of the organs in the picture belong to the digestive system?,204,204,1,204,1,204,1,204,1,0.862,0.138,CT,0.684,0.31599999999999995,0.316
+xmlab562/source.jpg,Is this an MRI scan?,128,128,1,128,1,128,1,128,1,0.956,0.044,CT,1.0,0.0,0.0
+xmlab562/source.jpg,Where is the spleen in this image?,110,100,0,89,0,89,0,100,0,0.0,0.912,CT,0.0,0.0,0.616
+xmlab562/source.jpg,Which organs appear in pairs in this image?,86,100,0,100,0,100,0,113,0,0.0,0.838,CT,0.0,0.0,0.53
+xmlab562/source.jpg,Does the picture contain spleen?,204,204,1,204,1,204,1,204,1,0.59,0.41,CT,0.558,0.44199999999999995,0.442
+xmlab562/source.jpg,Does the temporal lobe appear in this image?,128,128,1,128,1,128,1,204,0,0.244,0.756,CT,0.78,0.21999999999999997,0.22
+xmlab562/source.jpg,What color is the spleen in this image?,71,71,1,71,1,126,0,71,1,0.126,0.874,CT,0.356,0.644,0.644
+xmlab562/source.jpg,"Which is bigger in this image,liver or right kidney?",100,100,1,100,1,100,1,100,1,0.244,0.756,CT,0.62,0.38,0.38
+xmlab562/source.jpg,How many lungs have existed in this image?,1,1,1,1,1,1,1,3,0,0.196,0.804,CT,0.598,0.402,0.402
+xmlab562/source.jpg,What is the effect of the gray organ on the left of this picture?,19,102,0,102,0,102,0,36,0,0.0,0.966,CT,0.0,0.0,0.86
+xmlab562/source.jpg,Are there organs in the picture that can detoxicate?,204,128,0,128,0,128,0,204,1,0.404,0.438,CT,0.0,0.0,0.0
+xmlab562/source.jpg,Do any of the organs in the picture belong to the lymphatic system?,204,128,0,128,0,128,0,128,0,0.464,0.464,CT,0.154,-0.154,0.154
+xmlab564/source.jpg,Is this a coronal plane?,128,128,1,128,1,128,1,128,1,1.0,0.0,CT,1.0,0.0,0.0
+xmlab564/source.jpg,Where is the spleen in this image?,156,100,0,100,0,89,0,100,0,0.0,0.878,CT,0.0,0.0,0.576
+xmlab564/source.jpg,What organ system is pictured?,9,9,1,9,1,86,0,45,0,0.124,0.876,CT,0.222,0.778,0.778
+xmlab564/source.jpg,Are/Is there kidneys in the picture?,204,128,0,128,0,128,0,128,0,0.122,0.122,CT,0.0,0.0,0.0
+xmlab564/source.jpg,Does the parotid appear in the image?,128,128,1,128,1,128,1,128,1,0.582,0.418,CT,1.0,0.0,0.0
+xmlab564/source.jpg,What color is the liver in the picture?,71,71,1,71,1,71,1,71,1,0.3,0.7,CT,0.704,0.29600000000000004,0.296
+xmlab564/source.jpg,"Which is smaller in this image, small bowel or liver?",100,100,1,100,1,86,0,100,1,0.188,0.812,CT,0.464,0.536,0.536
+xmlab564/source.jpg,How many kidneys are shown in this image?,3,3,1,1,0,1,0,1,0,0.962,0.038,CT,0.852,0.14800000000000002,0.148
+xmlab564/source.jpg,Do any of the organs in the picture belong to the urinary system?,204,128,0,128,0,128,0,128,0,0.348,0.348,CT,0.0,0.0,0.0
+xmlab564/source.jpg,Does the picture contain the organ which has the effect of discharging waste?,204,204,1,204,1,204,1,128,0,0.408,0.592,CT,0.3,0.7,0.7
+xmlab571/source.jpg,"Which type of modality is shown about this image, MRI, CT or X-Ray?",59,59,1,59,1,59,1,125,0,0.282,0.718,CT,0.924,0.07599999999999996,0.076
+xmlab571/source.jpg,Do the organs in the image exist in the neck?,128,128,1,128,1,128,1,128,1,1.0,0.0,CT,1.0,0.0,0.0
+xmlab571/source.jpg,Where is the spleen in this image?,156,100,0,100,0,89,0,100,0,0.0,0.892,CT,0.0,0.0,0.614
+xmlab571/source.jpg,What organ is the black part on the top of the image?,173,100,0,100,0,100,0,100,0,0.0,0.708,CT,0.0,0.0,0.386
+xmlab571/source.jpg,Does the stomach appear in the image?,204,204,1,204,1,204,1,204,1,0.948,0.052,CT,0.856,0.14400000000000002,0.144
+xmlab571/source.jpg,Does the larynx appear in the image?,128,128,1,128,1,128,1,128,1,1.0,0.0,CT,1.0,0.0,0.0
+xmlab571/source.jpg,What color is the liver in the picture?,71,71,1,71,1,71,1,71,1,0.312,0.688,CT,0.686,0.31399999999999995,0.314
+xmlab571/source.jpg,"Which is the biggest in this image, spleen, stomach or liver?",100,100,1,100,1,100,1,100,1,0.376,0.624,CT,0.822,0.17800000000000005,0.178
+xmlab571/source.jpg,How many lungs are shown in this image?,1,3,0,1,1,1,1,3,0,0.038,0.038,CT,0.154,-0.154,0.154
+xmlab571/source.jpg,What is the shape of spinal cord in this image?,52,52,1,52,1,52,1,52,1,0.388,0.612,CT,0.904,0.09599999999999997,0.096
+xmlab571/source.jpg,What is the effect of the top organ in this picture?,63,100,0,100,0,165,0,36,0,0.0,0.884,CT,0.0,0.0,0.642
+xmlab571/source.jpg,Which organs/organ is part of the digestive system in this image?,173,100,0,100,0,171,0,75,0,0.0,0.946,CT,0.0,0.0,0.782
+xmlab571/source.jpg,Do any of the organs in the picture belong to the circulatory system?,128,204,0,204,0,204,0,204,0,0.514,0.514,CT,0.602,-0.602,0.602
+xmlab571/source.jpg,Does the picture contain the organ that could be used for absorbing nutrients?,128,204,0,128,1,204,0,204,0,0.584,0.584,CT,0.734,-0.734,0.734
+xmlab595/source.jpg,What modality is shown in this image?,59,59,1,59,1,59,1,59,1,0.304,0.696,CT,0.928,0.07199999999999995,0.072
+xmlab595/source.jpg,Is this a coronal plane?,128,128,1,128,1,128,1,128,1,1.0,0.0,CT,1.0,0.0,0.0
+xmlab595/source.jpg,Is this a study of the head?,128,128,1,128,1,128,1,128,1,0.714,0.286,CT,1.0,0.0,0.0
+xmlab595/source.jpg,Does the humerus head exist in this picture?,128,128,1,128,1,128,1,128,1,0.97,0.03,CT,1.0,0.0,0.0
+xmlab595/source.jpg,What color is the heart in the picture?,202,20,0,20,0,20,0,20,0,0.044,0.41,CT,0.0,0.0,0.292
+xmlab595/source.jpg,How many lungs have existed in this image?,3,3,1,3,1,3,1,3,1,0.74,0.26,CT,0.428,0.5720000000000001,0.572
+xmlab595/source.jpg,How much damage will be caused to the body taking such an image?,126,71,0,71,0,71,0,126,1,0.274,0.974,CT,0.8,-0.8,0.908
+xmlab6/source.jpg,What modality is used to take this image?,125,125,1,125,1,125,1,59,0,0.388,0.612,MRI,1.0,0.0,0.0
+xmlab6/source.jpg,Which part of the body does this image belong to?,9,9,1,9,1,9,1,9,1,0.352,0.648,MRI,0.286,0.714,0.714
+xmlab6/source.jpg,What is the mr weighting in this image?,182,182,1,182,1,182,1,182,1,0.558,0.442,MRI,1.0,0.0,0.0
+xmlab6/source.jpg,Does the picture contain liver?,204,204,1,204,1,204,1,204,1,0.992,0.008,MRI,1.0,0.0,0.0
+xmlab6/source.jpg,Does the picture contain kidney?,204,204,1,204,1,204,1,204,1,0.532,0.468,MRI,1.0,0.0,0.0
+xmlab6/source.jpg,Does the picture contain spleen?,128,204,0,204,0,204,0,204,0,0.38,0.38,MRI,0.0,0.0,0.0
+xmlab601/source.jpg,Is this image taken via MRI?,128,128,1,128,1,128,1,128,1,1.0,0.0,CT,1.0,0.0,0.0
+xmlab601/source.jpg,Which part of the body does this image belong to?,137,9,0,9,0,9,0,9,0,0.0,0.66,CT,0.0,0.0,0.298
+xmlab601/source.jpg,Does the picture contain colon?,128,204,0,204,0,204,0,204,0,0.01,0.01,CT,0.028,-0.028,0.028
+xmlab601/source.jpg,Does the rectum appear in the image?,204,128,0,128,0,128,0,128,0,0.568,0.568,CT,0.032,-0.032,0.032
+xmlab601/source.jpg,What is the function of the organ on the center of this image?,176,36,0,36,0,11,0,36,0,0.0,0.65,CT,0.0,0.0,0.758
+xmlab601/source.jpg,Which organs/organ in the picture belong to the digestive system?,152,75,0,36,0,171,0,75,0,0.0,0.946,CT,0.0,0.0,1.0
+xmlab601/source.jpg,Are there organs in the picture that can detoxicate?,128,128,1,128,1,128,1,204,0,0.582,0.418,CT,1.0,0.0,0.0
+xmlab612/source.jpg,Is this a coronal section?,128,128,1,128,1,128,1,128,1,0.956,0.044,CT,1.0,0.0,0.0
+xmlab612/source.jpg,Where does the picture show?,137,137,1,137,1,137,1,74,0,0.08,0.92,CT,0.284,0.716,0.716
+xmlab612/source.jpg,Where is the bladder existing in this image?,43,52,0,52,0,102,0,43,1,0.0,0.976,CT,0.0,0.0,0.9
+xmlab612/source.jpg,What is the organ system visualized?,137,137,1,137,1,137,1,74,0,0.03,0.97,CT,0.116,0.884,0.884
+xmlab612/source.jpg,Does the picture contain eyes?,128,128,1,128,1,128,1,128,1,0.632,0.368,CT,0.97,0.030000000000000027,0.03
+xmlab612/source.jpg,Does the picture contain spleen?,128,204,0,128,1,128,1,204,0,0.374,0.374,CT,0.49,-0.49,0.49
+xmlab612/source.jpg,What color does the right femoral head show in the picture?,202,71,0,71,0,126,0,71,0,0.0,0.846,CT,0.0,0.0,0.59
+xmlab612/source.jpg,"Which is the smallest in this image, rectum, small bowel or bladder?",152,102,0,102,0,102,0,128,0,0.0,0.838,CT,0.0,0.0,0.52
+xmlab612/source.jpg,What is the effect of the gray organ on the bottom of this picture?,176,102,0,11,0,102,0,36,0,0.0,0.916,CT,0.0,0.0,0.768
+xmlab612/source.jpg,Which organs/organ is part of the digestive system in this image?,154,171,0,171,0,11,0,75,0,0.0,0.976,CT,0.0,0.0,0.904
+xmlab612/source.jpg,Do any of the organs in the picture belong to the urinary system?,204,128,0,128,0,128,0,128,0,0.354,0.354,CT,0.0,0.0,0.0
+xmlab615/source.jpg,What imaging modality was used?,59,59,1,59,1,59,1,125,0,0.28,0.72,CT,0.916,0.08399999999999996,0.084
+xmlab615/source.jpg,Which part do the organs in this image locate from the aspect of the whole body?,137,9,0,137,1,137,1,45,0,0.01,0.71,CT,0.016,-0.016,0.396
+xmlab615/source.jpg,What organ is the gray part on the center of the image?,22,100,0,100,0,160,0,100,0,0.0,0.672,CT,0.0,0.0,0.314
+xmlab615/source.jpg,Does the picture contain small bowel?,204,204,1,128,0,128,0,128,0,0.824,0.176,CT,0.58,0.42000000000000004,0.42
+xmlab615/source.jpg,Does the picture contain brain stem?,128,128,1,128,1,128,1,204,0,0.296,0.704,CT,0.64,0.36,0.36
+xmlab615/source.jpg,What is the largest organ in the picture?,22,100,0,100,0,100,0,113,0,0.0,0.706,CT,0.0,0.0,0.396
+xmlab615/source.jpg,What is the shape of femoral head in this image?,52,187,0,52,1,52,1,52,1,0.19,0.792,CT,0.438,-0.438,0.478
+xmlab615/source.jpg,Which organs/organ in the picture belong to the urinary system?,22,171,0,171,0,171,0,75,0,0.0,0.92,CT,0.0,0.0,0.778
+xmlab615/source.jpg,Does the picture contain the organ which has the effect of excreting feces?,204,204,1,128,0,128,0,204,1,0.554,0.446,CT,0.56,0.43999999999999995,0.44
+xmlab617/source.jpg,What tissue is the white part on the right of the image?,-1,187,0,187,0,187,0,187,0,0.0,0.564,CT,0.0,0.0,0.0
+xmlab617/source.jpg,Does the rectum exist in this picture?,204,128,0,128,0,128,0,128,0,0.72,0.72,CT,0.32,-0.32,0.32
+xmlab617/source.jpg,How many femoral heads are shown in this image?,3,1,0,1,0,1,0,1,0,0.608,0.608,CT,0.094,-0.094,0.094
+xmlab617/source.jpg,Are there organs in the picture that can digest food?,204,128,0,128,0,128,0,128,0,0.226,0.226,CT,0.0,0.0,0.0
+xmlab620/source.jpg,Where does the image represent in the body?,137,137,1,137,1,137,1,74,0,0.07,0.93,CT,0.192,0.808,0.808
+xmlab620/source.jpg,What is the organ on the top of the body in this image?,165,137,0,137,0,137,0,75,0,0.0,0.958,CT,0.0,0.0,0.888
+xmlab620/source.jpg,Does the picture contain colon?,204,204,1,204,1,204,1,204,1,0.998,0.002,CT,0.978,0.02200000000000002,0.022
+xmlab620/source.jpg,What color does the left femoral head show in the picture?,202,128,0,128,0,126,0,71,0,0.0,0.852,CT,0.0,0.0,0.486
+xmlab620/source.jpg,"Which is bigger in this image, colon or small bowel?",165,102,0,11,0,102,0,100,0,0.046,0.976,CT,0.128,-0.128,0.936
+xmlab620/source.jpg,Which organs/organ is part of the digestive system in this image?,-1,171,0,171,0,171,0,75,0,0.0,0.978,CT,0.0,0.0,0.928
+xmlab64/source.jpg,What modality is used to take this image?,125,125,1,125,1,125,1,59,0,0.344,0.656,MRI,1.0,0.0,0.0
+xmlab64/source.jpg,Which part of the body does this image belong to?,27,74,0,74,0,74,0,9,0,0.0,0.776,MRI,0.0,0.0,0.334
+xmlab64/source.jpg,What is the mr weighting in this image?,182,182,1,182,1,182,1,182,1,0.51,0.49,MRI,1.0,0.0,0.0
+xmlab64/source.jpg,What is the main organ in the image?,27,27,1,27,1,27,1,113,0,0.25,0.75,MRI,0.666,0.33399999999999996,0.334
+xmlab64/source.jpg,What is the largest organ in the picture?,27,27,1,27,1,27,1,113,0,0.266,0.734,MRI,0.73,0.27,0.27
+xmlab64/source.jpg,Does the picture contain brian?,204,204,1,204,1,204,1,204,1,0.818,0.182,MRI,1.0,0.0,0.0
+xmlab64/source.jpg,What diseases are included in the picture?,35,130,0,130,0,30,0,102,0,0.0,0.878,MRI,0.0,0.0,0.708
+xmlab64/source.jpg,Is the brain healthy?,128,204,0,204,0,204,0,204,0,0.222,0.222,MRI,0.0,0.0,0.0
+xmlab64/source.jpg,Where is/are the abnormality located?,43,92,0,92,0,92,0,95,0,0.0,0.8,MRI,0.0,0.0,0.358
+xmlab7/source.jpg,What modality is used to take this image?,125,125,1,125,1,125,1,59,0,0.358,0.642,MRI,1.0,0.0,0.0
+xmlab7/source.jpg,Which part of the body does this image belong to?,9,9,1,9,1,9,1,9,1,0.304,0.696,MRI,0.326,0.6739999999999999,0.674
+xmlab7/source.jpg,What is the mr weighting in this image?,182,182,1,182,1,182,1,182,1,0.504,0.496,MRI,1.0,0.0,0.0
+xmlab7/source.jpg,Does the picture contain liver?,204,204,1,204,1,204,1,204,1,0.986,0.014,MRI,1.0,0.0,0.0
+xmlab7/source.jpg,Does the picture contain kidney?,204,204,1,204,1,204,1,204,1,0.496,0.504,MRI,1.0,0.0,0.0
+xmlab7/source.jpg,Does the picture contain spleen?,128,204,0,204,0,204,0,204,0,0.41,0.41,MRI,0.0,0.0,0.0
+xmlab72/source.jpg,What modality is used to take this image?,125,125,1,125,1,125,1,59,0,0.316,0.684,MRI,1.0,0.0,0.0
+xmlab72/source.jpg,Which part of the body does this image belong to?,27,74,0,74,0,27,1,9,0,0.0,0.804,MRI,0.0,0.0,0.368
+xmlab72/source.jpg,What is the mr weighting in this image?,182,182,1,182,1,182,1,182,1,0.476,0.524,MRI,1.0,0.0,0.0
+xmlab72/source.jpg,What is the main organ in the image?,27,27,1,27,1,27,1,113,0,0.238,0.762,MRI,0.634,0.366,0.366
+xmlab72/source.jpg,What is the largest organ in the picture?,27,27,1,27,1,27,1,113,0,0.25,0.75,MRI,0.682,0.31799999999999995,0.318
+xmlab72/source.jpg,Does the picture contain brian?,204,204,1,204,1,204,1,204,1,0.84,0.16,MRI,1.0,0.0,0.0
+xmlab72/source.jpg,What diseases are included in the picture?,35,30,0,30,0,30,0,102,0,0.0,0.89,MRI,0.0,0.0,0.588
+xmlab72/source.jpg,Does the brain look abnormal?,204,204,1,204,1,204,1,204,1,1.0,0.0,MRI,1.0,0.0,0.0
+xmlab72/source.jpg,Where is/are the abnormality located?,110,92,0,92,0,92,0,95,0,0.0,0.82,MRI,0.0,0.0,0.404
+xmlab88/source.jpg,What modality is used to take this image?,59,59,1,59,1,59,1,59,1,0.29,0.71,CT,0.934,0.06599999999999995,0.066
+xmlab88/source.jpg,Which part of the body does this image belong to?,45,45,1,45,1,45,1,9,0,0.428,0.572,CT,0.188,0.812,0.812
+xmlab88/source.jpg,What is the main organ in the image?,-1,113,0,113,0,113,0,113,0,0.0,0.58,CT,0.0,0.0,0.812
+xmlab88/source.jpg,What is the largest organ in the picture?,100,113,0,113,0,113,0,113,0,0.292,0.564,CT,0.64,-0.64,0.78
+xmlab88/source.jpg,Does the picture contain liver?,204,204,1,204,1,204,1,204,1,0.988,0.012,CT,1.0,0.0,0.0
+xmlab88/source.jpg,Does the picture contain lung?,204,204,1,204,1,204,1,204,1,0.874,0.126,CT,0.658,0.34199999999999997,0.342
+xmlab88/source.jpg,Does the picture contain heart?,128,128,1,128,1,128,1,128,1,0.678,0.322,CT,1.0,0.0,0.0
+xmlab88/source.jpg,Is the lung healthy?,204,204,1,204,1,204,1,128,0,0.358,0.642,CT,0.148,0.852,0.852
+xmlab88/source.jpg,"Which is the biggest in this image,lung,liver or heart?",100,113,0,113,0,113,0,113,0,0.306,0.564,CT,0.676,-0.676,0.78
+xmlab10/source.jpg,What modality is used to take this image?,125,125,1,125,1,125,1,59,0,0.34,0.66,MRI,1.0,0.0,0.0
+xmlab10/source.jpg,Which part of the body does this image belong to?,9,9,1,9,1,9,1,9,1,0.304,0.696,MRI,0.316,0.6839999999999999,0.684
+xmlab10/source.jpg,What is the mr weighting in this image?,182,182,1,182,1,182,1,182,1,0.508,0.492,MRI,1.0,0.0,0.0
+xmlab10/source.jpg,How many kidneys in this image?,3,3,1,3,1,3,1,1,0,0.888,0.112,MRI,1.0,0.0,0.0
+xmlab10/source.jpg,Are/Is the kidney normal in this image?,204,204,1,204,1,204,1,128,0,0.846,0.154,MRI,1.0,0.0,0.0
+xmlab10/source.jpg,Does the picture contain liver?,204,204,1,204,1,204,1,204,1,0.99,0.01,MRI,1.0,0.0,0.0
+xmlab10/source.jpg,Does the picture contain kidney?,204,204,1,204,1,204,1,204,1,0.502,0.498,MRI,1.0,0.0,0.0
+xmlab10/source.jpg,Does the picture contain spleen?,128,204,0,204,0,204,0,204,0,0.422,0.422,MRI,0.0,0.0,0.0
+xmlab119/source.jpg,What modality is used to take this image?,59,59,1,59,1,59,1,59,1,0.294,0.706,CT,0.928,0.07199999999999995,0.072
+xmlab119/source.jpg,Which part of the body does this image belong to?,45,45,1,45,1,45,1,9,0,0.41,0.59,CT,0.22,0.78,0.78
+xmlab119/source.jpg,What is the main organ in the image?,113,113,1,113,1,113,1,113,1,0.398,0.602,CT,0.22,0.78,0.78
+xmlab119/source.jpg,What is the largest organ in the picture?,113,113,1,113,1,113,1,113,1,0.414,0.586,CT,0.248,0.752,0.752
+xmlab119/source.jpg,Does the picture contain liver?,128,204,0,204,0,204,0,204,0,0.012,0.012,CT,0.0,0.0,0.0
+xmlab119/source.jpg,Does the picture contain lung?,204,128,0,128,0,128,0,204,1,0.886,0.886,CT,0.7,-0.7,0.7
+xmlab119/source.jpg,What diseases are included in the picture?,114,114,1,114,1,114,1,102,0,0.044,0.956,CT,0.142,0.858,0.858
+xmlab119/source.jpg,Does the lung look healthy?,128,204,0,204,0,204,0,128,1,0.05,0.05,CT,0.192,-0.192,0.192
+xmlab119/source.jpg,Where is/are the abnormality located?,163,160,0,161,0,161,0,95,0,0.0,0.96,CT,0.0,0.0,0.892
+xmlab119/source.jpg,"Which is the biggest in this image,lung,liver or heart?",113,113,1,113,1,113,1,113,1,0.414,0.586,CT,0.248,0.752,0.752
+xmlab164/source.jpg,What modality is used to take this image?,203,203,1,203,1,203,1,59,0,0.312,0.688,X-Ray,1.0,0.0,0.0
+xmlab164/source.jpg,Which part of the body does this image belong to?,45,45,1,45,1,45,1,9,0,0.388,0.612,X-Ray,1.0,0.0,0.0
+xmlab164/source.jpg,Does this image look abnormal?,204,204,1,204,1,204,1,204,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab164/source.jpg,What is the largest organ in the picture?,113,113,1,113,1,113,1,113,1,0.406,0.594,X-Ray,1.0,0.0,0.0
+xmlab164/source.jpg,What diseases are included in the picture?,41,41,1,41,1,41,1,102,0,0.284,0.716,X-Ray,0.872,0.128,0.128
+xmlab164/source.jpg,Where is/are the abnormality located?,43,95,0,95,0,95,0,95,0,0.0,0.726,X-Ray,0.0,0.0,0.172
+xmlab164/source.jpg,"Which organ is abnormal, heart or lung?",75,113,0,113,0,113,0,113,0,0.018,0.482,X-Ray,0.0,0.0,0.0
+xmlab196/source.jpg,What modality is used to take this image?,203,203,1,203,1,203,1,59,0,0.288,0.712,X-Ray,1.0,0.0,0.0
+xmlab196/source.jpg,Which part of the body does this image belong to?,45,45,1,45,1,45,1,9,0,0.366,0.634,X-Ray,1.0,0.0,0.0
+xmlab196/source.jpg,Does this image look abnormal?,204,204,1,204,1,204,1,204,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab196/source.jpg,What is the largest organ in the picture?,113,113,1,113,1,113,1,113,1,0.374,0.626,X-Ray,1.0,0.0,0.0
+xmlab196/source.jpg,What diseases are included in the picture?,41,41,1,41,1,41,1,102,0,0.242,0.758,X-Ray,0.876,0.124,0.124
+xmlab196/source.jpg,Where is/are the abnormality located?,43,95,0,95,0,95,0,95,0,0.0,0.768,X-Ray,0.0,0.0,0.152
+xmlab196/source.jpg,Are there abnormalities in this image?,204,204,1,204,1,204,1,204,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab196/source.jpg,"Which organ is abnormal, heart or lung?",75,113,0,113,0,113,0,113,0,0.03,0.504,X-Ray,0.0,0.0,0.0
+xmlab22/source.jpg,What modality is used to take this image?,125,125,1,125,1,125,1,59,0,0.368,0.632,MRI,1.0,0.0,0.0
+xmlab22/source.jpg,Which part of the body does this image belong to?,9,9,1,9,1,9,1,9,1,0.342,0.658,MRI,0.332,0.6679999999999999,0.668
+xmlab22/source.jpg,What is the mr weighting in this image?,181,182,0,182,0,182,0,182,0,0.016,0.466,MRI,0.0,0.0,0.0
+xmlab22/source.jpg,What is the largest organ in the picture?,100,100,1,100,1,100,1,113,0,0.286,0.714,MRI,0.26,0.74,0.74
+xmlab22/source.jpg,Does the picture contain liver?,204,204,1,204,1,204,1,204,1,0.994,0.006,MRI,1.0,0.0,0.0
+xmlab22/source.jpg,Does the picture contain kidney?,128,204,0,204,0,204,0,204,0,0.468,0.468,MRI,0.0,0.0,0.0
+xmlab22/source.jpg,Does the picture contain spleen?,204,204,1,204,1,204,1,204,1,0.606,0.394,MRI,1.0,0.0,0.0
+xmlab22/source.jpg,"Which is bigger, liver or spleen?",100,100,1,100,1,100,1,100,1,0.332,0.668,MRI,0.26,0.74,0.74
+xmlab22/source.jpg,Does the liver look normal?,204,204,1,204,1,204,1,204,1,1.0,0.0,MRI,1.0,0.0,0.0
+xmlab22/source.jpg,Does the spleen look normal?,204,204,1,204,1,204,1,204,1,0.936,0.064,MRI,1.0,0.0,0.0
+xmlab238/source.jpg,What modality is used to take this image?,59,59,1,59,1,59,1,59,1,0.346,0.654,CT,0.93,0.06999999999999995,0.07
+xmlab238/source.jpg,Which part of the body does this image belong to?,9,45,0,45,0,45,0,9,1,0.378,0.618,CT,0.778,-0.778,0.848
+xmlab238/source.jpg,Does this image look normal?,204,128,0,128,0,128,0,128,0,0.356,0.356,CT,0.0,0.0,0.0
+xmlab238/source.jpg,What is the largest organ in the picture?,113,113,1,113,1,113,1,113,1,0.39,0.61,CT,0.19,0.81,0.81
+xmlab238/source.jpg,Does the picture contain liver?,204,204,1,204,1,204,1,204,1,0.996,0.004,CT,1.0,0.0,0.0
+xmlab238/source.jpg,Does the picture contain kidney?,128,128,1,128,1,128,1,204,0,0.44,0.56,CT,0.414,0.5860000000000001,0.586
+xmlab238/source.jpg,Does the picture contain spleen?,128,128,1,128,1,128,1,204,0,0.358,0.642,CT,0.414,0.5860000000000001,0.586
+xmlab238/source.jpg,Does the picture contain lung?,204,204,1,204,1,204,1,204,1,0.902,0.098,CT,0.7,0.30000000000000004,0.3
+xmlab238/source.jpg,Does the picture contain heart?,204,128,0,128,0,128,0,128,0,0.316,0.316,CT,0.0,0.0,0.0
+xmlab238/source.jpg,Which one is the liver?,72,113,0,75,0,36,0,89,0,0.0,0.866,CT,0.0,0.0,0.81
+xmlab238/source.jpg,"Which is bigger in this image, liver or heart?",75,113,0,113,0,113,0,100,0,0.0,0.622,CT,0.0,0.0,0.81
+xmlab238/source.jpg,What is the rightmost organ in this image?,93,113,0,113,0,160,0,100,0,0.0,0.618,CT,0.0,0.0,0.848
+xmlab238/source.jpg,What organ is the gray part on the left of the image?,100,100,1,160,0,160,0,100,1,0.388,0.612,CT,0.806,0.19399999999999995,0.194
+xmlab238/source.jpg,What organ is the black part on the left of the image?,160,160,1,160,1,160,1,100,0,0.082,0.918,CT,0.24,0.76,0.76
+xmlab238/source.jpg,What is the organ on the top of the body in this image?,75,113,0,113,0,75,1,75,1,0.0,0.918,CT,0.0,0.0,0.784
+xmlab238/source.jpg,What is the scanning plane of this image?,187,187,1,187,1,187,1,187,1,0.372,0.628,CT,0.898,0.10199999999999998,0.102
+xmlab34/source.jpg,What modality is used to take this image?,125,125,1,125,1,125,1,59,0,0.35,0.65,MRI,1.0,0.0,0.0
+xmlab34/source.jpg,Which part of the body does this image belong to?,9,9,1,9,1,9,1,9,1,0.356,0.644,MRI,0.324,0.6759999999999999,0.676
+xmlab34/source.jpg,What is the mr weighting in this image?,181,182,0,182,0,182,0,182,0,0.002,0.488,MRI,0.0,0.0,0.0
+xmlab34/source.jpg,Does the picture contain liver?,128,204,0,204,0,204,0,204,0,0.02,0.02,MRI,0.0,0.0,0.0
+xmlab34/source.jpg,Does the picture contain kidney?,128,204,0,204,0,204,0,204,0,0.52,0.52,MRI,0.0,0.0,0.0
+xmlab34/source.jpg,Does the picture contain spleen?,128,204,0,204,0,204,0,204,0,0.426,0.426,MRI,0.0,0.0,0.0
+xmlab34/source.jpg,How many kidneys in this image?,1,3,0,3,0,3,0,1,1,0.092,0.092,MRI,0.0,0.0,0.0
+xmlab404/source.jpg,What modality is used to take this image?,59,125,0,125,0,125,0,59,1,0.328,0.654,CT,0.966,-0.966,0.966
+xmlab404/source.jpg,Is this a coronal section?,128,128,1,128,1,128,1,128,1,0.944,0.056,CT,1.0,0.0,0.0
+xmlab404/source.jpg,Which part of the body does this image belong to?,74,74,1,27,0,27,0,9,0,0.232,0.768,CT,0.034,0.966,0.966
+xmlab404/source.jpg,What organ marks the lower end of the organ system?,119,74,0,27,0,27,0,113,0,0.0,0.732,CT,0.0,0.0,0.904
+xmlab404/source.jpg,Is this a study of the neck?,128,128,1,128,1,128,1,128,1,0.97,0.03,CT,1.0,0.0,0.0
+xmlab404/source.jpg,Does the trachea exist in this picture?,128,128,1,128,1,128,1,128,1,0.542,0.458,CT,0.798,0.20199999999999996,0.202
+xmlab404/source.jpg,Does the lung exist in this picture?,128,128,1,128,1,128,1,128,1,0.228,0.772,CT,0.536,0.46399999999999997,0.464
+xmlab404/source.jpg,What color does the brain stem show in the picture?,71,71,1,71,1,71,1,71,1,0.232,0.768,CT,0.582,0.41800000000000004,0.418
+xmlab404/source.jpg,What is the largest organ in the picture?,27,27,1,27,1,27,1,113,0,0.268,0.732,CT,0.096,0.904,0.904
+xmlab404/source.jpg,How many existing mandible in this image?,2,3,0,3,0,3,0,3,0,0.0,0.666,CT,0.0,0.0,0.966
+xmlab404/source.jpg,What is the function of the tissue in the center of the organ in this picture?,55,156,0,156,0,43,0,36,0,0.0,0.99,CT,0.0,0.0,1.0
+xmlab404/source.jpg,Which organs/organ in the picture belong to nervous system?,27,74,0,74,0,74,0,45,0,0.0,0.68,CT,0.0,0.0,0.85
+xmlab404/source.jpg,Does the picture contain the organ which has the effect of sensing light?,128,128,1,128,1,128,1,128,1,0.628,0.372,CT,0.974,0.026000000000000023,0.026
+xmlab404/source.jpg,Do any of the organs in the picture belong to the circulatory system?,128,128,1,128,1,128,1,204,0,0.452,0.548,CT,0.576,0.42400000000000004,0.424
+xmlab42/source.jpg,What modality is used to take this image?,125,125,1,125,1,125,1,59,0,0.396,0.604,MRI,1.0,0.0,0.0
+xmlab42/source.jpg,Which part of the body does this image belong to?,27,74,0,74,0,27,1,9,0,0.0,0.73,MRI,0.0,0.0,0.362
+xmlab42/source.jpg,What is the mr weighting in this image?,182,182,1,182,1,182,1,182,1,0.546,0.454,MRI,1.0,0.0,0.0
+xmlab42/source.jpg,What is the main organ in the image?,27,27,1,27,1,27,1,113,0,0.288,0.712,MRI,0.66,0.33999999999999997,0.34
+xmlab42/source.jpg,What is the largest organ in the picture?,27,27,1,27,1,27,1,113,0,0.312,0.688,MRI,0.71,0.29000000000000004,0.29
+xmlab42/source.jpg,Does the picture contain brian?,204,204,1,204,1,204,1,204,1,0.824,0.176,MRI,1.0,0.0,0.0
+xmlab42/source.jpg,What diseases are included in the picture?,32,130,0,30,0,30,0,102,0,0.0,0.866,MRI,0.0,0.0,0.692
+xmlab42/source.jpg,Does the brain look abnormal?,204,204,1,204,1,204,1,204,1,1.0,0.0,MRI,1.0,0.0,0.0
+xmlab42/source.jpg,Where is/are the abnormality located?,89,92,0,92,0,92,0,95,0,0.12,0.766,MRI,0.15,-0.15,0.382
+xmlab424/source.jpg,Is this a CT scan?,204,128,0,128,0,128,0,128,0,0.11,0.11,CT,0.0,0.0,0.0
+xmlab424/source.jpg,"Which plane is the image scanned, transverse plane or coronal plane?",188,188,1,188,1,188,1,56,0,0.65,0.35,CT,0.94,0.06000000000000005,0.06
+xmlab424/source.jpg,Where does the image represent in the body?,127,74,0,74,0,137,0,74,0,0.0,0.722,CT,0.0,0.0,0.856
+xmlab424/source.jpg,Which is larynx in this image?,21,128,0,128,0,128,0,128,0,0.0,0.616,CT,0.0,0.0,0.424
+xmlab424/source.jpg,What organ is on the bottom of the image?,171,137,0,137,0,137,0,100,0,0.0,0.966,CT,0.0,0.0,0.924
+xmlab424/source.jpg,Does the picture contain spinal cord?,204,128,0,128,0,128,0,128,0,0.442,0.442,CT,0.05,-0.05,0.05
+xmlab424/source.jpg,Is there small bowel in this image?,128,128,1,128,1,128,1,128,1,0.182,0.818,CT,0.504,0.496,0.496
+xmlab424/source.jpg,What color does the larynx show in the picture?,20,128,0,128,0,128,0,20,1,0.584,0.914,CT,0.676,-0.676,0.924
+xmlab424/source.jpg,What is the shape of larynx about this patient?,84,52,0,52,0,52,0,84,1,0.046,0.716,CT,0.16,-0.16,0.476
+xmlab424/source.jpg,What role does the black hollow tissue play in the human body?,200,137,0,137,0,137,0,36,0,0.0,0.824,CT,0.0,0.0,0.458
+xmlab424/source.jpg,Which organs/organ in the picture belong to the nervous system?,171,74,0,74,0,74,0,45,0,0.08,0.674,CT,0.214,-0.214,0.838
+xmlab424/source.jpg,Does the picture contain the organ that could be used for discharging waste?,128,128,1,128,1,128,1,128,1,0.91,0.09,CT,1.0,0.0,0.0
+xmlab424/source.jpg,Are there organs in the picture that can discharge waste?,128,128,1,128,1,128,1,128,1,0.592,0.408,CT,0.81,0.18999999999999995,0.19
+xmlab458/source.jpg,"Which type of modality is shown about this image, MRI, CT or X-Ray?",125,125,1,125,1,125,1,125,1,0.37,0.63,MRI,1.0,0.0,0.0
+xmlab458/source.jpg,What is the mr weighting in this image?,182,182,1,182,1,182,1,182,1,0.538,0.462,MRI,1.0,0.0,0.0
+xmlab458/source.jpg,"Which plane is the image scanned, transverse plane or coronal plane?",188,188,1,188,1,188,1,56,0,0.678,0.322,MRI,1.0,0.0,0.0
+xmlab458/source.jpg,Which part of the body does this image belong to?,74,74,1,74,1,74,1,9,0,0.228,0.772,MRI,0.654,0.346,0.346
+xmlab458/source.jpg,Which hemisphere is normal?,156,74,0,74,0,74,0,156,1,0.0,0.772,MRI,0.0,0.0,0.346
+xmlab458/source.jpg,Is this a study of the head?,204,204,1,204,1,204,1,128,0,0.29,0.71,MRI,0.894,0.10599999999999998,0.106
+xmlab458/source.jpg,What diseases are included in the picture?,30,30,1,30,1,30,1,102,0,0.142,0.858,MRI,0.416,0.5840000000000001,0.584
+xmlab458/source.jpg,How many kinds of abnormalities are there in this image?,4,4,1,4,1,4,1,4,1,0.104,0.896,MRI,0.33,0.6699999999999999,0.67
+xmlab458/source.jpg,How to prevent the occurrence of the disease on the left lobe of brain in this image?,135,135,1,135,1,135,1,135,1,0.242,0.758,MRI,0.68,0.31999999999999995,0.32
+xmlab517/source.jpg,What modality is used to take this image?,125,125,1,125,1,125,1,59,0,0.364,0.636,MRI,1.0,0.0,0.0
+xmlab517/source.jpg,What type of MRI is shown in this image?,181,182,0,182,0,182,0,182,0,0.0,0.624,MRI,0.0,0.0,0.0
+xmlab517/source.jpg,Is this a transverse section?,204,204,1,204,1,204,1,204,1,0.396,0.604,MRI,0.962,0.038000000000000034,0.038
+xmlab517/source.jpg,Do the organs in the image exist in the head?,204,128,0,128,0,128,0,128,0,0.078,0.078,MRI,0.266,-0.266,0.266
+xmlab517/source.jpg,"Which hemisphere is abnormal,left or right?",156,156,1,156,1,156,1,156,1,0.222,0.778,MRI,0.552,0.44799999999999995,0.448
+xmlab517/source.jpg,Is this a study of the head?,204,204,1,204,1,204,1,128,0,0.31,0.69,MRI,0.858,0.14200000000000002,0.142
+xmlab517/source.jpg,Can brain edema be observed in the picture?,204,204,1,204,1,204,1,204,1,0.926,0.074,MRI,1.0,0.0,0.0
+xmlab517/source.jpg,How much damage will be caused to the body taking such an image?,130,130,1,130,1,130,1,126,0,0.298,0.702,MRI,0.726,0.274,0.274
+xmlab609/source.jpg,Where does the picture show?,137,137,1,137,1,137,1,74,0,0.098,0.902,CT,0.298,0.702,0.702
+xmlab609/source.jpg,What tissue is the white part on the right of the image?,-1,187,0,187,0,187,0,187,0,0.0,0.578,CT,0.0,0.0,0.0
+xmlab609/source.jpg,Does the larynx appear in the image?,128,128,1,128,1,128,1,128,1,1.0,0.0,CT,1.0,0.0,0.0
+xmlab609/source.jpg,Does the picture contain bladder?,204,204,1,204,1,204,1,204,1,0.718,0.282,CT,0.612,0.388,0.388
+xmlab609/source.jpg,What color is the small bowel in the picture?,71,71,1,71,1,71,1,71,1,0.166,0.834,CT,0.648,0.352,0.352
+xmlab609/source.jpg,"Which is bigger in this image, rectum or small bowel?",165,165,1,165,1,11,0,100,0,0.086,0.914,CT,0.228,0.772,0.772
+xmlab609/source.jpg,How many femoral heads are shown in this image?,3,1,0,1,0,1,0,1,0,0.606,0.606,CT,0.14,-0.14,0.14
+xmlab609/source.jpg,What is the function of the organ on the bottom of this picture?,176,128,0,128,0,128,0,36,0,0.0,0.81,CT,0.0,0.0,0.34
+xmlab609/source.jpg,Which organs/organ is part of the urinary system in this image?,22,171,0,171,0,11,0,75,0,0.0,0.932,CT,0.0,0.0,0.832
+xmlab135/source.jpg,What modality is used to take this image?,203,203,1,203,1,203,1,59,0,0.348,0.652,X-Ray,1.0,0.0,0.0
+xmlab135/source.jpg,Which part of the body does this image belong to?,45,45,1,45,1,45,1,9,0,0.422,0.578,X-Ray,1.0,0.0,0.0
+xmlab135/source.jpg,Are there abnormalities in this image?,204,204,1,204,1,204,1,204,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab135/source.jpg,What is the largest organ in the picture?,113,113,1,113,1,113,1,113,1,0.434,0.566,X-Ray,1.0,0.0,0.0
+xmlab135/source.jpg,What diseases are included in the picture?,41,41,1,41,1,41,1,102,0,0.298,0.702,X-Ray,0.872,0.128,0.128
+xmlab135/source.jpg,Where is/are the abnormality located?,43,95,0,95,0,161,0,95,0,0.0,0.712,X-Ray,0.0,0.0,0.168
+xmlab135/source.jpg,"Which organ is abnormal, heart or lung?",75,113,0,113,0,113,0,113,0,0.012,0.47,X-Ray,0.0,0.0,0.0
+xmlab142/source.jpg,What modality is used to take this image?,203,203,1,203,1,203,1,59,0,0.328,0.672,X-Ray,1.0,0.0,0.0
+xmlab142/source.jpg,Which part of the body does this image belong to?,45,45,1,45,1,45,1,9,0,0.39,0.61,X-Ray,1.0,0.0,0.0
+xmlab142/source.jpg,Are there abnormalities in this image?,204,204,1,204,1,204,1,204,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab142/source.jpg,What is the largest organ in the picture?,113,113,1,113,1,113,1,113,1,0.398,0.602,X-Ray,1.0,0.0,0.0
+xmlab142/source.jpg,What diseases are included in the picture?,41,41,1,41,1,41,1,102,0,0.298,0.702,X-Ray,0.85,0.15000000000000002,0.15
+xmlab142/source.jpg,Where is/are the abnormality located?,43,95,0,95,0,161,0,95,0,0.0,0.71,X-Ray,0.0,0.0,0.17
+xmlab142/source.jpg,"Which organ is abnormal, heart or lung?",75,113,0,113,0,113,0,113,0,0.026,0.51,X-Ray,0.0,0.0,0.0
+xmlab147/source.jpg,What modality is used to take this image?,203,203,1,203,1,203,1,59,0,0.326,0.674,X-Ray,1.0,0.0,0.0
+xmlab147/source.jpg,Which part of the body does this image belong to?,45,45,1,45,1,45,1,9,0,0.414,0.586,X-Ray,1.0,0.0,0.0
+xmlab147/source.jpg,Are there abnormalities in this image?,204,204,1,204,1,204,1,204,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab147/source.jpg,What is the largest organ in the picture?,113,113,1,113,1,113,1,113,1,0.416,0.584,X-Ray,1.0,0.0,0.0
+xmlab147/source.jpg,What diseases are included in the picture?,-1,41,0,41,0,15,0,102,0,0.0,0.71,X-Ray,0.0,0.0,0.108
+xmlab147/source.jpg,Where is/are the abnormality located?,160,161,0,161,0,161,0,95,0,0.052,0.964,X-Ray,0.0,0.0,0.892
+xmlab147/source.jpg,Is the lung healthy?,128,128,1,128,1,128,1,128,1,0.62,0.38,X-Ray,1.0,0.0,0.0
+xmlab147/source.jpg,"Which organ is abnormal, heart or lung?",113,113,1,113,1,113,1,113,1,0.534,0.466,X-Ray,1.0,0.0,0.0
+xmlab152/source.jpg,What modality is used to take this image?,203,203,1,203,1,203,1,59,0,0.33,0.67,X-Ray,1.0,0.0,0.0
+xmlab152/source.jpg,Which part of the body does this image belong to?,45,45,1,45,1,45,1,9,0,0.388,0.612,X-Ray,1.0,0.0,0.0
+xmlab152/source.jpg,Are there abnormalities in this image?,204,204,1,204,1,204,1,204,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab152/source.jpg,What is the largest organ in the picture?,113,113,1,113,1,113,1,113,1,0.394,0.606,X-Ray,1.0,0.0,0.0
+xmlab152/source.jpg,What diseases are included in the picture?,41,41,1,41,1,41,1,102,0,0.294,0.706,X-Ray,0.902,0.09799999999999998,0.098
+xmlab152/source.jpg,Where is/are the abnormality located?,43,95,0,95,0,95,0,95,0,0.0,0.712,X-Ray,0.0,0.0,0.138
+xmlab152/source.jpg,"Which organ is abnormal, heart or lung?",75,113,0,113,0,113,0,113,0,0.024,0.504,X-Ray,0.0,0.0,0.0
+xmlab169/source.jpg,What modality is used to take this image?,203,203,1,203,1,203,1,59,0,0.322,0.678,X-Ray,1.0,0.0,0.0
+xmlab169/source.jpg,Which part of the body does this image belong to?,45,45,1,45,1,45,1,9,0,0.39,0.61,X-Ray,1.0,0.0,0.0
+xmlab169/source.jpg,Does this image look normal?,128,204,0,204,0,204,0,128,1,0.612,0.612,X-Ray,0.596,-0.596,0.596
+xmlab169/source.jpg,What is the largest organ in the picture?,113,113,1,113,1,113,1,113,1,0.392,0.608,X-Ray,1.0,0.0,0.0
+xmlab169/source.jpg,What diseases are included in the picture?,15,41,0,15,1,15,1,102,0,0.044,0.722,X-Ray,0.146,-0.146,0.146
+xmlab169/source.jpg,Where is/are the abnormality located?,162,95,0,95,0,161,0,95,0,0.0,0.742,X-Ray,0.0,0.0,0.186
+xmlab169/source.jpg,Is the lung healthy?,128,128,1,128,1,128,1,128,1,0.61,0.39,X-Ray,1.0,0.0,0.0
+xmlab169/source.jpg,"Which organ is abnormal, heart or lung?",113,113,1,113,1,113,1,113,1,0.494,0.506,X-Ray,1.0,0.0,0.0
+xmlab18/source.jpg,What modality is used to take this image?,125,125,1,125,1,125,1,59,0,0.352,0.648,MRI,1.0,0.0,0.0
+xmlab18/source.jpg,Which part of the body does this image belong to?,9,9,1,9,1,9,1,9,1,0.376,0.624,MRI,0.296,0.704,0.704
+xmlab18/source.jpg,What is the mr weighting in this image?,182,182,1,182,1,182,1,182,1,0.536,0.464,MRI,1.0,0.0,0.0
+xmlab18/source.jpg,How many kidneys are there in this image?,2,3,0,1,0,1,0,1,0,0.0,0.164,MRI,0.0,0.0,0.026
+xmlab18/source.jpg,What is the largest organ in the picture?,100,100,1,100,1,100,1,113,0,0.332,0.668,MRI,0.232,0.768,0.768
+xmlab18/source.jpg,Does the picture contain liver?,204,204,1,204,1,204,1,204,1,0.996,0.004,MRI,1.0,0.0,0.0
+xmlab18/source.jpg,Does the picture contain kidney?,204,204,1,204,1,204,1,204,1,0.532,0.468,MRI,1.0,0.0,0.0
+xmlab18/source.jpg,Does the picture contain spleen?,204,204,1,204,1,204,1,204,1,0.622,0.378,MRI,1.0,0.0,0.0
+xmlab18/source.jpg,Does the liver look normal ?,204,204,1,204,1,204,1,204,1,1.0,0.0,MRI,1.0,0.0,0.0
+xmlab18/source.jpg,Does the kidney look abnormal?,128,204,0,204,0,204,0,204,0,0.0,0.0,MRI,0.0,0.0,0.0
+xmlab18/source.jpg,Do the spleen look abnormal?,128,204,0,204,0,204,0,204,0,0.098,0.098,MRI,0.0,0.0,0.0
+xmlab320/source.jpg,What modality is shown in this image?,203,203,1,203,1,203,1,59,0,0.342,0.658,X-Ray,1.0,0.0,0.0
+xmlab320/source.jpg,"Which plane is the image scanned, transverse plane or coronal plane?",56,56,1,56,1,56,1,56,1,0.342,0.658,X-Ray,1.0,0.0,0.0
+xmlab320/source.jpg,Do the organs in the image exist in the abdomen?,128,128,1,128,1,128,1,128,1,0.99,0.01,X-Ray,1.0,0.0,0.0
+xmlab320/source.jpg,Where is the abnormality in this image?,75,109,0,109,0,109,0,109,0,0.0,0.674,X-Ray,0.0,0.0,0.034
+xmlab320/source.jpg,Where is the cardiomegaly in this image?,75,75,1,36,0,36,0,75,1,0.25,0.75,X-Ray,0.68,0.31999999999999995,0.32
+xmlab320/source.jpg,Which organs appear in pairs?,113,45,0,113,1,45,0,113,1,0.444,0.932,X-Ray,0.764,-0.764,0.764
+xmlab320/source.jpg,Which organ system is imaged?,45,45,1,45,1,45,1,74,0,0.342,0.658,X-Ray,1.0,0.0,0.0
+xmlab320/source.jpg,What diseases are included in the picture?,41,41,1,41,1,41,1,102,0,0.3,0.7,X-Ray,0.888,0.11199999999999999,0.112
+xmlab320/source.jpg,Is this image normal?,128,128,1,128,1,128,1,128,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab320/source.jpg,Can cardiomegaly be observed on the heart in this picture?,204,204,1,204,1,204,1,204,1,0.78,0.22,X-Ray,1.0,0.0,0.0
+xmlab320/source.jpg,What color does the left lung show in the picture?,20,20,1,20,1,20,1,20,1,0.444,0.556,X-Ray,1.0,0.0,0.0
+xmlab320/source.jpg,How many organs are there in this image?,3,3,1,3,1,3,1,3,1,0.938,0.062,X-Ray,1.0,0.0,0.0
+xmlab320/source.jpg,What is the function of the main organ in this picture?,36,36,1,36,1,36,1,36,1,0.296,0.704,X-Ray,0.572,0.42800000000000005,0.428
+xmlab320/source.jpg,What kind of symptoms will the disease on the heart in this image bring to the patient?,48,20,0,36,0,41,0,128,0,0.0,0.67,X-Ray,0.0,0.0,0.024
+xmlab320/source.jpg,Which organs/organ is part of the circulatory system in this image?,75,75,1,75,1,75,1,75,1,0.304,0.696,X-Ray,0.634,0.366,0.366
+xmlab367/source.jpg,Is this image taken via X-Ray?,204,204,1,204,1,204,1,128,0,0.654,0.346,X-Ray,0.974,0.026000000000000023,0.026
+xmlab367/source.jpg,What scanning plane does this image belong to?,56,56,1,56,1,56,1,188,0,0.33,0.67,X-Ray,1.0,0.0,0.0
+xmlab367/source.jpg,Where does the picture show?,45,45,1,45,1,45,1,74,0,0.404,0.596,X-Ray,1.0,0.0,0.0
+xmlab367/source.jpg,"Which side of lung is abnormal in this image,left or right?",89,75,0,75,0,36,0,156,0,0.292,0.766,X-Ray,0.0,0.0,0.444
+xmlab367/source.jpg,What part of the lung is the pneumonia located in?,109,45,0,109,1,109,1,160,0,0.0,0.702,X-Ray,0.0,0.0,0.108
+xmlab367/source.jpg,What is the organ system visualized?,45,45,1,45,1,45,1,74,0,0.41,0.59,X-Ray,1.0,0.0,0.0
+xmlab367/source.jpg,Which organs appear in pairs?,113,113,1,113,1,113,1,113,1,0.424,0.576,X-Ray,0.728,0.272,0.272
+xmlab367/source.jpg,Are there abnormalities in this image?,204,204,1,204,1,204,1,204,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab367/source.jpg,Is the lung healthy?,128,128,1,128,1,128,1,128,1,0.59,0.41,X-Ray,1.0,0.0,0.0
+xmlab367/source.jpg,Can pneumonia be observed on the upper right lung in this picture?,128,204,0,204,0,204,0,128,1,0.178,0.178,X-Ray,0.026,-0.026,0.026
+xmlab367/source.jpg,What color does the right lung show in the picture?,20,20,1,20,1,20,1,20,1,0.46,0.54,X-Ray,1.0,0.0,0.0
+xmlab367/source.jpg,How many lungs are shown in this image?,3,3,1,3,1,3,1,3,1,0.956,0.044,X-Ray,1.0,0.0,0.0
+xmlab367/source.jpg,What is the effect of the center organ in this picture?,144,36,0,36,0,36,0,144,1,0.0,0.6,X-Ray,0.0,0.0,0.0
+xmlab367/source.jpg,How to treat the disease located on the lower left of lung in this image?,122,124,0,124,0,124,0,124,0,0.0,0.67,X-Ray,0.0,0.0,0.0
+xmlab367/source.jpg,Which organs/organ in the picture belong to the respiratory system?,113,113,1,113,1,75,0,113,1,0.232,0.768,X-Ray,0.356,0.644,0.644
+xmlab378/source.jpg,Is this image taken via CT?,128,128,1,128,1,128,1,128,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab378/source.jpg,Is this a transverse plane?,128,128,1,128,1,128,1,128,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab378/source.jpg,Where does the picture show?,45,45,1,45,1,45,1,74,0,0.41,0.59,X-Ray,1.0,0.0,0.0
+xmlab378/source.jpg,Which side of lung is abnormal in this image?,89,156,0,156,0,156,0,156,0,0.086,0.532,X-Ray,0.0,0.0,0.288
+xmlab378/source.jpg,What part of the lung is the infiltration located in?,109,109,1,109,1,109,1,160,0,0.298,0.702,X-Ray,0.906,0.09399999999999997,0.094
+xmlab378/source.jpg,Which organs appear in pairs?,113,113,1,113,1,113,1,113,1,0.462,0.538,X-Ray,0.766,0.23399999999999999,0.234
+xmlab378/source.jpg,What is the main organ in the image?,113,113,1,113,1,113,1,113,1,0.406,0.594,X-Ray,0.972,0.028000000000000025,0.028
+xmlab378/source.jpg,Is/Are there abnormalities in the patient's left lung?,204,204,1,204,1,204,1,204,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab378/source.jpg,What disease is/are shown on the lower left of lung?,-1,109,0,109,0,148,0,148,0,0.0,0.684,X-Ray,0.0,0.0,0.066
+xmlab378/source.jpg,Can infiltration be observed on the lower left lung in this picture?,204,204,1,204,1,204,1,204,1,0.926,0.074,X-Ray,1.0,0.0,0.0
+xmlab378/source.jpg,What color is the lung in the picture?,20,20,1,20,1,20,1,20,1,0.524,0.476,X-Ray,1.0,0.0,0.0
+xmlab378/source.jpg,How many existing lungs in this image?,3,3,1,3,1,3,1,3,1,0.844,0.156,X-Ray,1.0,0.0,0.0
+xmlab378/source.jpg,What can the organ with black color in this image be used for?,36,45,0,45,0,45,0,36,1,0.01,0.668,X-Ray,0.0,0.0,0.0
+xmlab378/source.jpg,What kind of symptoms will the disease on the lower left of lung bring to the patient?,-1,36,0,36,0,41,0,201,0,0.0,0.68,X-Ray,0.0,0.0,0.064
+xmlab378/source.jpg,Which organs/organ is part of the circulatory system in this image?,75,75,1,75,1,75,1,75,1,0.308,0.692,X-Ray,0.65,0.35,0.35
+xmlab385/source.jpg,Is this image taken via X-Ray?,204,204,1,204,1,204,1,128,0,0.62,0.38,X-Ray,0.96,0.040000000000000036,0.04
+xmlab385/source.jpg,Is this a coronal section?,204,128,0,128,0,128,0,128,0,0.056,0.056,X-Ray,0.022,-0.022,0.022
+xmlab385/source.jpg,Where does the image represent in the body?,45,45,1,45,1,45,1,74,0,0.35,0.65,X-Ray,1.0,0.0,0.0
+xmlab385/source.jpg,Which part of chest is abnormal in this image?,109,75,0,75,0,36,0,75,0,0.0,0.762,X-Ray,0.0,0.0,0.266
+xmlab385/source.jpg,Where is/are the effusion located?,109,45,0,45,0,109,1,74,0,0.0,0.718,X-Ray,0.0,0.0,0.0
+xmlab385/source.jpg,Which organ system is imaged?,45,45,1,45,1,45,1,74,0,0.282,0.718,X-Ray,1.0,0.0,0.0
+xmlab385/source.jpg,Is this a study of the head?,128,128,1,128,1,128,1,128,1,0.65,0.35,X-Ray,1.0,0.0,0.0
+xmlab385/source.jpg,Does the patient have any abnormalities?,204,204,1,204,1,204,1,204,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab385/source.jpg,Does the lung look abnormal?,204,204,1,204,1,204,1,204,1,1.0,0.0,X-Ray,1.0,0.0,0.0
+xmlab385/source.jpg,Can effusion be observed on the lower left lung in this picture?,204,204,1,204,1,204,1,204,1,0.942,0.058,X-Ray,1.0,0.0,0.0
+xmlab385/source.jpg,What color does the left lung show in the picture?,20,20,1,20,1,20,1,20,1,0.376,0.624,X-Ray,1.0,0.0,0.0
+xmlab385/source.jpg,How many lungs are shown in this image?,3,3,1,3,1,3,1,3,1,0.966,0.034,X-Ray,1.0,0.0,0.0
+xmlab385/source.jpg,What can the organ with black color in this image be used for?,36,45,0,45,0,36,1,36,1,0.012,0.718,X-Ray,0.0,0.0,0.0
+xmlab385/source.jpg,What is the main cause of the disease on the lower left of the lung in the picture?,82,36,0,109,0,109,0,75,0,0.0,0.894,X-Ray,0.0,0.0,0.648
+xmlab385/source.jpg,Which organs/organ is part of the circulatory system in this image?,75,113,0,113,0,75,1,75,1,0.274,0.822,X-Ray,0.682,-0.682,0.682
+xmlab405/source.jpg,Is this a CT?,204,128,0,128,0,128,0,128,0,0.0,0.0,CT,0.0,0.0,0.0
+xmlab405/source.jpg,Is this sagittal plane?,128,128,1,128,1,128,1,128,1,1.0,0.0,CT,1.0,0.0,0.0
+xmlab405/source.jpg,Where does the image represent in the body?,74,74,1,74,1,74,1,74,1,0.254,0.746,CT,0.13,0.87,0.87
+xmlab405/source.jpg,Where is the brain stem in this image?,43,74,0,74,0,89,0,185,0,0.012,0.792,CT,0.03,-0.03,0.964
+xmlab405/source.jpg,What is the organ system visualized?,74,74,1,74,1,74,1,74,1,0.312,0.688,CT,0.19,0.81,0.81
+xmlab405/source.jpg,What organ system is primarily present in this image?,74,74,1,74,1,74,1,45,0,0.32,0.68,CT,0.158,0.842,0.842
+xmlab405/source.jpg,Does the ears exist in this picture?,204,128,0,128,0,128,0,128,0,0.098,0.098,CT,0.0,0.0,0.0
+xmlab405/source.jpg,Does the picture contain bladder?,128,128,1,128,1,128,1,204,0,0.296,0.704,CT,0.368,0.632,0.632
+xmlab405/source.jpg,What color is the ears in the picture?,202,71,0,71,0,71,0,20,0,0.0,0.99,CT,0.0,0.0,0.964
+xmlab405/source.jpg,What is the largest organ in the picture?,27,27,1,27,1,27,1,113,0,0.246,0.754,CT,0.092,0.908,0.908
+xmlab405/source.jpg,How many temporal lobes in this image?,1,3,0,3,0,3,0,3,0,0.328,0.366,CT,0.724,-0.724,0.724
+xmlab405/source.jpg,What is the function of the tissue on the center of this image?,55,190,0,190,0,190,0,182,0,0.0,1.0,CT,0.0,0.0,0.964
+xmlab405/source.jpg,Does the picture contain the organ which has the effect of storing urine?,128,128,1,128,1,128,1,204,0,0.414,0.586,CT,0.336,0.6639999999999999,0.664
+xmlab405/source.jpg,Do any of the organs in the picture belong to the digestive system?,128,128,1,128,1,128,1,204,0,0.114,0.886,CT,0.302,0.698,0.698
+xmlab436/source.jpg,Is this a CT scan?,128,128,1,128,1,128,1,128,1,0.866,0.134,MRI,0.79,0.20999999999999996,0.21
+xmlab436/source.jpg,"Which kind of weighting is this image generated with, t1 or t2?",182,182,1,182,1,182,1,182,1,0.436,0.564,MRI,0.97,0.030000000000000027,0.03
+xmlab436/source.jpg,What is the scanning plane of this image?,188,188,1,188,1,188,1,187,0,0.358,0.642,MRI,0.888,0.11199999999999999,0.112
+xmlab436/source.jpg,Do the organs in the image exist in the head?,204,128,0,128,0,128,0,128,0,0.106,0.106,MRI,0.226,-0.226,0.226
+xmlab436/source.jpg,"Which hemisphere is abnormal,left or right?",156,156,1,156,1,156,1,156,1,0.228,0.772,MRI,0.64,0.36,0.36
+xmlab436/source.jpg,Which organ system is imaged?,74,74,1,74,1,74,1,74,1,0.352,0.648,MRI,0.806,0.19399999999999995,0.194
+xmlab436/source.jpg,What diseases are included in the picture?,29,30,0,30,0,30,0,102,0,0.0,0.846,MRI,0.0,0.0,0.538
+xmlab436/source.jpg,How many kinds of abnormalities are there in this image?,3,4,0,4,0,4,0,4,0,0.75,0.87,MRI,0.66,-0.66,0.66
+xmlab436/source.jpg,What is the main cause of the disease on the right lobe of brain in this picture?,33,30,0,30,0,30,0,33,1,0.0,0.822,MRI,0.0,0.0,0.458
+xmlab442/source.jpg,How was this image taken?,125,125,1,125,1,125,1,203,0,0.374,0.626,MRI,1.0,0.0,0.0
+xmlab442/source.jpg,Is this an MRI image with T1 weighted?,128,128,1,128,1,128,1,128,1,1.0,0.0,MRI,1.0,0.0,0.0
+xmlab442/source.jpg,Is this a coronal section?,128,128,1,128,1,128,1,128,1,0.946,0.054,MRI,0.886,0.11399999999999999,0.114
+xmlab442/source.jpg,Where does the picture show?,74,74,1,74,1,74,1,74,1,0.302,0.698,MRI,0.738,0.262,0.262
+xmlab442/source.jpg,Where is the brain non-enhancing tumor?,194,92,0,92,0,92,0,92,0,0.0,0.764,MRI,0.0,0.0,0.348
+xmlab442/source.jpg,Which organ system is imaged?,74,74,1,74,1,74,1,74,1,0.326,0.674,MRI,0.77,0.22999999999999998,0.23
+xmlab442/source.jpg,Is the brain healthy?,128,204,0,204,0,204,0,204,0,0.196,0.196,MRI,0.0,0.0,0.0
+xmlab442/source.jpg,What is the color of abnormality in this image?,202,4,0,4,0,4,0,202,1,0.0,0.764,MRI,0.0,0.0,0.348
+xmlab442/source.jpg,What is the main cause of the disease on the upper left lobe of brain in this picture?,33,201,0,201,0,33,1,33,1,0.0,0.776,MRI,0.0,0.0,0.374
+xmlab49/source.jpg,What modality is used to take this image?,125,125,1,125,1,125,1,59,0,0.356,0.644,MRI,1.0,0.0,0.0
+xmlab49/source.jpg,Which part of the body does this image belong to?,27,74,0,74,0,27,1,9,0,0.0,0.772,MRI,0.0,0.0,0.346
+xmlab49/source.jpg,What is the mr weighting in this image?,182,182,1,182,1,182,1,182,1,0.532,0.468,MRI,1.0,0.0,0.0
+xmlab49/source.jpg,What is the main organ in the image?,27,27,1,27,1,27,1,113,0,0.254,0.746,MRI,0.65,0.35,0.35
+xmlab49/source.jpg,What is the largest organ in the picture?,27,27,1,27,1,27,1,113,0,0.278,0.722,MRI,0.722,0.278,0.278
+xmlab49/source.jpg,Does the picture contain brian?,204,204,1,204,1,204,1,204,1,0.824,0.176,MRI,1.0,0.0,0.0
+xmlab49/source.jpg,What diseases are included in the picture?,28,130,0,130,0,30,0,102,0,0.0,0.876,MRI,0.0,0.0,0.742
+xmlab49/source.jpg,Does the brain look abnormal?,204,204,1,204,1,204,1,204,1,1.0,0.0,MRI,1.0,0.0,0.0
+xmlab49/source.jpg,Where is/are the abnormality located?,110,92,0,92,0,92,0,95,0,0.0,0.802,MRI,0.0,0.0,0.366
+xmlab495/source.jpg,Is this a X-Ray?,128,204,0,204,0,204,0,204,0,0.306,0.306,MRI,0.0,0.0,0.0
+xmlab495/source.jpg,"Which kind of weighting is this image generated with, t1 or t2?",181,182,0,182,0,182,0,182,0,0.012,0.624,MRI,0.032,-0.032,0.032
+xmlab495/source.jpg,Is this a coronal plane?,128,128,1,128,1,128,1,128,1,1.0,0.0,MRI,1.0,0.0,0.0
+xmlab495/source.jpg,Which part of the body does this image belong to?,74,74,1,74,1,74,1,9,0,0.252,0.748,MRI,0.668,0.33199999999999996,0.332
+xmlab495/source.jpg,Where is/are the abnormality located?,198,92,0,92,0,92,0,95,0,0.0,0.784,MRI,0.0,0.0,0.364
+xmlab495/source.jpg,What organ system is pictured?,74,74,1,74,1,74,1,45,0,0.344,0.656,MRI,0.886,0.11399999999999999,0.114
+xmlab495/source.jpg,Is/Are there abnormalities in the patient's left brain lobe?,128,204,0,204,0,204,0,204,0,0.0,0.0,MRI,0.0,0.0,0.0
+xmlab495/source.jpg,How many kinds of abnormalities are there in this image?,3,4,0,4,0,4,0,4,0,0.778,0.882,MRI,0.654,-0.654,0.654
+xmlab495/source.jpg,How much damage will be caused to the body taking such an image?,130,130,1,130,1,130,1,126,0,0.284,0.716,MRI,0.744,0.256,0.256
+xmlab498/source.jpg,Is this a CT scan?,128,128,1,128,1,128,1,128,1,0.884,0.116,MRI,0.756,0.244,0.244
+xmlab498/source.jpg,What is the mr weighting in this image?,181,182,0,182,0,182,0,182,0,0.012,0.476,MRI,0.0,0.0,0.0
+xmlab498/source.jpg,Is this sagittal plane?,128,128,1,128,1,128,1,128,1,1.0,0.0,MRI,1.0,0.0,0.0
+xmlab498/source.jpg,Do the organs in the image exist in the pelvic cavity?,128,128,1,128,1,128,1,128,1,1.0,0.0,MRI,1.0,0.0,0.0
+xmlab498/source.jpg,Where are the abnormalities in this image?,92,156,0,156,0,156,0,194,0,0.09,0.984,MRI,0.178,-0.178,0.904
+xmlab498/source.jpg,Which organ system is imaged?,74,74,1,74,1,74,1,74,1,0.362,0.638,MRI,0.79,0.20999999999999996,0.21
+xmlab498/source.jpg,What diseases are included in the picture?,30,30,1,30,1,30,1,102,0,0.166,0.834,MRI,0.456,0.544,0.544
+xmlab498/source.jpg,Is the brain enhancing tumor hyperdense or hypodense?,77,204,0,204,0,204,0,204,0,0.0,0.478,MRI,0.0,0.0,0.534
+xmlab498/source.jpg,What kind of symptoms will the disease on the left lobe of brain in the picture bring to the patient?,201,201,1,201,1,201,1,201,1,0.236,0.764,MRI,0.668,0.33199999999999996,0.332
+xmlab53/source.jpg,What modality is used to take this image?,125,125,1,125,1,125,1,59,0,0.316,0.684,MRI,1.0,0.0,0.0
+xmlab53/source.jpg,Which part of the body does this image belong to?,27,74,0,74,0,27,1,9,0,0.0,0.77,MRI,0.0,0.0,0.354
+xmlab53/source.jpg,What is the mr weighting in this image?,182,182,1,182,1,182,1,182,1,0.508,0.492,MRI,1.0,0.0,0.0
+xmlab53/source.jpg,What is the main organ in the image?,27,27,1,27,1,27,1,113,0,0.256,0.744,MRI,0.676,0.32399999999999995,0.324
+xmlab53/source.jpg,What is the largest organ in the picture?,27,27,1,27,1,27,1,113,0,0.276,0.724,MRI,0.726,0.274,0.274
+xmlab53/source.jpg,Does the picture contain brian?,204,204,1,204,1,204,1,204,1,0.838,0.162,MRI,1.0,0.0,0.0
+xmlab53/source.jpg,What diseases are included in the picture?,130,30,0,30,0,30,0,102,0,0.118,0.856,MRI,0.332,-0.332,0.58
+xmlab53/source.jpg,Does the brain look abnormal?,128,204,0,204,0,204,0,204,0,0.0,0.0,MRI,0.0,0.0,0.0
+xmlab573/source.jpg,Is this a transverse section?,204,128,0,128,0,128,0,204,1,0.39,0.39,CT,0.024,-0.024,0.024
+xmlab573/source.jpg,Where is the stomach in this image?,197,89,0,89,0,89,0,89,0,0.0,0.636,CT,0.0,0.0,0.346
+xmlab573/source.jpg,Which organ system is imaged?,9,100,0,100,0,9,1,74,0,0.068,0.862,CT,0.0,0.0,0.63
+xmlab573/source.jpg,Does the picture contain eyes?,128,128,1,128,1,128,1,128,1,0.636,0.364,CT,0.976,0.02400000000000002,0.024
+xmlab573/source.jpg,Is there femoral head in this picture?,128,128,1,128,1,128,1,128,1,0.894,0.106,CT,1.0,0.0,0.0
+xmlab573/source.jpg,"Which is bigger in this image,liver or stomach?",100,100,1,100,1,100,1,100,1,0.328,0.672,CT,0.75,0.25,0.25
+xmlab573/source.jpg,How many kidneys have existed in this image?,1,1,1,1,1,1,1,1,1,0.306,0.694,CT,0.73,0.27,0.27
+xmlab573/source.jpg,What is the shape of spinal cord in this image?,52,52,1,52,1,52,1,52,1,0.378,0.622,CT,0.89,0.10999999999999999,0.11
+xmlab573/source.jpg,What is the function of the rightmost organ in this picture?,80,100,0,100,0,11,0,36,0,0.0,0.876,CT,0.0,0.0,0.666
+xmlab573/source.jpg,Which organs/organ in the picture belong to the lymphatic system?,172,100,0,171,0,165,0,75,0,0.0,0.924,CT,0.0,0.0,0.794
+xmlab573/source.jpg,Does the picture contain the organ that could receive sound?,128,128,1,128,1,128,1,128,1,1.0,0.0,CT,1.0,0.0,0.0
+xmlab573/source.jpg,Does the picture contain the organ which has the effect of gas delivery?,128,204,0,204,0,204,0,204,0,0.53,0.57,CT,0.666,-0.666,0.666
+xmlab71/source.jpg,What modality is used to take this image?,125,125,1,125,1,125,1,59,0,0.37,0.63,MRI,1.0,0.0,0.0
+xmlab71/source.jpg,Which part of the body does this image belong to?,27,74,0,74,0,27,1,9,0,0.0,0.752,MRI,0.0,0.0,0.38
+xmlab71/source.jpg,What is the mr weighting in this image?,182,182,1,182,1,182,1,182,1,0.536,0.464,MRI,1.0,0.0,0.0
+xmlab71/source.jpg,What is the main organ in the image?,27,27,1,27,1,27,1,113,0,0.288,0.712,MRI,0.636,0.364,0.364
+xmlab71/source.jpg,What is the largest organ in the picture?,27,27,1,27,1,27,1,113,0,0.312,0.688,MRI,0.69,0.31000000000000005,0.31
+xmlab71/source.jpg,Does the picture contain brian?,204,204,1,204,1,204,1,204,1,0.828,0.172,MRI,1.0,0.0,0.0
+xmlab71/source.jpg,What diseases are included in the picture?,130,30,0,30,0,30,0,102,0,0.152,0.848,MRI,0.272,-0.272,0.552
+xmlab71/source.jpg,Is the brain healthy?,204,204,1,204,1,204,1,204,1,0.8,0.2,MRI,1.0,0.0,0.0
