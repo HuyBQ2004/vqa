@@ -1,0 +1,102 @@
+[
+ {
+  "row": 4534,
+  "answer": "Pancreatic fat necrosis",
+  "tokens": [
+   6075,
+   213708,
+   6477,
+   69008,
+   107,
+   106
+  ],
+  "confidence": 0.46896308668269904,
+  "neg_entropy": -1.541481133814923,
+  "prob_margin": 0.25131838641183046,
+  "seq_logp": -0.14182806806601642,
+  "tile": 3,
+  "target": 0.012167462575465325,
+  "control": 0.009209966070715942
+ },
+ {
+  "row": 4535,
+  "answer": "The image shows a histopathology slide. The predominant feature is a large, poorly differentiated carcinoma, likely a sarcoma, with significant necrosis and inflammation. The tumor appears",
+  "tokens": [
+   818,
+   2471,
+   3831,
+   496,
+   2441,
+   118234,
+   13307,
+   236761,
+   669,
+   63773,
+   4926,
+   563,
+   496,
+   2455,
+   236764,
+   31578,
+   57726,
+   39262,
+   236764,
+   4547,
+   496,
+   171516,
+   236764,
+   607,
+   3629,
+   69008,
+   532,
+   25125,
+   236761,
+   669,
+   17491,
+   7412
+  ],
+  "confidence": 0.28199750130076023,
+  "neg_entropy": -3.8776680897041063,
+  "prob_margin": 0.16465604241367932,
+  "seq_logp": -0.5307975985347522,
+  "tile": 0,
+  "control": 0.08170772310870336,
+  "target": 0.04262653537389867
+ },
+ {
+  "row": 4533,
+  "answer": "pancreatic fat necrosis",
+  "tokens": [
+   3842,
+   213708,
+   6477,
+   69008,
+   107,
+   106
+  ],
+  "confidence": 0.5052640943465846,
+  "neg_entropy": -1.2557491772762923,
+  "prob_margin": 0.15819816183418778,
+  "seq_logp": -0.15124449065343254,
+  "tile": 0,
+  "control": 0.003335473446558525,
+  "target": 0.005419794645776202
+ },
+ {
+  "row": 4532,
+  "answer": "histopathology",
+  "tokens": [
+   17637,
+   118234,
+   107,
+   106
+  ],
+  "confidence": 0.2532251352973523,
+  "neg_entropy": -3.5709701708152326,
+  "prob_margin": 0.13804028307712235,
+  "seq_logp": -0.4680553885921474,
+  "tile": 0,
+  "control": 0.06759112719533089,
+  "target": 0.041604899842177724
+ }
+]

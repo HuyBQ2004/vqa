@@ -1,0 +1,141 @@
+order,split,img_name,row,question,tile,unique_tiles,questions
+0,validation,e9c61cfb3d1d8b9734a919d58405e5e7e0ba5a51e1db92fe768c6cd6251f34e1,1918,what is hepatocyte injury in fatty liver disease associated with,3,2,8
+1,validation,9686a6d161abfe7b41a473d80ca8709bb2be0cdf7f6d0b1c3c86f879f86d4977,5451,what is thickened hypertrophy with dilatation,3,4,6
+2,validation,1d61928eef49b7c8cb6a542d8792a50719b9867e72ac6ab2cf6ad7ebd0568a79,474,what is present,3,4,9
+3,validation,a55263d7b03da2ae08e3d50c3a296cac23e0c4345ac6cc065e6299a675190d22,4534,does lesion show pancreatic fat necrosis,3,2,4
+4,validation,8eeef0844aa77bb2ceb76c362ce43313fa6d42db582204106407c2f971825c17,23,is abdomen present,0,3,7
+5,validation,d1f1f6c794a2ef7ab2317317e748628bd418fbb9b71cb2a05753a26b3b665b57,1337,does cardiovascular show uterus leiomyoma,0,3,4
+6,validation,71b0038bc2296c696bec889611139b317ef6951c6ad3e89d54bd99c09eb07108,4021,does this image show turners tooth,0,3,4
+7,validation,2fcfac53c260fd7d58d89f44bade2286efaf23592337980ddf4c6b3c6bf6283a,4516,what shows haemorrhage,0,3,6
+8,validation,a8a6b15a0c647a0e8d4ba4f355ac2bd40b6ab6dc12da102f70adac0c5d1e9bb7,2770,what is close up of faceted mixed stones with two showing,1,4,12
+9,validation,66e53229f2c6a44261e0eaa636c0c31729bd40d5d3e618dcdeb5df52f91a25f9,4390,does this image show facial abscess,2,4,7
+10,validation,a0c6a529b5609fa2f31b21a93993e8173b84c6528f6fcd3f66c1d40ac03e949d,1525,what is present,2,3,7
+11,validation,d6fe6ca8f5bc056911f41642aa55d9afc0d35f78e11b1f01fb986719c64e87e2,4576,is hyalin mass in pituitary which is amyloid there are several slides from this case in this file 23 yowf amyloid limited to brain present,2,3,7
+12,validation,3b2a3f815d980eded8f61ec2ae4af2d7930d628a775403dfddcb21d0c4955d2b,3684,is joints present,3,2,4
+13,validation,f684a7703eb28a50ca3932aa012effdc96b04c8d9dc0221f4d0ade45eacd69f9,4600,what does this image show,3,3,5
+14,validation,310deee05bc0fd4b77b106cb148460f91e9ec839c728bb77f3c4ebf417f94b42,5410,is the cut surface calcification exclusively in the tunica media unassociated with any significant inflammation,2,2,4
+15,validation,063457634ba645a0bbef0194f9318bdbab4e3ebf261dabfa19a5e8c85dc0aa4a,5110,does this image show ureteral stricture,3,2,4
+16,validation,06085e31d70504a90f26851936f869276a84c84b1a2a8cce60612d9d83b0448c,3621,is digits present,1,3,7
+17,validation,3ea092a9c2dd2727c3491593f5cad38b14eb6bc919fc76afb4b276a79091d637,3299,is prostate present,2,2,3
+18,validation,72335341b7233b909fde135e9bc899bc56b8fbb0f8a2605f59745373fffca6ed,4745,what does this image show,0,3,7
+19,validation,1b2f872a09d9601f1e929150f1d0b8d9e5aac87b4b07e4a3717d81420a574b56,3195,does external view of gland with knife cuts into parenchyma hemorrhage show good atherosclerotic plaques,0,3,10
+20,validation,e2ef2a5ed70db7ee6b11bafd51f888bd39261b2a6003c7daa1bc3045362bc34a,5675,does microscopy show organoid pattern of oval tumour cells and abundant amyloid stroma,3,3,8
+21,validation,67cbb582ea884f7b4ca3601d8a1f55726d33e91cc64ad21792d9a0af32ae77af,4013,what is tetracycline induced,1,3,8
+22,validation,1cc9ff7b2a4177c45637c55fd216bacdf93eb863c35c47e8401cb982ee96abb5,103,is abdomen present,2,3,6
+23,validation,316e0f04034518a70a3df18dd9e073f5113c3bb7497c870dac071f40dbc35c74,5414,is diagrammatic representation of pathogenesis of atherosclerosis as explained by reaction to injury hypothesis,1,2,4
+24,validation,710119bf46dc4eb780078551a0f715028846078dba147d89013a268d80b1504f,4459,does this image show primodial cyst,2,4,7
+25,validation,d37de74f1afc999b2253d1edaf655afb883331b22694dba91db60c23a8e7807d,109,are the internal and external elastic membranes attenuated,1,2,9
+26,validation,eef284ac688619485ff5ca3c244283c0513ee9ddbb6a910e8b5e9b137fc88352,3969,does section of spleen through hilum show rabies negri bodies,1,3,6
+27,validation,6319b8ccba1f47688ad3ce663f39fe41243005ed1e68ed11dca75a67ef0c043d,5651,does equipments show a fungating and ulcerated growth,1,3,4
+28,validation,f6e86e1b7bc35c090a17e77f1e42eccfb7be407337c48521a6bfa98431de5e9a,2008,is basilar skull fracture present,0,4,8
+29,validation,4666d1a308ab25b240114066b206840c88341a1110866401f5f691fc710d938f,5270,what does this image show,3,2,3
+30,validation,7c3c0898546de8801f18c122e2b39a13d2c861133358fd57341bd80b424d98c6,4614,is respiratory present,1,3,5
+31,validation,69fb793bef951a8f0dbed0f8ea25e01099a09879d37c3b6f9f3e42d8fbf12317,1342,what is present,1,3,11
+32,validation,7eb14312473ea279305ad7a496713ec9af436c53c43531914d476ee05e61d0bb,1814,does syndactyly show stomach chronic peptic ulcer,3,3,7
+33,validation,ee0907b538b9ee346ad0268e73435ccecd5fe7bac47a7880753105391555e627,3599,what is present,2,4,5
+34,validation,8a6f7c58ae87949326b995a44c1eceef25c87b47f40f63292663482e79ffd872,2856,is blood present,1,4,8
+35,validation,99dc5fe9863ff6670e455acee010f55a1a6a07fa49674cfe26748f38c492237a,4608,what is present,1,2,5
+36,validation,84851fec3c1e1e43603fec6a84be0a9290063521da5cdcd963864e8f3e1c56b3,3137,is hepatobiliary present,0,4,8
+37,validation,a3fa3f033bcf393d0dc9f92c00287aa83e003b3118aef84738b0c3f4fbc77828,5529,do plexiform areas show irregular plexiform masses and network of strands of epithelial cells,2,3,12
+38,validation,4cfaa893118ce7ab6cc5a9a8df6d329326be10aacc8f3d9554adacaac0654b81,1060,what is glomerular hypercellularity caused by,1,4,8
+39,validation,5680f9f257bb7c4bc6a99761fae12fb6a67cd98b30355f2a2ad969a6d1cf5374,1141,what is present,1,3,9
+0,test,9029fc994d76d2e94841af5a4276e28528058fec7e0bf471f8a395d30c282f53,10840,does this image show lung fibrosis scleroderma,2,3,5
+1,test,9112f259cd4d76a54e811574f19d6237f7481e938c69057b37d70768e7a46ed9,9785,is crookes cells present,1,3,6
+2,test,bb3a24fe1a2868af469f3d80c53f053def86bb437af834741b89bd6911b1b7bf,10261,is oral present,2,3,5
+3,test,47dabe3a7a6059f1e8b70960c8c91926be414a7280688c9668935e2bc2219a3f,10493,is oral present,1,4,7
+4,test,9c2db29317fab470322a96338aeb499dd96e7faca9d36a68bb8de88810304ce3,6899,does lymphangiomatosis show adrenal cortical adenoma,2,3,7
+5,test,0e9755878345cf49986b1b7f0624d08216d7e8e570943c8ed6e6f90278697fad,7173,what is present,0,3,7
+6,test,c0a08f83ae547c2d4197621a92c90194aa099371374788c51b21b495ff093e6f,8125,is coronary artery anomalous origin left from pulmonary artery present,2,4,6
+7,test,2a7bcd1daa10bc7d568029748daf3456c51556cb57e0eacece6dd3f8792f01a2,11677,did onsumption of tobacco in india open appendix showing impacted faecolith in the lumen and exudate on the serosa,2,1,2
+8,test,c7307bb8ba5b651ac5d38da97684eaf944be20c623e76abfb0bf6855cabad57d,11133,does this image show skin neurofibromatosis,2,2,4
+9,test,b70fd007c5162396ea187156f9b75ae1b31ea0c559b1169c33538ff7e151b4ca,7495,are sets present,1,3,9
+10,test,a6c82232a0aa23804fa39017cd9148eaa875a9786cc0dc96a1eb26b8389df30e,6872,what does this image show,2,2,7
+11,test,82375688cbb5f7aaf6adad9add9ef276cb3a86f1d70e15eb1965902a363df908,11814,what shows a tumour extending up to nipple and areola,3,3,8
+12,test,ce8d2c386a3c7ba66599a26e6f9a8a7f76e25bf797280136dbf5c8b04e963a16,5915,is acute peritonitis present,1,3,10
+13,test,d656cba4cfa212f0a22cfdbb9f2f28c098693c55c4a8613148d02369ed5e3f95,11587,what are many thick walled dilated cavities with,1,2,4
+14,test,b277bd262e08154688763a4485ad4c215abba230fd939b3e4e1e129a7b528497,10961,is respiratory present,0,4,7
+15,test,9a0b0e225f222983ed92e46271e7b4cf801f46df36ef16237654c98e7af494f2,6572,where is this in,3,4,7
+16,test,d1f0fee9d89c8b813ce46bcaa0623ba172539d7e14a996a4b9db8d94854db7f5,6741,what are infiltrated with lymphocytes and some plasma cells which spill over into alveolar spaces,0,3,4
+17,test,80954570b5aa232ab0fd88f15d43af1332e7ebbc99d8caca8937f3fb1c88f63c,5834,is the main mass multilobulated with increased fat while lower part of the image shows a separate encapsulated gelatinous mass,2,3,11
+18,test,3c5c2f4d27872b78d4ae0dbc62ca9e572f5aedf044b304a92acbbd61e0be6d53,8043,is leiomyoma present,2,4,7
+19,test,e4d7de6d5c1fd95df28d197b3006a593ae7f641e16e8025f03627b15eece8fa1,9662,do fixed lesions show well,3,3,8
+20,test,0d5f5d742ad906ca77cc62bbedd785dc36d3ce141a759d30021e2e5241a2fbd6,7463,what is present,2,3,8
+21,test,a0ba69663790bd36431dc7c1ae61cbd6153182e3d022a14cec513db9bddb3efb,8196,where is this from,1,3,7
+22,test,a09a5c81e3e4add6d796b9175f3f5253aa7f3cf737eaaa973544761962f117fa,6939,is endocrine present,0,4,6
+23,test,ca357386fed18ce3de66dbd409f80c1155e047f502b64aee4291709e220d6a5f,10183,does interstitial cell tumor show well shown meningitis purulent,0,4,6
+24,test,7eec5665e698d474f5e9ad3c1a2a437d8e6d99b41a201b3d83221e38430d537c,11484,are there large number of malignant cells scattered singly or in small clusters having characteristic cytoplasmic vacuoles nuclear hyperchromasia and prominent nucleoli,3,1,3
+25,test,dc42a253a634a69507a2ac6ed81b225148fb7d26647dfddfe5abb8f35b260807,10411,what does this image show,3,4,7
+26,test,26080e9778c8b6a066f498306e2b132924cdf77438242b5feb06c01beff99aa0,9080,is hepatobiliary present,0,4,5
+27,test,1589e9129d7997475dc27ed7fc9826b41f3c9fb2a895132b7bd118170d8df02a,10064,what is present,0,3,6
+28,test,d0167ef795af0576cfde918c5077b17f40dfddd3d726a1cd34105b225e0d16bd,6702,how does the wall of the artery show a circumferential bright pink area of necrosis,2,3,4
+29,test,247c10d2535951747a1076cad14c6f85cb10b346725375f1ed02b3478e530335,7052,is endocrine present,2,3,9
+30,test,20e4117573bf3b9b2a0419e2da34f6c3020191678db34d8fcd29af24e4bde7a8,6810,are the pattern of staining of anti centromere antibodies filled with a characteristic foamy acellular exudate,1,2,4
+31,test,7a97add62c2a7c0648e76f348b59695c71038e85f6357ea44ecd62aa60f90dbd,9929,does histoplasmosis show typical lesion,3,3,6
+32,test,2907571916c69f063de26cf0442aeb3c97813fbd79b0924954158ee8133b1879,9617,does this image show testes testicular atrophy,3,2,2
+33,test,975a106bcdaae5d3c9a526bc825a3af1f4e2611059fee2a7d1cae5c354fea8c1,7431,are six digits present,1,3,9
+34,test,7ba542cd83f6507e8103689c85be526bf1d8b498a30d874ffed80f9905620791,6075,what does this image show,1,4,6
+35,test,9b07340e91b3a5b5cd1e5a29884edcde022c6d69a0a79219f48b2a3b36e38f72,6787,where is this from,3,4,14
+36,test,7a97dec1d2b8808f1e717c1689656f687c987fa62ae324278a8553332a6ecb10,9572,does this image show lymph node cryptococcosis gms,0,1,2
+37,test,e4554f9378724de875bc749ba7b950d1c6d2804a3293596ec70fb937f62f59dc,8185,what is present,1,2,7
+38,test,1ccba30f56d93fdbddc0c2d35b063d9c79b3fab8e628e8770603f766d8f96d36,6246,does this image show sarcoplasmic reticulum,1,3,8
+39,test,7ca8856b3bd5831e6382767fda1e2600f50b2f54ec2cc712153095630de4523d,6089,what does this image show,3,2,3
+40,test,fdcaf0a963af95c7864f82167f16e96f93e6141a39ba1534cdcafe29d72105a4,9884,is cushings disease present,0,4,6
+41,test,ad7bb3dd7a19cd2b3868368a8dab18c3c76561cb9114352b9945f2903915293b,7128,is atrophy present,3,3,7
+42,test,d5f81d55e556396a899bb7282c14294fdb8d2899c1f7ee2628d619134b564a7a,5979,does acute lymphocytic leukemia show gram negative septicemia due to scalp electrode in a neonate,1,2,4
+43,test,c61396a77b7b6249c4cd5ac689cb61dae73ee34f614a4d956fa5093e02a0c7e9,8111,what does this image show,1,4,7
+44,test,233469d90487a8c265e7ce6cc39642d5064a16b627a72f64226b39998ac4aae5,5987,does this image show opened dysmorphic body with all organs except kidneys removed shows size of organs quite well and renal facies,3,2,7
+45,test,efd3409ab14e8097b8148363351fc268d2b7041811f8573f61007c085df7b0ba,8483,is flow cytometry surrounded by a fibrous wall containing proliferating fibroblasts reactive woven bone and osteoclast type giant cells,0,3,5
+46,test,bd0119f8eb11aad59c93f2630acba5c72d86b5f50a9ff3ec011670d5718e18a7,10458,what does this image show,3,4,7
+47,test,9106d044314f6a49ffea7bc853fd394f163ec50e95d0f81aee3bce365dcf722e,6441,does this image show heart myocardial infarction free wall 6 days old in a patient with diabetes mellitus and hypertension,0,4,5
+48,test,0d3867901bf249785cc8200ba280f9acc8f37541be73fbd1d14d6582a95f24b8,9205,what does this image show,3,3,8
+49,test,7f9892d6ee0f0a11c3fa902a10535367ad1cdced7912f5bbfc00d2196cfe2025,6373,does this image show pericarditis secondary to mediastanitis from pseudomonas and enterobacter 14 days post op,2,4,7
+50,test,1d7fa859b724eb5bc05404a1f8fc0d2a1c74bb38db27181582b3a33df2c9cee7,8023,what is an area of central necrosis surrounded by,3,1,5
+51,test,3db52435c09c2814cd71606ed7a1497710a4a000dce4d4b8ae7cd6ef293a35e4,11030,what burn,0,4,7
+52,test,2e3292cfd9626b1d95a0c27617549c3bf3d7a9fb0123764796fff45de686708f,8844,what did the microscopic appearance of medulloblastoma show,3,2,3
+53,test,f3c0fbcefaf05f6a1c1a76919f73e1ce87d4c20de4c3f1b895d33bf2c898eec2,10118,what does this image show,3,3,6
+54,test,9162f26a8b3be774e82ad308f90a77a6a4ca58518563cae2951aadc7f42b37bb,9312,is hepatobiliary present,3,4,8
+55,test,bad3e2e986b85a5873444a3e436a4cf310c3e5cadbf455c2ba0ac16811e9ee69,10307,is postpartum uterus present,3,4,7
+56,test,36b490da79666581b8e21045cfef1367f3ed4abe55e4b5382d6839a96c5e1e71,6402,does a peripheral blood smear show a hyper segmented neutrophil with a six lobed nucleus,2,2,5
+57,test,2ce5144a5a84434c4fbfe92add19231bd6f97fb41a8c5d5cc623955f0d70ed4a,11253,does palmar crease normal show staghorn calculi in renal pelvis gout,1,3,4
+58,test,fd6d74683cab4bb35e7ac1ecd0b73ea308f558436b49e5c547e1221a1d67225e,5734,does microscopy show branching papillae having flbrovascular stalk covered by a single layer of cuboidal cells having ground glass nuclei,0,2,3
+59,test,87abe9d6895b7da25b5b7344d25f7c6a82b4931998e249d87653bb7963b771eb,8388,is malformed base present,3,2,2
+60,test,67cf386253a24624cefb1ad9b42d8cf3cafe36a693a92a02ee0f4054c7eab411,6925,is endocrine present,2,2,7
+61,test,3d1bc5874386a4b1b172e39b560f150da622a093409157e93e0ea66d8fbf1610,11258,does lung show kidney renal papillary necrosis acute,3,3,4
+62,test,483c59ad4a5bfd44c921a23144ee7201ac5a833a819b96b1be0dcb28efc2e88b,6303,what does show lesion containing no lipid,3,4,8
+63,test,a88b9bfa45be9e32aaa309528e76b5514477490a249e0242bfc27d92a7392013,6199,is carcinoma present,0,2,8
+64,test,37e11e2386e85948f75a0886ce26d4cecbe41f1f49b3a31832f811c8d730245b,8763,is hematologic present,2,3,7
+65,test,56e25647945d5e347b13a43a1eb5a0ef8b9a2be4273d051a65f43dc263daabb1,6539,does adenocarcinoma show atherosclerosis,0,3,12
+66,test,a20376e4146718dd65cff3eb736f1a50c0271666f1d68944464b314c51a3708c,8734,is carcinoma metastatic lung present,2,4,8
+67,test,5e81f24eec20b2fe2d7b7d75856a56c4385c9527a8367db9312d0ac17099681e,9990,what does this image show,1,3,6
+68,test,d2d025f57afc17de749e55305f46661770174f3d0223518f2fe6e0304aa756fd,7032,how many ml had adrenal of premature 30 week gestation gram infant lesion ruptured causing hemoperitoneum,2,4,15
+69,test,0500225d47926d74956593d79e856e74372c335ad021f02b7d2892197dd98d52,8099,where is this from,3,3,7
+70,test,a1a7f4795832c5d8538a757299744b02f2b838fd09947b3d14adcfd5bb4a20a6,11242,what is present,0,2,3
+71,test,23c44763da2a60e419d000ed341e07237fd38080f361928a8a4edef63f676c7b,9814,is this present,2,3,7
+72,test,dc5445a9427618b3174d9c6fdee03e6f9a3279ee5f9d3fa4be0fc7b3509f3e5e,7613,does this image show cut surface 4 cm lesion 76yobf,2,4,12
+73,test,fe9c0523c4da8d8545ed483e77e50a2d3fdda0a64193539972592d0d579c3f90,6354,does higher magnification show an irreversibly sickled cell in the center,1,3,4
+74,test,89fd21d587a7ec5d99757a03ae03ccb68b16834bd55f3f0f58a6ef0308f8d05c,11077,what does this image show,0,3,7
+75,test,92b16ce429f7b62d6eae369babd783aae5422d3de30720c32d524c86189f7e0e,6819,does silver stain demonstrate cup shaped and round cysts within the exudate,1,2,2
+76,test,7b737354105ad4b2e89d96b07f208185ec436552aef95826df28cdd3a752528e,6491,is this section showing liver with tumor mass in hilar area tumor present,0,4,7
+77,test,99492a34e44e9b92ead3638385d0184274cbc458b3da744f02ebe21ef3bbb19b,6165,does slide show coronary artery atherosclerosis diagram,3,4,7
+78,test,de3343c16870fd69ecd93f184c21518c00a08d5250fd02fb67c1f6ec35f7e610,10141,what is present,1,2,7
+79,test,d1ae198105f35aa43cf02560a759b8a175a294e3f4a1aca9d444da89776dad72,9239,what is present,0,4,8
+80,test,a61963ea514ebaae5fce4643350d23d370074c2eb2f604d6b90931e05967c6a3,11215,what is present,1,3,9
+81,test,bb88ac66a63a3e3517d5da0bd4a71617848a75f9d9e3f830b3aa1121c07ad8b3,9596,what does this image show,2,3,5
+82,test,5b07c9ff642d94fe17cbfedb71c5bc1d637f1ebc453b86914c16e60a10ac52b8,6845,does the histologic appearance demonstrate small round uniform nuclei and moderate cytoplasm,2,1,2
+83,test,7bc72ef57b4cde3cbcd994e6be577eacf07701257694001e3ea37f171c0d09ae,10106,does this image show brain infarct due to ruptured saccular aneurysm and thrombosis of right middle cerebral artery plasmacytic astrocytes,0,3,6
+84,test,e3221f50819bddeb252cdb1efc2f6b2c9e7372067d21c39fbe6fc88bc7ea65af,10638,what does this image show,1,3,4
+85,test,2f14fdb9613f203c225f76a4dc1e60898ddcf7a8f14c3816ca5120359be84360,9191,is cryptosporidia present,3,3,8
+86,test,38a85928679f6eb6b66c131824f4aacd270ffe0b76f52cffa862f3c6a437d87e,6630,what is present,1,4,7
+87,test,749bb96ad45a64a1317560ec452ed0ee6b251a6caf2d517018177fb772421a17,7603,what is present,3,3,9
+88,test,97ce26bf9853cc0cb203a90562aeb7812d64786e792a46b50945641fa9b6604e,7867,does this image show normal ovary,0,3,6
+89,test,e56e594898174a2fb5a0a6ace50abd5616a6ce051ab4e3293acf12b609091364,9920,does this image show typical lesion case associated with widespread vasculitis,1,3,7
+90,test,3aa7257d23296d7154c14ab2f5f07874e89985065f4fda4416d0026792c68843,10525,is palmar crease normal present,1,3,7
+91,test,4ec2ff5ca4ce38a8c01837307ceda0aa160034e4adef34066b93bcc89269102e,8033,what is present,0,3,7
+92,test,f8c077c5eb3ca9cd8bc11a25192c3cb8ed6ad46583a1b0c20d25b77a37d8a869,9568,does this image show lymph node lymphoma,1,2,2
+93,test,cc202609e9b61f8dbdb86902ac3a044ec958459ec90634c173f3fc4cb673d48d,10438,is oral present,0,3,7
+94,test,095b613523ae9ea05812842eaf76cccd2a99f19db7d7abb255ca3ddaf156e6fc,8129,does breast show normal appendix,2,3,7
+95,test,d07feb843f427df9e297288afb62146431c15296cea9650fa751eacff8d19c9b,11347,does this image show kidney thickened and hyalinized basement membranes due to diabetes mellitus pas,3,3,3
+96,test,c569b88dd59cbe5064688609edc5323c75ed8102c4b46f6af241d11b1eee7285,6127,are the preserved outlines with loss of nuclei,2,1,5
+97,test,9098bb5a62a0913cc505d96ff7d98dea2a337fb69dadd3abc30bad39dc8041b0,7489,what is removed at autopsy showing a unifocal massive neoplasm replacing most of the right hepatic lobe in a noncirrhotic liver,3,1,4
+98,test,c050af21ff921f68a8f13adc60a65219402751d7d492ea76fcb842243251a4b9,6639,what is present,2,3,10
+99,test,eda222528c8905333abc4c42e9b54682bd3119adc8295f462ec9e0de27e20bae,9203,is liver present,0,2,8

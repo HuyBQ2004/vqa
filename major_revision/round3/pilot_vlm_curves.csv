@@ -1,0 +1,369 @@
+model,scoring,group,score,coverage,risk
+GRU archived,exact,all,M1,0.043478260869565216,0.0
+GRU archived,exact,all,M1,0.08695652173913043,0.5
+GRU archived,exact,all,M1,0.13043478260869565,0.3333333333333333
+GRU archived,exact,all,M1,0.17391304347826086,0.25
+GRU archived,exact,all,M1,0.21739130434782608,0.2
+GRU archived,exact,all,M1,0.2608695652173913,0.16666666666666666
+GRU archived,exact,all,M1,0.30434782608695654,0.14285714285714285
+GRU archived,exact,all,M1,0.34782608695652173,0.25
+GRU archived,exact,all,M1,0.391304347826087,0.2222222222222222
+GRU archived,exact,all,M1,0.43478260869565216,0.3
+GRU archived,exact,all,M1,0.4782608695652174,0.36363636363636365
+GRU archived,exact,all,M1,0.5217391304347826,0.3333333333333333
+GRU archived,exact,all,M1,0.5652173913043478,0.3076923076923077
+GRU archived,exact,all,M1,0.6086956521739131,0.35714285714285715
+GRU archived,exact,all,M1,0.6521739130434783,0.4
+GRU archived,exact,all,M1,0.6956521739130435,0.4375
+GRU archived,exact,all,M1,0.7391304347826086,0.47058823529411764
+GRU archived,exact,all,M1,0.782608695652174,0.5
+GRU archived,exact,all,M1,0.8260869565217391,0.5263157894736842
+GRU archived,exact,all,M1,0.8695652173913043,0.55
+GRU archived,exact,all,M1,0.9130434782608695,0.5714285714285714
+GRU archived,exact,all,M1,0.9565217391304348,0.5909090909090909
+GRU archived,exact,all,M1,1.0,0.6086956521739131
+GRU archived,exact,all,M2,0.043478260869565216,0.0
+GRU archived,exact,all,M2,0.08695652173913043,0.5
+GRU archived,exact,all,M2,0.13043478260869565,0.3333333333333333
+GRU archived,exact,all,M2,0.17391304347826086,0.25
+GRU archived,exact,all,M2,0.21739130434782608,0.2
+GRU archived,exact,all,M2,0.2608695652173913,0.16666666666666666
+GRU archived,exact,all,M2,0.30434782608695654,0.14285714285714285
+GRU archived,exact,all,M2,0.34782608695652173,0.25
+GRU archived,exact,all,M2,0.391304347826087,0.2222222222222222
+GRU archived,exact,all,M2,0.43478260869565216,0.3
+GRU archived,exact,all,M2,0.4782608695652174,0.36363636363636365
+GRU archived,exact,all,M2,0.5217391304347826,0.3333333333333333
+GRU archived,exact,all,M2,0.5652173913043478,0.3076923076923077
+GRU archived,exact,all,M2,0.6086956521739131,0.35714285714285715
+GRU archived,exact,all,M2,0.6521739130434783,0.4
+GRU archived,exact,all,M2,0.6956521739130435,0.4375
+GRU archived,exact,all,M2,0.7391304347826086,0.47058823529411764
+GRU archived,exact,all,M2,0.782608695652174,0.5
+GRU archived,exact,all,M2,0.8260869565217391,0.5263157894736842
+GRU archived,exact,all,M2,0.8695652173913043,0.55
+GRU archived,exact,all,M2,0.9130434782608695,0.5714285714285714
+GRU archived,exact,all,M2,0.9565217391304348,0.5909090909090909
+GRU archived,exact,all,M2,1.0,0.6086956521739131
+GRU archived,exact,binary,M1,0.07692307692307693,0.0
+GRU archived,exact,binary,M1,0.15384615384615385,0.5
+GRU archived,exact,binary,M1,0.23076923076923078,0.3333333333333333
+GRU archived,exact,binary,M1,0.3076923076923077,0.25
+GRU archived,exact,binary,M1,0.38461538461538464,0.2
+GRU archived,exact,binary,M1,0.46153846153846156,0.16666666666666666
+GRU archived,exact,binary,M1,0.5384615384615384,0.14285714285714285
+GRU archived,exact,binary,M1,0.6153846153846154,0.25
+GRU archived,exact,binary,M1,0.6923076923076923,0.2222222222222222
+GRU archived,exact,binary,M1,0.7692307692307693,0.3
+GRU archived,exact,binary,M1,0.8461538461538461,0.36363636363636365
+GRU archived,exact,binary,M1,0.9230769230769231,0.3333333333333333
+GRU archived,exact,binary,M1,1.0,0.3076923076923077
+GRU archived,exact,binary,M2,0.07692307692307693,0.0
+GRU archived,exact,binary,M2,0.15384615384615385,0.5
+GRU archived,exact,binary,M2,0.23076923076923078,0.3333333333333333
+GRU archived,exact,binary,M2,0.3076923076923077,0.25
+GRU archived,exact,binary,M2,0.38461538461538464,0.2
+GRU archived,exact,binary,M2,0.46153846153846156,0.16666666666666666
+GRU archived,exact,binary,M2,0.5384615384615384,0.14285714285714285
+GRU archived,exact,binary,M2,0.6153846153846154,0.25
+GRU archived,exact,binary,M2,0.6923076923076923,0.2222222222222222
+GRU archived,exact,binary,M2,0.7692307692307693,0.3
+GRU archived,exact,binary,M2,0.8461538461538461,0.36363636363636365
+GRU archived,exact,binary,M2,0.9230769230769231,0.3333333333333333
+GRU archived,exact,binary,M2,1.0,0.3076923076923077
+GRU archived,exact,open,M1,0.1,1.0
+GRU archived,exact,open,M1,0.2,1.0
+GRU archived,exact,open,M1,0.3,1.0
+GRU archived,exact,open,M1,0.4,1.0
+GRU archived,exact,open,M1,0.5,1.0
+GRU archived,exact,open,M1,0.6,1.0
+GRU archived,exact,open,M1,0.7,1.0
+GRU archived,exact,open,M1,0.8,1.0
+GRU archived,exact,open,M1,0.9,1.0
+GRU archived,exact,open,M1,1.0,1.0
+GRU archived,exact,open,M2,0.1,1.0
+GRU archived,exact,open,M2,0.2,1.0
+GRU archived,exact,open,M2,0.3,1.0
+GRU archived,exact,open,M2,0.4,1.0
+GRU archived,exact,open,M2,0.5,1.0
+GRU archived,exact,open,M2,0.6,1.0
+GRU archived,exact,open,M2,0.7,1.0
+GRU archived,exact,open,M2,0.8,1.0
+GRU archived,exact,open,M2,0.9,1.0
+GRU archived,exact,open,M2,1.0,1.0
+llava,leading,all,M1,0.043478260869565216,0.0
+llava,leading,all,M1,0.08695652173913043,0.0
+llava,leading,all,M1,0.13043478260869565,0.0
+llava,leading,all,M1,0.17391304347826086,0.0
+llava,leading,all,M1,0.21739130434782608,0.0
+llava,leading,all,M1,0.2608695652173913,0.0
+llava,leading,all,M1,0.30434782608695654,0.0
+llava,leading,all,M1,0.34782608695652173,0.0
+llava,leading,all,M1,0.391304347826087,0.0
+llava,leading,all,M1,0.43478260869565216,0.1
+llava,leading,all,M1,0.4782608695652174,0.18181818181818182
+llava,leading,all,M1,0.5217391304347826,0.25
+llava,leading,all,M1,0.5652173913043478,0.3076923076923077
+llava,leading,all,M1,0.6086956521739131,0.35714285714285715
+llava,leading,all,M1,0.6521739130434783,0.4
+llava,leading,all,M1,0.6956521739130435,0.4375
+llava,leading,all,M1,0.7391304347826086,0.47058823529411764
+llava,leading,all,M1,0.782608695652174,0.5
+llava,leading,all,M1,0.8260869565217391,0.5263157894736842
+llava,leading,all,M1,0.8695652173913043,0.55
+llava,leading,all,M1,0.9130434782608695,0.5714285714285714
+llava,leading,all,M1,0.9565217391304348,0.5909090909090909
+llava,leading,all,M1,1.0,0.6086956521739131
+llava,leading,all,M2,0.043478260869565216,0.0
+llava,leading,all,M2,0.08695652173913043,0.0
+llava,leading,all,M2,0.13043478260869565,0.0
+llava,leading,all,M2,0.17391304347826086,0.0
+llava,leading,all,M2,0.21739130434782608,0.0
+llava,leading,all,M2,0.2608695652173913,0.0
+llava,leading,all,M2,0.30434782608695654,0.0
+llava,leading,all,M2,0.34782608695652173,0.0
+llava,leading,all,M2,0.391304347826087,0.1111111111111111
+llava,leading,all,M2,0.43478260869565216,0.2
+llava,leading,all,M2,0.4782608695652174,0.18181818181818182
+llava,leading,all,M2,0.5217391304347826,0.25
+llava,leading,all,M2,0.5652173913043478,0.3076923076923077
+llava,leading,all,M2,0.6086956521739131,0.35714285714285715
+llava,leading,all,M2,0.6521739130434783,0.4
+llava,leading,all,M2,0.6956521739130435,0.4375
+llava,leading,all,M2,0.7391304347826086,0.47058823529411764
+llava,leading,all,M2,0.782608695652174,0.5
+llava,leading,all,M2,0.8260869565217391,0.5263157894736842
+llava,leading,all,M2,0.8695652173913043,0.55
+llava,leading,all,M2,0.9130434782608695,0.5714285714285714
+llava,leading,all,M2,0.9565217391304348,0.5909090909090909
+llava,leading,all,M2,1.0,0.6086956521739131
+llava,leading,binary,M1,0.07692307692307693,0.0
+llava,leading,binary,M1,0.15384615384615385,0.0
+llava,leading,binary,M1,0.23076923076923078,0.0
+llava,leading,binary,M1,0.3076923076923077,0.0
+llava,leading,binary,M1,0.38461538461538464,0.0
+llava,leading,binary,M1,0.46153846153846156,0.0
+llava,leading,binary,M1,0.5384615384615384,0.0
+llava,leading,binary,M1,0.6153846153846154,0.0
+llava,leading,binary,M1,0.6923076923076923,0.0
+llava,leading,binary,M1,0.7692307692307693,0.1
+llava,leading,binary,M1,0.8461538461538461,0.18181818181818182
+llava,leading,binary,M1,0.9230769230769231,0.25
+llava,leading,binary,M1,1.0,0.3076923076923077
+llava,leading,binary,M2,0.07692307692307693,0.0
+llava,leading,binary,M2,0.15384615384615385,0.0
+llava,leading,binary,M2,0.23076923076923078,0.0
+llava,leading,binary,M2,0.3076923076923077,0.0
+llava,leading,binary,M2,0.38461538461538464,0.0
+llava,leading,binary,M2,0.46153846153846156,0.0
+llava,leading,binary,M2,0.5384615384615384,0.0
+llava,leading,binary,M2,0.6153846153846154,0.0
+llava,leading,binary,M2,0.6923076923076923,0.1111111111111111
+llava,leading,binary,M2,0.7692307692307693,0.2
+llava,leading,binary,M2,0.8461538461538461,0.18181818181818182
+llava,leading,binary,M2,0.9230769230769231,0.25
+llava,leading,binary,M2,1.0,0.3076923076923077
+llava,leading,open,M1,0.1,1.0
+llava,leading,open,M1,0.2,1.0
+llava,leading,open,M1,0.3,1.0
+llava,leading,open,M1,0.4,1.0
+llava,leading,open,M1,0.5,1.0
+llava,leading,open,M1,0.6,1.0
+llava,leading,open,M1,0.7,1.0
+llava,leading,open,M1,0.8,1.0
+llava,leading,open,M1,0.9,1.0
+llava,leading,open,M1,1.0,1.0
+llava,leading,open,M2,0.1,1.0
+llava,leading,open,M2,0.2,1.0
+llava,leading,open,M2,0.3,1.0
+llava,leading,open,M2,0.4,1.0
+llava,leading,open,M2,0.5,1.0
+llava,leading,open,M2,0.6,1.0
+llava,leading,open,M2,0.7,1.0
+llava,leading,open,M2,0.8,1.0
+llava,leading,open,M2,0.9,1.0
+llava,leading,open,M2,1.0,1.0
+medgemma,exact,all,M1,0.043478260869565216,0.0
+medgemma,exact,all,M1,0.08695652173913043,0.0
+medgemma,exact,all,M1,0.13043478260869565,0.3333333333333333
+medgemma,exact,all,M1,0.17391304347826086,0.5
+medgemma,exact,all,M1,0.21739130434782608,0.4
+medgemma,exact,all,M1,0.2608695652173913,0.5
+medgemma,exact,all,M1,0.30434782608695654,0.42857142857142855
+medgemma,exact,all,M1,0.34782608695652173,0.375
+medgemma,exact,all,M1,0.391304347826087,0.4444444444444444
+medgemma,exact,all,M1,0.43478260869565216,0.4
+medgemma,exact,all,M1,0.4782608695652174,0.45454545454545453
+medgemma,exact,all,M1,0.5217391304347826,0.5
+medgemma,exact,all,M1,0.5652173913043478,0.5384615384615384
+medgemma,exact,all,M1,0.6086956521739131,0.5714285714285714
+medgemma,exact,all,M1,0.6521739130434783,0.6
+medgemma,exact,all,M1,0.6956521739130435,0.625
+medgemma,exact,all,M1,0.7391304347826086,0.6470588235294118
+medgemma,exact,all,M1,0.782608695652174,0.6666666666666666
+medgemma,exact,all,M1,0.8260869565217391,0.6842105263157895
+medgemma,exact,all,M1,0.8695652173913043,0.7
+medgemma,exact,all,M1,0.9130434782608695,0.7142857142857143
+medgemma,exact,all,M1,0.9565217391304348,0.7272727272727273
+medgemma,exact,all,M1,1.0,0.7391304347826086
+medgemma,exact,all,M2,0.043478260869565216,0.0
+medgemma,exact,all,M2,0.08695652173913043,0.0
+medgemma,exact,all,M2,0.13043478260869565,0.0
+medgemma,exact,all,M2,0.17391304347826086,0.25
+medgemma,exact,all,M2,0.21739130434782608,0.4
+medgemma,exact,all,M2,0.2608695652173913,0.3333333333333333
+medgemma,exact,all,M2,0.30434782608695654,0.42857142857142855
+medgemma,exact,all,M2,0.34782608695652173,0.5
+medgemma,exact,all,M2,0.391304347826087,0.5555555555555556
+medgemma,exact,all,M2,0.43478260869565216,0.6
+medgemma,exact,all,M2,0.4782608695652174,0.5454545454545454
+medgemma,exact,all,M2,0.5217391304347826,0.5
+medgemma,exact,all,M2,0.5652173913043478,0.5384615384615384
+medgemma,exact,all,M2,0.6086956521739131,0.5714285714285714
+medgemma,exact,all,M2,0.6521739130434783,0.6
+medgemma,exact,all,M2,0.6956521739130435,0.625
+medgemma,exact,all,M2,0.7391304347826086,0.6470588235294118
+medgemma,exact,all,M2,0.782608695652174,0.6666666666666666
+medgemma,exact,all,M2,0.8260869565217391,0.6842105263157895
+medgemma,exact,all,M2,0.8695652173913043,0.7
+medgemma,exact,all,M2,0.9130434782608695,0.7142857142857143
+medgemma,exact,all,M2,0.9565217391304348,0.7272727272727273
+medgemma,exact,all,M2,1.0,0.7391304347826086
+medgemma,exact,binary,M1,0.07692307692307693,0.0
+medgemma,exact,binary,M1,0.15384615384615385,0.0
+medgemma,exact,binary,M1,0.23076923076923078,0.3333333333333333
+medgemma,exact,binary,M1,0.3076923076923077,0.5
+medgemma,exact,binary,M1,0.38461538461538464,0.4
+medgemma,exact,binary,M1,0.46153846153846156,0.5
+medgemma,exact,binary,M1,0.5384615384615384,0.42857142857142855
+medgemma,exact,binary,M1,0.6153846153846154,0.375
+medgemma,exact,binary,M1,0.6923076923076923,0.3333333333333333
+medgemma,exact,binary,M1,0.7692307692307693,0.4
+medgemma,exact,binary,M1,0.8461538461538461,0.45454545454545453
+medgemma,exact,binary,M1,0.9230769230769231,0.5
+medgemma,exact,binary,M1,1.0,0.5384615384615384
+medgemma,exact,binary,M2,0.07692307692307693,0.0
+medgemma,exact,binary,M2,0.15384615384615385,0.0
+medgemma,exact,binary,M2,0.23076923076923078,0.0
+medgemma,exact,binary,M2,0.3076923076923077,0.25
+medgemma,exact,binary,M2,0.38461538461538464,0.2
+medgemma,exact,binary,M2,0.46153846153846156,0.3333333333333333
+medgemma,exact,binary,M2,0.5384615384615384,0.42857142857142855
+medgemma,exact,binary,M2,0.6153846153846154,0.5
+medgemma,exact,binary,M2,0.6923076923076923,0.5555555555555556
+medgemma,exact,binary,M2,0.7692307692307693,0.5
+medgemma,exact,binary,M2,0.8461538461538461,0.45454545454545453
+medgemma,exact,binary,M2,0.9230769230769231,0.5
+medgemma,exact,binary,M2,1.0,0.5384615384615384
+medgemma,exact,open,M1,0.1,1.0
+medgemma,exact,open,M1,0.2,1.0
+medgemma,exact,open,M1,0.3,1.0
+medgemma,exact,open,M1,0.4,1.0
+medgemma,exact,open,M1,0.5,1.0
+medgemma,exact,open,M1,0.6,1.0
+medgemma,exact,open,M1,0.7,1.0
+medgemma,exact,open,M1,0.8,1.0
+medgemma,exact,open,M1,0.9,1.0
+medgemma,exact,open,M1,1.0,1.0
+medgemma,exact,open,M2,0.1,1.0
+medgemma,exact,open,M2,0.2,1.0
+medgemma,exact,open,M2,0.3,1.0
+medgemma,exact,open,M2,0.4,1.0
+medgemma,exact,open,M2,0.5,1.0
+medgemma,exact,open,M2,0.6,1.0
+medgemma,exact,open,M2,0.7,1.0
+medgemma,exact,open,M2,0.8,1.0
+medgemma,exact,open,M2,0.9,1.0
+medgemma,exact,open,M2,1.0,1.0
+medgemma,leading,all,M1,0.043478260869565216,0.0
+medgemma,leading,all,M1,0.08695652173913043,0.0
+medgemma,leading,all,M1,0.13043478260869565,0.3333333333333333
+medgemma,leading,all,M1,0.17391304347826086,0.5
+medgemma,leading,all,M1,0.21739130434782608,0.4
+medgemma,leading,all,M1,0.2608695652173913,0.5
+medgemma,leading,all,M1,0.30434782608695654,0.42857142857142855
+medgemma,leading,all,M1,0.34782608695652173,0.375
+medgemma,leading,all,M1,0.391304347826087,0.4444444444444444
+medgemma,leading,all,M1,0.43478260869565216,0.4
+medgemma,leading,all,M1,0.4782608695652174,0.45454545454545453
+medgemma,leading,all,M1,0.5217391304347826,0.5
+medgemma,leading,all,M1,0.5652173913043478,0.5384615384615384
+medgemma,leading,all,M1,0.6086956521739131,0.5714285714285714
+medgemma,leading,all,M1,0.6521739130434783,0.6
+medgemma,leading,all,M1,0.6956521739130435,0.625
+medgemma,leading,all,M1,0.7391304347826086,0.6470588235294118
+medgemma,leading,all,M1,0.782608695652174,0.6666666666666666
+medgemma,leading,all,M1,0.8260869565217391,0.6842105263157895
+medgemma,leading,all,M1,0.8695652173913043,0.7
+medgemma,leading,all,M1,0.9130434782608695,0.7142857142857143
+medgemma,leading,all,M1,0.9565217391304348,0.7272727272727273
+medgemma,leading,all,M1,1.0,0.7391304347826086
+medgemma,leading,all,M2,0.043478260869565216,0.0
+medgemma,leading,all,M2,0.08695652173913043,0.0
+medgemma,leading,all,M2,0.13043478260869565,0.0
+medgemma,leading,all,M2,0.17391304347826086,0.25
+medgemma,leading,all,M2,0.21739130434782608,0.4
+medgemma,leading,all,M2,0.2608695652173913,0.3333333333333333
+medgemma,leading,all,M2,0.30434782608695654,0.42857142857142855
+medgemma,leading,all,M2,0.34782608695652173,0.5
+medgemma,leading,all,M2,0.391304347826087,0.5555555555555556
+medgemma,leading,all,M2,0.43478260869565216,0.6
+medgemma,leading,all,M2,0.4782608695652174,0.5454545454545454
+medgemma,leading,all,M2,0.5217391304347826,0.5
+medgemma,leading,all,M2,0.5652173913043478,0.5384615384615384
+medgemma,leading,all,M2,0.6086956521739131,0.5714285714285714
+medgemma,leading,all,M2,0.6521739130434783,0.6
+medgemma,leading,all,M2,0.6956521739130435,0.625
+medgemma,leading,all,M2,0.7391304347826086,0.6470588235294118
+medgemma,leading,all,M2,0.782608695652174,0.6666666666666666
+medgemma,leading,all,M2,0.8260869565217391,0.6842105263157895
+medgemma,leading,all,M2,0.8695652173913043,0.7
+medgemma,leading,all,M2,0.9130434782608695,0.7142857142857143
+medgemma,leading,all,M2,0.9565217391304348,0.7272727272727273
+medgemma,leading,all,M2,1.0,0.7391304347826086
+medgemma,leading,binary,M1,0.07692307692307693,0.0
+medgemma,leading,binary,M1,0.15384615384615385,0.0
+medgemma,leading,binary,M1,0.23076923076923078,0.3333333333333333
+medgemma,leading,binary,M1,0.3076923076923077,0.5
+medgemma,leading,binary,M1,0.38461538461538464,0.4
+medgemma,leading,binary,M1,0.46153846153846156,0.5
+medgemma,leading,binary,M1,0.5384615384615384,0.42857142857142855
+medgemma,leading,binary,M1,0.6153846153846154,0.375
+medgemma,leading,binary,M1,0.6923076923076923,0.3333333333333333
+medgemma,leading,binary,M1,0.7692307692307693,0.4
+medgemma,leading,binary,M1,0.8461538461538461,0.45454545454545453
+medgemma,leading,binary,M1,0.9230769230769231,0.5
+medgemma,leading,binary,M1,1.0,0.5384615384615384
+medgemma,leading,binary,M2,0.07692307692307693,0.0
+medgemma,leading,binary,M2,0.15384615384615385,0.0
+medgemma,leading,binary,M2,0.23076923076923078,0.0
+medgemma,leading,binary,M2,0.3076923076923077,0.25
+medgemma,leading,binary,M2,0.38461538461538464,0.2
+medgemma,leading,binary,M2,0.46153846153846156,0.3333333333333333
+medgemma,leading,binary,M2,0.5384615384615384,0.42857142857142855
+medgemma,leading,binary,M2,0.6153846153846154,0.5
+medgemma,leading,binary,M2,0.6923076923076923,0.5555555555555556
+medgemma,leading,binary,M2,0.7692307692307693,0.5
+medgemma,leading,binary,M2,0.8461538461538461,0.45454545454545453
+medgemma,leading,binary,M2,0.9230769230769231,0.5
+medgemma,leading,binary,M2,1.0,0.5384615384615384
+medgemma,leading,open,M1,0.1,1.0
+medgemma,leading,open,M1,0.2,1.0
+medgemma,leading,open,M1,0.3,1.0
+medgemma,leading,open,M1,0.4,1.0
+medgemma,leading,open,M1,0.5,1.0
+medgemma,leading,open,M1,0.6,1.0
+medgemma,leading,open,M1,0.7,1.0
+medgemma,leading,open,M1,0.8,1.0
+medgemma,leading,open,M1,0.9,1.0
+medgemma,leading,open,M1,1.0,1.0
+medgemma,leading,open,M2,0.1,1.0
+medgemma,leading,open,M2,0.2,1.0
+medgemma,leading,open,M2,0.3,1.0
+medgemma,leading,open,M2,0.4,1.0
+medgemma,leading,open,M2,0.5,1.0
+medgemma,leading,open,M2,0.6,1.0
+medgemma,leading,open,M2,0.7,1.0
+medgemma,leading,open,M2,0.8,1.0
+medgemma,leading,open,M2,0.9,1.0
+medgemma,leading,open,M2,1.0,1.0

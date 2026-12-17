@@ -1,0 +1,21 @@
+model,row,img_name,question,answer,generated,correct,ref_id,ans_id,lexical,both
+medgemma,10839,9029fc994d76d2e94841af5a4276e28528058fec7e0bf471f8a395d30c282f53,what does this image show,lung fibrosis,interstitial fibrosis,0,,,0,False
+medgemma,10841,9029fc994d76d2e94841af5a4276e28528058fec7e0bf471f8a395d30c282f53,what is present,respiratory,interstitial fibrosis,0,,,0,False
+medgemma,9783,9112f259cd4d76a54e811574f19d6237f7481e938c69057b37d70768e7a46ed9,what is present,joints,necrosis,0,M0011865,M0014544,0,True
+medgemma,9780,9112f259cd4d76a54e811574f19d6237f7481e938c69057b37d70768e7a46ed9,what does this image show,close up view of cross sectioned rib lesion showing white neoplastic lesion with hemorrhagic center,"image of a human femur with a large, destructive lesion in the distal end.",0,,,0,False
+medgemma,10260,bb3a24fe1a2868af469f3d80c53f053def86bb437af834741b89bd6911b1b7bf,what is present,oral,abscess,0,,M0000059,0,False
+medgemma,10262,bb3a24fe1a2868af469f3d80c53f053def86bb437af834741b89bd6911b1b7bf,what is present,squamous cell carcinoma,abscess,0,M0003444,M0000059,0,True
+medgemma,10489,47dabe3a7a6059f1e8b70960c8c91926be414a7280688c9668935e2bc2219a3f,what does this image show,leukoplakia,oral candidiasis,0,M0012422,M0003261,0,True
+medgemma,6900,9c2db29317fab470322a96338aeb499dd96e7faca9d36a68bb8de88810304ce3,what is present,endocrine,bilateral adrenal masses,0,,,0,False
+medgemma,6903,9c2db29317fab470322a96338aeb499dd96e7faca9d36a68bb8de88810304ce3,where does this belong to,endocrine system,pancreas,0,M0007400,M0015790,0,True
+medgemma,7173,0e9755878345cf49986b1b7f0624d08216d7e8e570943c8ed6e6f90278697fad,what is present,endocrine,Adipose tissue,0,,M0000425,0,False
+llava,10839,9029fc994d76d2e94841af5a4276e28528058fec7e0bf471f8a395d30c282f53,what does this image show,lung fibrosis,"The image shows a histopathological view of a tissue sample, which is a microscopic examination of the tissue. Histopathology is a technique used to",0,,,0,False
+llava,10841,9029fc994d76d2e94841af5a4276e28528058fec7e0bf471f8a395d30c282f53,what is present,respiratory,The image shows the presence of a cyst.,0,,,0,False
+llava,9783,9112f259cd4d76a54e811574f19d6237f7481e938c69057b37d70768e7a46ed9,what is present,joints,The image shows a gross specimen with a cyst present.,0,M0011865,,0,False
+llava,9780,9112f259cd4d76a54e811574f19d6237f7481e938c69057b37d70768e7a46ed9,what does this image show,close up view of cross sectioned rib lesion showing white neoplastic lesion with hemorrhagic center,The image shows a gross specimen of a resected tumor. It provides a visual representation of the tumor after it has been surgically removed from,0,,,0,False
+llava,10260,bb3a24fe1a2868af469f3d80c53f053def86bb437af834741b89bd6911b1b7bf,what is present,oral,The image shows a cystic mass with a tooth-like structure present.,0,,,0,False
+llava,10262,bb3a24fe1a2868af469f3d80c53f053def86bb437af834741b89bd6911b1b7bf,what is present,squamous cell carcinoma,The image shows a cystic mass with a tooth-like structure present.,0,M0003444,,0,False
+llava,10489,47dabe3a7a6059f1e8b70960c8c91926be414a7280688c9668935e2bc2219a3f,what does this image show,leukoplakia,"The image shows a gross view of a lesion, which is an abnormal area of tissue. The lesion appears to be a papilloma, which",0,M0012422,,0,False
+llava,6900,9c2db29317fab470322a96338aeb499dd96e7faca9d36a68bb8de88810304ce3,what is present,endocrine,The image shows a gross specimen with a cyst present.,0,,,0,False
+llava,6903,9c2db29317fab470322a96338aeb499dd96e7faca9d36a68bb8de88810304ce3,where does this belong to,endocrine system,This belongs to the appendix.,0,M0007400,,0,False
+llava,7173,0e9755878345cf49986b1b7f0624d08216d7e8e570943c8ed6e6f90278697fad,what is present,endocrine,The image shows the presence of a cyst.,0,,,0,False

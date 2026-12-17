@@ -1,0 +1,222 @@
+img_name,fold,answer,box
+xmlab102/source.jpg,0,lung cancer,True
+xmlab103/source.jpg,0,lung cancer,True
+xmlab112/source.jpg,0,lung cancer,True
+xmlab122/source.jpg,0,noudle,False
+xmlab123/source.jpg,0,"cardiomegaly, pneumothorax",True
+xmlab128/source.jpg,0,atelectasis,True
+xmlab134/source.jpg,0,cardiomega,False
+xmlab139/source.jpg,0,mass,True
+xmlab144/source.jpg,0,nodule,True
+xmlab155/source.jpg,0,"cardiomegaly, infiltration, effusion",False
+xmlab157/source.jpg,0,pneumonia,True
+xmlab158/source.jpg,0,cardiomegaly,True
+xmlab168/source.jpg,0,nodule,True
+xmlab172/source.jpg,0,infiltration,False
+xmlab177/source.jpg,0,mass,True
+xmlab178/source.jpg,0,cardiomegaly,True
+xmlab185/source.jpg,0,pneumothorax,True
+xmlab189/source.jpg,0,nodule,True
+xmlab193/source.jpg,0,pneumothorax,True
+xmlab199/source.jpg,0,effusion,True
+xmlab201/source.jpg,0,liver cancer,True
+xmlab211/source.jpg,0,liver cancer,True
+xmlab229/source.jpg,0,liver cancer,True
+xmlab236/source.jpg,0,liver cancer,True
+xmlab261/source.jpg,0,liver cancer,True
+xmlab268/source.jpg,0,liver cancer,True
+xmlab305/source.jpg,0,pneumonia,True
+xmlab315/source.jpg,0,atelectasis,True
+xmlab320/source.jpg,0,cardiomegaly,True
+xmlab438/source.jpg,0,"brain edema, brain enhancing tumor",True
+xmlab449/source.jpg,0,"brain edema, brain enhancing tumor",True
+xmlab458/source.jpg,0,"brain edema, brain enhancing tumor, brain non-enhancing tumor",True
+xmlab47/source.jpg,0,"brain edema, brain tumor",False
+xmlab483/source.jpg,0,"brain edema, brain non-enhancing tumor",True
+xmlab512/source.jpg,0,"brain edema, brain enhancing tumor, brain non-enhancing tumor",True
+xmlab526/source.jpg,0,"brain edema, brain non-enhancing tumor",True
+xmlab54/source.jpg,0,brain edema,True
+xmlab55/source.jpg,0,none,False
+xmlab58/source.jpg,0,"brain tumor, brain edema",False
+xmlab65/source.jpg,0,"brain tumor, brain edema",False
+xmlab72/source.jpg,0,"brain tumor, brain edema",False
+xmlab78/source.jpg,0,none,False
+xmlab87/source.jpg,0,lung cancer,True
+xmlab0/source.jpg,1,none,False
+xmlab107/source.jpg,1,none,False
+xmlab119/source.jpg,1,lung cancer,True
+xmlab121/source.jpg,1,atelectasis,True
+xmlab127/source.jpg,1,atelectasis,True
+xmlab132/source.jpg,1,cardiomegal,False
+xmlab137/source.jpg,1,"mass, atelectasis",True
+xmlab143/source.jpg,1,effusion,True
+xmlab148/source.jpg,1,cardiomegaly,True
+xmlab153/source.jpg,1,cardiomegaly,True
+xmlab154/source.jpg,1,atelectasis,True
+xmlab156/source.jpg,1,"atelectasis, effusion",False
+xmlab164/source.jpg,1,cardiomegaly,True
+xmlab166/source.jpg,1,nodule,True
+xmlab171/source.jpg,1,nodule,True
+xmlab176/source.jpg,1,cardiomegaly,True
+xmlab184/source.jpg,1,pneumothorax,True
+xmlab186/source.jpg,1,cardiomegaly,True
+xmlab192/source.jpg,1,atelectasis,True
+xmlab198/source.jpg,1,atelectasis,True
+xmlab210/source.jpg,1,liver cancer,True
+xmlab212/source.jpg,1,liver cancer,True
+xmlab218/source.jpg,1,liver cancer,True
+xmlab248/source.jpg,1,liver cancer,True
+xmlab250/source.jpg,1,liver cancer,True
+xmlab324/source.jpg,1,pulmonary mass,False
+xmlab329/source.jpg,1,pulmonary infiltration,False
+xmlab339/source.jpg,1,pulmonary nodule,False
+xmlab364/source.jpg,1,pneumonia,True
+xmlab369/source.jpg,1,pleural effusion,False
+xmlab379/source.jpg,1,atelectasis,True
+xmlab436/source.jpg,1,"brain edema, brain enhancing tumor",True
+xmlab50/source.jpg,1,"brain edema, brain tumor",False
+xmlab504/source.jpg,1,"brain edema, brain enhancing tumor, brain non-enhancing tumor",True
+xmlab511/source.jpg,1,"brain edema, brain enhancing tumor, brain non-enhancing tumor",True
+xmlab52/source.jpg,1,brain edema,True
+xmlab57/source.jpg,1,"brain tumor, brain edema",False
+xmlab61/source.jpg,1,brain edema,True
+xmlab64/source.jpg,1,"brain tumor, brain edema",False
+xmlab70/source.jpg,1,"brain edema, brain tumor",False
+xmlab77/source.jpg,1,none,False
+xmlab79/source.jpg,1,none,False
+xmlab83/source.jpg,1,none,False
+xmlab98/source.jpg,1,none,False
+xmlab106/source.jpg,2,lung cancer,True
+xmlab110/source.jpg,2,lung cancer,True
+xmlab115/source.jpg,2,lung cancer,True
+xmlab120/source.jpg,2,effusion,True
+xmlab126/source.jpg,2,atelectasis,True
+xmlab131/source.jpg,2,atelectasis,True
+xmlab136/source.jpg,2,atelectasis,True
+xmlab141/source.jpg,2,mass,True
+xmlab142/source.jpg,2,cardiomegaly,True
+xmlab146/source.jpg,2,pneumonia,True
+xmlab149/source.jpg,2,pneumonia,True
+xmlab152/source.jpg,2,cardiomegaly,True
+xmlab162/source.jpg,2,cardiomegaly,True
+xmlab165/source.jpg,2,mass,True
+xmlab170/source.jpg,2,nodule,True
+xmlab174/source.jpg,2,mass,True
+xmlab181/source.jpg,2,nodule,True
+xmlab183/source.jpg,2,pneumothorax,True
+xmlab190/source.jpg,2,pneumothorax,True
+xmlab197/source.jpg,2,pneumothorax,True
+xmlab204/source.jpg,2,liver cancer,True
+xmlab237/source.jpg,2,liver cancer,True
+xmlab252/source.jpg,2,liver cancer,True
+xmlab262/source.jpg,2,liver cancer,True
+xmlab286/source.jpg,2,"liver cancer, kidney cancer",False
+xmlab289/source.jpg,2,liver cancer,True
+xmlab318/source.jpg,2,pleural effusion,False
+xmlab353/source.jpg,2,pneumonia,True
+xmlab358/source.jpg,2,pneumonia,True
+xmlab368/source.jpg,2,cardiomegaly,True
+xmlab373/source.jpg,2,pneumonia,True
+xmlab43/source.jpg,2,brian edema,False
+xmlab454/source.jpg,2,brain edema,True
+xmlab48/source.jpg,2,"brain edema, brain tumor",False
+xmlab480/source.jpg,2,"brain edema, brain enhancing tumor, brain non-enhancing tumor",True
+xmlab498/source.jpg,2,"brain edema, brain enhancing tumor, brain non-enhancing tumor",True
+xmlab51/source.jpg,2,"brain edema, brain tumor",False
+xmlab518/source.jpg,2,"brain edema, brain enhancing tumor, brain non-enhancing tumor",True
+xmlab534/source.jpg,2,"brain edema, brain enhancing tumor, brain non-enhancing tumor",True
+xmlab56/source.jpg,2,"brain tumor, brain edema",False
+xmlab59/source.jpg,2,none,False
+xmlab63/source.jpg,2,"brain tumor, brain edema",False
+xmlab69/source.jpg,2,"brain tumor, brain edema",False
+xmlab74/source.jpg,2,none,False
+xmlab76/source.jpg,2,"brain tumor, brain edema",False
+xmlab82/source.jpg,2,none,False
+xmlab89/source.jpg,2,lung cancer,True
+xmlab95/source.jpg,2,none,False
+xmlab105/source.jpg,3,lung cancer,True
+xmlab109/source.jpg,3,lung cancer,True
+xmlab114/source.jpg,3,none,False
+xmlab125/source.jpg,3,nodule,True
+xmlab130/source.jpg,3,pneumonia,True
+xmlab133/source.jpg,3,pneumonia,True
+xmlab138/source.jpg,3,cardiomegaly,True
+xmlab140/source.jpg,3,infiltration,False
+xmlab147/source.jpg,3,"atelectasis, mass",True
+xmlab151/source.jpg,3,cardiomegaly,True
+xmlab160/source.jpg,3,nodule,True
+xmlab161/source.jpg,3,cardiomegaly,True
+xmlab167/source.jpg,3,atelectasis,True
+xmlab173/source.jpg,3,pneumonia,True
+xmlab180/source.jpg,3,nodule,True
+xmlab182/source.jpg,3,mass,True
+xmlab188/source.jpg,3,infiltration,False
+xmlab195/source.jpg,3,infiltration,False
+xmlab196/source.jpg,3,cardiomegaly,True
+xmlab234/source.jpg,3,liver cancer,True
+xmlab246/source.jpg,3,liver cancer,True
+xmlab251/source.jpg,3,liver cancer,True
+xmlab284/source.jpg,3,liver cancer,True
+xmlab302/source.jpg,3,pulmonary infiltration,False
+xmlab342/source.jpg,3,pulmonary nodule,False
+xmlab347/source.jpg,3,cardiomegaly,False
+xmlab372/source.jpg,3,pulmonary mass,False
+xmlab382/source.jpg,3,pneumonia,True
+xmlab42/source.jpg,3,"brain edema, brain tumor",False
+xmlab451/source.jpg,3,"brain edema, brain enhancing tumor, brain non-enhancing tumor",True
+xmlab46/source.jpg,3,"brain edema, brain tumor",False
+xmlab49/source.jpg,3,brain edema,True
+xmlab502/source.jpg,3,"brain edema, brain enhancing tumor, brain non-enhancing tumor",True
+xmlab60/source.jpg,3,"brain tumor, brain edema",False
+xmlab62/source.jpg,3,"brain tumor, brain edema",False
+xmlab68/source.jpg,3,"brain tumor, brain edema",False
+xmlab71/source.jpg,3,none,False
+xmlab75/source.jpg,3,"brain tumor, brain edema",False
+xmlab81/source.jpg,3,lung cancer,True
+xmlab94/source.jpg,3,none,False
+xmlab97/source.jpg,3,lung cancer,True
+xmlab104/source.jpg,4,lung cancer,True
+xmlab108/source.jpg,4,lung cancer,True
+xmlab113/source.jpg,4,lung cancer,True
+xmlab124/source.jpg,4,cardiomegaly,True
+xmlab129/source.jpg,4,atelectasis,True
+xmlab135/source.jpg,4,cardiomegaly,False
+xmlab145/source.jpg,4,nodule,True
+xmlab150/source.jpg,4,cardiomegaly,True
+xmlab159/source.jpg,4,nodule,True
+xmlab163/source.jpg,4,pneumothorax,True
+xmlab169/source.jpg,4,atelectasis,True
+xmlab175/source.jpg,4,nodule,True
+xmlab179/source.jpg,4,pneumothorax,True
+xmlab187/source.jpg,4,mass,True
+xmlab191/source.jpg,4,cardiomegaly,True
+xmlab194/source.jpg,4,pneumothorax,True
+xmlab2/source.jpg,4,none,False
+xmlab202/source.jpg,4,liver cancer,True
+xmlab230/source.jpg,4,liver cancer,True
+xmlab233/source.jpg,4,liver cancer,True
+xmlab270/source.jpg,4,liver cancer,True
+xmlab271/source.jpg,4,liver cancer,True
+xmlab275/source.jpg,4,liver cancer,True
+xmlab296/source.jpg,4,pulmonary mass,False
+xmlab301/source.jpg,4,atelectasis,True
+xmlab306/source.jpg,4,cardiomegaly,True
+xmlab346/source.jpg,4,pulmonary mass,False
+xmlab351/source.jpg,4,cardiomegaly,True
+xmlab366/source.jpg,4,pneumonia,True
+xmlab371/source.jpg,4,pulmonary mass,False
+xmlab386/source.jpg,4,pleural effusion,False
+xmlab41/source.jpg,4,"brain edema, brain tumor",False
+xmlab435/source.jpg,4,brain edema,True
+xmlab44/source.jpg,4,brain edema,True
+xmlab45/source.jpg,4,none,False
+xmlab459/source.jpg,4,"brain edema, brain enhancing tumor, brain non-enhancing tumor",True
+xmlab501/source.jpg,4,"brain edema, brain enhancing tumor, brain non-enhancing tumor",True
+xmlab508/source.jpg,4,"brain edema, brain enhancing tumor, brain non-enhancing tumor",True
+xmlab53/source.jpg,4,none,False
+xmlab66/source.jpg,4,brain edema,True
+xmlab67/source.jpg,4,none,False
+xmlab73/source.jpg,4,"brain tumor, brain edema",False
+xmlab80/source.jpg,4,lung cancer,True
+xmlab92/source.jpg,4,none,False
+xmlab96/source.jpg,4,lung cancer,True

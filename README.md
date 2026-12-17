@@ -1,6 +1,10 @@
 # Failure detection in medical VQA
 
-Reproduction package for *When Does Visual Sensitivity Help Detect Errors in Medical Visual Question Answering?*. The primary PathVQA test includes 6,109 questions on 858 images. Adding mean-color sensitivity to the joint uncertainty baseline changes correctness AUROC by +0.000125 (paired 95% image-bootstrap interval -0.000051 to +0.000300).
+Reproduction package for *Visual Sensitivity for Failure Detection in Medical VQA — A Controlled Study of Question Mix and Image Dependence*. The primary PathVQA test includes 6,109 questions on 858 images. Adding mean-color sensitivity to the joint uncertainty baseline changes correctness AUROC by +0.000125 (paired 95% image-bootstrap interval -0.000051 to +0.000300).
+
+## Round 3
+
+The [third-round release](major_revision/round3/README.md) includes an expanded MedGemma and LLaVA-Med pilot with six new test images and four calibration images, a separate plan for 100 test images, five-fold liver controls, uncertainty-matched question interactions and mathematical bounds for label changes. See [pilot results](major_revision/round3/pilot_vlm_metrics.csv) and [control contrasts](major_revision/round3/interaction.csv). The 100-image run and clinical adjudication are pending.
 
 ## Round 2
 

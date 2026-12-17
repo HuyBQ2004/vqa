@@ -1,0 +1,5 @@
+model,group,n,reference_yes,yes,no,starts_binary,empty,at_cap,max_length,median_length,temperature
+llava,binary,13,9,0,0,13,0,1,32,16.0,2.6846578842970072
+llava,open,10,0,0,0,0,0,3,32,16.5,2.6846578842970072
+medgemma,binary,13,9,5,3,8,0,0,6,4.0,1.5287164974040195
+medgemma,open,10,0,0,0,0,0,0,18,5.0,1.5287164974040195

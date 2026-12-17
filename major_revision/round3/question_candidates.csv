@@ -1,0 +1,967 @@
+img_name,i,j,category,question,dc,dh
+xmlab102/source.jpg,4172,4165,Modality,What modality is used to take this image?,0.3472250665339759,1.2008592645782916
+xmlab102/source.jpg,4172,4166,Position,Which part of the body does this image belong to?,0.33188349091109015,1.1314283260030575
+xmlab102/source.jpg,4172,4167,Organ,What is the main organ in the image?,0.20881061268371415,0.7090474794151953
+xmlab102/source.jpg,4172,4168,Size,What is the largest organ in the picture?,0.32571398005990027,1.0658284969829663
+xmlab102/source.jpg,4172,4169,Organ,Does the picture contain liver?,0.14006713710120566,0.5127576028923778
+xmlab102/source.jpg,4172,4170,Organ,Does the picture contain lung?,0.03560881536920946,0.5758678018706395
+xmlab102/source.jpg,4172,4171,Organ,Does the picture contain heart?,0.03129823842459045,0.5747258396209948
+xmlab102/source.jpg,4172,4175,Size,"Which is the biggest in this image,lung,liver or heart?",0.3258372950011713,1.061579541289911
+xmlab103/source.jpg,5907,5901,Modality,What modality is used to take this image?,0.5816751328891857,1.3582206846776372
+xmlab103/source.jpg,5907,5902,Position,Which part of the body does this image belong to?,0.26184739972471016,0.7008629886208156
+xmlab103/source.jpg,5907,5903,Organ,What is the main organ in the image?,0.3549961805851912,0.4492025595311244
+xmlab103/source.jpg,5907,5904,Size,What is the largest organ in the picture?,0.3608094083854383,0.6413608880035504
+xmlab103/source.jpg,5907,5905,Organ,Does the picture contain liver?,0.09428363546517204,0.6759382549035818
+xmlab103/source.jpg,5907,5906,Organ,Does the picture contain lung?,0.08944062306955614,0.6976712669850699
+xmlab103/source.jpg,5907,5910,Size,"Which is the biggest in this image,lung,liver or heart?",0.27081010124716987,0.5792730100781932
+xmlab112/source.jpg,3533,3527,Modality,What modality is used to take this image?,0.40200100416032214,1.158430595676775
+xmlab112/source.jpg,3533,3528,Position,Which part of the body does this image belong to?,0.4360595039963795,1.3098728308247012
+xmlab112/source.jpg,3533,3529,Organ,What is the main organ in the image?,0.2299856672950792,0.6752173874890415
+xmlab112/source.jpg,3533,3530,Size,What is the largest organ in the picture?,0.4131643533356918,1.1809347993817916
+xmlab112/source.jpg,3533,3531,Organ,Does the picture contain liver?,0.012802974037078418,0.634865417740353
+xmlab112/source.jpg,3533,3532,Organ,Does the picture contain lung?,0.011954208325114846,0.6641803562640638
+xmlab112/source.jpg,3533,3536,Size,"Which is the biggest in this image,lung,liver or heart?",0.4283807703192609,1.247823477748508
+xmlab123/source.jpg,131,127,Modality,What modality is used to take this image?,0.6609392119703217,2.123641255413411
+xmlab123/source.jpg,131,128,Position,Which part of the body does this image belong to?,0.6608888194435144,2.1230325494617697
+xmlab123/source.jpg,131,130,Size,What is the largest organ in the picture?,0.6583200010667924,2.1009386103471988
+xmlab128/source.jpg,3554,3551,Modality,What modality is used to take this image?,0.6961653470694131,2.21551444623687
+xmlab128/source.jpg,3554,3552,Position,Which part of the body does this image belong to?,0.6959332658298425,2.2133255891550747
+xmlab128/source.jpg,3554,3553,Size,What is the largest organ in the picture?,0.6945595390706714,2.2004774540076437
+xmlab139/source.jpg,3568,3565,Modality,What modality is used to take this image?,0.6442415342187573,2.1128994271474455
+xmlab139/source.jpg,3568,3566,Position,Which part of the body does this image belong to?,0.6442808801792881,2.113097270353913
+xmlab139/source.jpg,3568,3567,Size,What is the largest organ in the picture?,0.6411769828088052,2.086819484018546
+xmlab144/source.jpg,192,188,Modality,What modality is used to take this image?,0.6700250086197781,2.216381410971192
+xmlab144/source.jpg,192,189,Position,Which part of the body does this image belong to?,0.6706920847443903,2.2213891911949206
+xmlab144/source.jpg,192,191,Size,What is the largest organ in the picture?,0.6685698176156922,2.2025355978139274
+xmlab157/source.jpg,4971,4967,Modality,What modality is used to take this image?,0.69624079966749,2.2270781655795964
+xmlab157/source.jpg,4971,4968,Position,Which part of the body does this image belong to?,0.6963654913399111,2.227919479099355
+xmlab157/source.jpg,4971,4970,Size,What is the largest organ in the picture?,0.6904028106740798,2.181854379937
+xmlab158/source.jpg,6067,6064,Modality,What modality is used to take this image?,0.6589652624828275,2.1595964835625923
+xmlab158/source.jpg,6067,6065,Position,Which part of the body does this image belong to?,0.659284224214606,2.16218693997743
+xmlab158/source.jpg,6067,6066,Size,What is the largest organ in the picture?,0.6574471925413841,2.1455769727152463
+xmlab168/source.jpg,4989,4985,Modality,What modality is used to take this image?,0.6951416330759957,2.213589855115706
+xmlab168/source.jpg,4989,4986,Position,Which part of the body does this image belong to?,0.6955131612901785,2.216471885000606
+xmlab168/source.jpg,4989,4988,Size,What is the largest organ in the picture?,0.6922272676143356,2.1882888873534783
+xmlab177/source.jpg,309,305,Modality,What modality is used to take this image?,0.7150627575263193,2.2398256951590403
+xmlab177/source.jpg,309,306,Position,Which part of the body does this image belong to?,0.7155916789039396,2.2433528659795847
+xmlab177/source.jpg,309,308,Size,What is the largest organ in the picture?,0.7125910289468116,2.2165487775404107
+xmlab178/source.jpg,317,313,Modality,What modality is used to take this image?,0.6149101351317829,2.0481631824761237
+xmlab178/source.jpg,317,314,Position,Which part of the body does this image belong to?,0.6149089206063367,2.0480435138439117
+xmlab178/source.jpg,317,316,Size,What is the largest organ in the picture?,0.612001344579103,2.0234371103046715
+xmlab185/source.jpg,4213,4209,Modality,What modality is used to take this image?,0.6433898783149388,2.1127320813314108
+xmlab185/source.jpg,4213,4210,Position,Which part of the body does this image belong to?,0.6434110674149758,2.11277603712917
+xmlab185/source.jpg,4213,4212,Size,What is the largest organ in the picture?,0.6378558242396639,2.068023721209398
+xmlab189/source.jpg,401,397,Modality,What modality is used to take this image?,0.7115529103311862,2.2856420088313416
+xmlab189/source.jpg,401,398,Position,Which part of the body does this image belong to?,0.7121220972052513,2.2898313238504544
+xmlab189/source.jpg,401,400,Size,What is the largest organ in the picture?,0.7099154435104178,2.2703611202664957
+xmlab193/source.jpg,418,414,Modality,What modality is used to take this image?,0.6324203279401279,2.0937302872285724
+xmlab193/source.jpg,418,415,Position,Which part of the body does this image belong to?,0.6326056078668139,2.0952890501726857
+xmlab193/source.jpg,418,417,Size,What is the largest organ in the picture?,0.6288745987827039,2.064236243863553
+xmlab199/source.jpg,445,441,Modality,What modality is used to take this image?,0.6243422186985266,2.0647196658357343
+xmlab199/source.jpg,445,442,Position,Which part of the body does this image belong to?,0.6243169226864332,2.0643310666569215
+xmlab199/source.jpg,445,444,Size,What is the largest organ in the picture?,0.6199924296051803,2.029449479434156
+xmlab201/source.jpg,473,466,Modality,What modality is used to take this image?,0.13169877749340664,0.5716810297667376
+xmlab201/source.jpg,473,467,Position,Which part of the body does this image belong to?,0.1467930130972681,0.6371916368655892
+xmlab201/source.jpg,473,469,Size,What is the largest organ in the picture?,0.1108194712851025,0.42127835643009115
+xmlab201/source.jpg,473,470,Organ,Does the picture contain liver?,0.19852816073998392,0.006945482770714384
+xmlab201/source.jpg,473,471,Organ,Does the picture contain kidney?,0.12935659679139178,0.06499259106447897
+xmlab201/source.jpg,473,472,Organ,Does the picture contain spleen?,0.3183553653191912,0.03940211661647486
+xmlab201/source.jpg,473,474,Position,Where is the liver?,0.1429000060851905,0.5616295198526273
+xmlab201/source.jpg,473,476,Quantity,How many kidneys in this image?,0.359180332567401,0.32937827041183265
+xmlab201/source.jpg,473,478,Size,"Which is bigger in this image, kidney or spleen?",0.08831878532355719,0.3358596540175096
+xmlab201/source.jpg,473,479,Organ,What is the organ on the left side of this image?,0.044561876536347356,0.22578834401262282
+xmlab211/source.jpg,568,562,Modality,What modality is used to take this image?,0.12138303643891557,0.5128070983971483
+xmlab211/source.jpg,568,563,Position,Which part of the body does this image belong to?,0.12851286740594792,0.5452312078105123
+xmlab211/source.jpg,568,564,Size,What is the largest organ in the picture?,0.11840691703328587,0.4733922312359489
+xmlab211/source.jpg,568,565,Organ,Does the picture contain liver?,0.07991308515492823,0.04783314310208486
+xmlab211/source.jpg,568,566,Organ,Does the picture contain kidney?,0.2847357345826885,0.11374213162576341
+xmlab211/source.jpg,568,567,Organ,Does the picture contain spleen?,0.29346741754774575,0.13159427670698698
+xmlab211/source.jpg,568,569,Position,Where is the liver?,0.03661368055659597,0.23708827161771195
+xmlab211/source.jpg,568,571,Quantity,How many kidneys in this image?,0.3659147202724732,0.3926796765015663
+xmlab211/source.jpg,568,573,Organ,What is the organ located in the lower right corner?,0.17395138227004392,0.5754703142811006
+xmlab211/source.jpg,568,574,Organ,What is the organ on the left side of this image?,0.035057615141502074,0.07699243736453809
+xmlab211/source.jpg,568,576,Organ,Does the picture contain lung?,0.2597973441402126,0.10134745752251939
+xmlab211/source.jpg,568,577,Organ,Does the picture contain heart?,0.19081838853017874,0.06041133016698508
+xmlab211/source.jpg,568,578,Organ,What is the organ on the top of the body in this image?,0.4998386369821071,1.6819042764278866
+xmlab211/source.jpg,568,579,Plane,What is the scanning plane of this image?,0.12788825647663926,0.5443526014107816
+xmlab229/source.jpg,5640,5634,Modality,What modality is used to take this image?,0.10200880785690436,0.45639140784039905
+xmlab229/source.jpg,5640,5635,Position,Which part of the body does this image belong to?,0.10689058582420541,0.47690005579648787
+xmlab229/source.jpg,5640,5636,Size,What is the largest organ in the picture?,0.055247313522150066,0.1809301247468773
+xmlab229/source.jpg,5640,5637,Organ,Does the picture contain liver?,0.2460605651868778,0.1516008596291336
+xmlab229/source.jpg,5640,5638,Organ,Does the picture contain kidney?,0.19533742593780368,0.11357360400696304
+xmlab229/source.jpg,5640,5639,Organ,Does the picture contain spleen?,0.30284308290193873,0.18246553008855582
+xmlab229/source.jpg,5640,5641,Position,Where is the liver?,0.11033160863227143,0.5308931970139987
+xmlab229/source.jpg,5640,5643,Quantity,How many kidneys in this image?,0.3597300585708494,0.4338639988540156
+xmlab229/source.jpg,5640,5645,Organ,What is the organ on the left side of this image?,0.1715659314203879,0.6063739955729781
+xmlab229/source.jpg,5640,5647,Organ,Does the picture contain lung?,0.28003714280205194,0.16497378575094612
+xmlab229/source.jpg,5640,5648,Organ,Does the picture contain heart?,0.09529673893193813,0.004102207854687956
+xmlab229/source.jpg,5640,5649,Size,"Which is bigger in this image, kidney or liver?",0.4826007510398449,1.1466117575798807
+xmlab229/source.jpg,5640,5650,Organ,What is the rightmost organ in this image?,0.5786106337828899,1.384912784773353
+xmlab229/source.jpg,5640,5651,Plane,What is the scanning plane of this image?,0.10254299901369701,0.45713074712246343
+xmlab229/source.jpg,5640,5652,Shape,What is the shape of the kidney in the picture?,0.3283689429365618,0.4238770569780317
+xmlab236/source.jpg,775,766,Modality,What modality is used to take this image?,0.1810416961075636,0.7437491383947855
+xmlab236/source.jpg,775,767,Position,Which part of the body does this image belong to?,0.17326992486095372,0.6921713449516516
+xmlab236/source.jpg,775,769,Size,What is the largest organ in the picture?,0.01649571539337269,0.15037922565630035
+xmlab236/source.jpg,775,770,Organ,Does the picture contain liver?,0.21602535072365803,0.08493566292695087
+xmlab236/source.jpg,775,771,Organ,Does the picture contain kidney?,0.054150260255794835,0.21215383131029364
+xmlab236/source.jpg,775,772,Organ,Does the picture contain spleen?,0.2678978222397529,0.07538999568706661
+xmlab236/source.jpg,775,773,Organ,Does the picture contain lung?,0.28316164721825454,0.07694634703085435
+xmlab236/source.jpg,775,774,Organ,Does the picture contain heart?,0.04509245890782687,0.22757315349522866
+xmlab236/source.jpg,775,776,Position,Where is the liver?,0.254050497378277,0.7111836852879414
+xmlab236/source.jpg,775,778,Quantity,How many kidneys in this image?,0.29153028747971255,0.23551307371961672
+xmlab236/source.jpg,775,779,Organ,What is the organ on the top of the body in this image?,0.4055093789600866,1.4904391273362485
+xmlab236/source.jpg,775,780,Plane,What is the scanning plane of this image?,0.17824844590883393,0.7279504289262865
+xmlab236/source.jpg,775,781,Organ,What organ is the black hole of the body?,0.5412203679542873,1.735294603969952
+xmlab261/source.jpg,5112,5103,Modality,What modality is used to take this image?,0.0847898033039386,0.38418483257807357
+xmlab261/source.jpg,5112,5104,Position,Which part of the body does this image belong to?,0.08358874751916512,0.3704202254288774
+xmlab261/source.jpg,5112,5106,Size,What is the largest organ in the picture?,0.033735935786949445,0.09456862724652076
+xmlab261/source.jpg,5112,5107,Organ,Does the picture contain liver?,0.23384782170746632,0.2291382163420203
+xmlab261/source.jpg,5112,5108,Organ,Does the picture contain kidney?,0.24919020836683992,0.23775399442017803
+xmlab261/source.jpg,5112,5109,Organ,Does the picture contain spleen?,0.36233208789248283,0.29996410346012065
+xmlab261/source.jpg,5112,5110,Organ,Does the picture contain lung?,0.34870654877935436,0.28278099713106325
+xmlab261/source.jpg,5112,5111,Organ,Does the picture contain heart?,0.14167004364167635,0.13565925198940348
+xmlab261/source.jpg,5112,5114,Quantity,How many kidneys in this image?,0.3692146458701451,0.5140891431218197
+xmlab261/source.jpg,5112,5116,Size,"Which is bigger in this image, spleen or kidney?",0.49879440256605145,1.289834553409501
+xmlab261/source.jpg,5112,5117,Organ,What is the rightmost organ in this image?,0.5842460107230918,1.387077963526666
+xmlab261/source.jpg,5112,5118,Organ,What is the organ on the top of the body in this image?,0.5584841118427851,1.8272196498801843
+xmlab261/source.jpg,5112,5119,Plane,What is the scanning plane of this image?,0.08410920329101268,0.378808602240874
+xmlab261/source.jpg,5112,5120,Position,Which is the kidney?,0.02320460410815406,0.17527626351076592
+xmlab268/source.jpg,1068,1057,Modality,What modality is used to take this image?,0.2704672312615519,0.971863266473462
+xmlab268/source.jpg,1068,1058,Position,Which part of the body does this image belong to?,0.202110849951324,0.690791003102335
+xmlab268/source.jpg,1068,1060,Quantity,How many organs are there in this image?,0.4541721262416787,0.7442361864829616
+xmlab268/source.jpg,1068,1061,Size,What is the largest organ in the picture?,0.15327783404717688,0.05319123614006016
+xmlab268/source.jpg,1068,1062,Organ,Does the picture contain liver?,0.11106590085801016,0.3003491737487408
+xmlab268/source.jpg,1068,1063,Organ,Does the picture contain kidney?,0.015734656679386227,0.40086480163243987
+xmlab268/source.jpg,1068,1064,Organ,Does the picture contain spleen?,0.22381952942179106,0.28520144748722753
+xmlab268/source.jpg,1068,1065,Organ,Does the picture contain lung?,0.1608166443662543,0.2966783665876457
+xmlab268/source.jpg,1068,1066,Organ,Does the picture contain heart?,0.02037149730447152,0.3742909931467441
+xmlab268/source.jpg,1068,1067,Organ,Does the picture contain esophagus?,0.1077692872556052,0.17165327344957704
+xmlab268/source.jpg,1068,1069,Position,Where is the liver?,0.22357975021061272,0.6440266333754292
+xmlab268/source.jpg,1068,1071,Quantity,How many kidneys in this image?,0.22990162026454952,0.05960681759622655
+xmlab268/source.jpg,1068,1072,Size,"Which is bigger in this image, liver or heart?",0.3917469073291232,0.661431712186219
+xmlab268/source.jpg,1068,1073,Organ,What is the rightmost organ in this image?,0.2663879024846028,0.8264515519017595
+xmlab268/source.jpg,1068,1074,Organ,What organ is the black part on the left of the image?,0.0038546406297825797,0.04589277679679826
+xmlab268/source.jpg,1068,1075,Organ,What is the organ on the top of the body in this image?,0.022214409698040227,0.23510938123489233
+xmlab268/source.jpg,1068,1076,Plane,What is the scanning plane of this image?,0.26720741896753664,0.9512759689762631
+xmlab305/source.jpg,1390,1383,Modality,How was this image taken?,0.6190558666227115,2.0370289709131946
+xmlab305/source.jpg,1390,1384,Plane,"Which plane is the image scanned, transverse plane or coronal plane?",0.6206550809620306,2.0496507982725154
+xmlab305/source.jpg,1390,1385,Position,Where does the picture show?,0.6012676491204161,1.929470034206056
+xmlab305/source.jpg,1390,1388,Organ,What is the organ system visualized?,0.6234709044168547,2.0742850504843044
+xmlab305/source.jpg,1390,1389,Organ,What is the main organ in the image?,0.4947565458495265,1.5823044549148295
+xmlab305/source.jpg,1390,1393,Color,What color is the lung in the picture?,0.5953808141476684,1.9081684765026483
+xmlab305/source.jpg,1390,1394,Quantity,How many existing lungs in this image?,0.5736735082044078,1.850790305558793
+xmlab315/source.jpg,1435,1428,Modality,Is this image taken via X-Ray?,0.21697524011627772,1.4978616688397655
+xmlab315/source.jpg,1435,1429,Plane,What is the scanning plane of this image?,0.6964901460767978,2.173041540106001
+xmlab315/source.jpg,1435,1430,Position,Which part of the body does this image belong to?,0.6999653510525725,2.200084952598869
+xmlab315/source.jpg,1435,1433,Organ,Is this a study of the pelvic cavity?,0.46019758804202476,1.6490305568351444
+xmlab315/source.jpg,1435,1434,Organ,Is this a study of the chest?,0.2832660623529673,1.5234690456924769
+xmlab315/source.jpg,1435,1438,Color,What color does the right lung show in the picture?,0.6874285370724742,2.1178485411188372
+xmlab315/source.jpg,1435,1439,Quantity,How many organs are there in this image?,0.672930404280712,2.0335237914183377
+xmlab320/source.jpg,6893,6886,Modality,What modality is shown in this image?,0.7134908368219842,2.1557008641071684
+xmlab320/source.jpg,6893,6887,Plane,"Which plane is the image scanned, transverse plane or coronal plane?",0.7134336713093811,2.1538721061226322
+xmlab320/source.jpg,6893,6888,Position,Do the organs in the image exist in the abdomen?,0.5605661417848967,1.7289229126127141
+xmlab320/source.jpg,6893,6891,Organ,Which organs appear in pairs?,0.676500551178259,1.9709808189443383
+xmlab320/source.jpg,6893,6892,Organ,Which organ system is imaged?,0.7138991054770233,2.1576668080008794
+xmlab320/source.jpg,6893,6896,Color,What color does the left lung show in the picture?,0.6953474395556319,2.053523667581953
+xmlab320/source.jpg,6893,6897,Quantity,How many organs are there in this image?,0.6913890524222478,2.0194921918232684
+xmlab438/source.jpg,2285,2279,Modality,How was this image taken?,0.7017176372548716,1.7259184158578602
+xmlab438/source.jpg,2285,2280,Modality,What type of MRI is shown in this image?,0.32121208247728505,0.9890309813892213
+xmlab438/source.jpg,2285,2281,Plane,What scanning plane does this image belong to?,0.7297790304984539,1.9154313264926235
+xmlab438/source.jpg,2285,2282,Position,Do the organs in the image exist in the pelvic cavity?,0.4091018352146438,1.280607064273461
+xmlab438/source.jpg,2285,2284,Organ,Is this a study of the head?,0.3308200646232604,1.2452795497748075
+xmlab449/source.jpg,2357,2351,Modality,What modality is shown in this image?,0.7193972757598133,1.7805973751745605
+xmlab449/source.jpg,2357,2352,Modality,Is this an MRI image with T2 weighted?,0.286199234602274,0.9983247456566644
+xmlab449/source.jpg,2357,2353,Plane,"Which plane is the image scanned, transverse plane or coronal plane?",0.7251895766191869,1.8161358421049671
+xmlab449/source.jpg,2357,2354,Position,Do the organs in the image exist in the head?,0.30497164467825305,1.1477514238928015
+xmlab449/source.jpg,2357,2356,Organ,Which organ system is imaged?,0.7171647700682859,1.7678052779974407
+xmlab458/source.jpg,6818,6812,Modality,"Which type of modality is shown about this image, MRI, CT or X-Ray?",0.6834990796151514,1.889927373378939
+xmlab458/source.jpg,6818,6813,Modality,What is the mr weighting in this image?,0.604946138953361,1.6038928165621276
+xmlab458/source.jpg,6818,6814,Plane,"Which plane is the image scanned, transverse plane or coronal plane?",0.6836798197241705,1.8900256790035652
+xmlab458/source.jpg,6818,6815,Position,Which part of the body does this image belong to?,0.2652716141464388,1.164477840914436
+xmlab458/source.jpg,6818,6817,Organ,Is this a study of the head?,0.19786431755089012,1.2108350690976954
+xmlab483/source.jpg,4698,4692,Modality,Is this image taken via MRI?,0.37567908452546794,1.1662627659803386
+xmlab483/source.jpg,4698,4693,Modality,What is the mr weighting in this image?,0.5510247766530785,1.2616083029103464
+xmlab483/source.jpg,4698,4694,Plane,What scanning plane does this image belong to?,0.7597538771402471,1.8237155837511088
+xmlab483/source.jpg,4698,4695,Position,Where does the image represent in the body?,0.7570611891740472,1.798376756936213
+xmlab483/source.jpg,4698,4697,Organ,Is this a study of the head?,0.31950445108980907,1.1609812323363622
+xmlab512/source.jpg,2655,2649,Modality,What modality is used to take this image?,0.6882405547010542,1.739473827329847
+xmlab512/source.jpg,2655,2650,Modality,What is the mr weighting in this image?,0.4072188062546987,1.0728936615545783
+xmlab512/source.jpg,2655,2651,Plane,What is the scanning plane of this image?,0.687464184058151,1.733022696792368
+xmlab512/source.jpg,2655,2652,Position,Which part do the organs in this image locate from the aspect of the whole body?,0.66950235959815,1.6376541943370824
+xmlab512/source.jpg,2655,2654,Organ,Which organ system is imaged?,0.6796269905083978,1.6748839483526206
+xmlab526/source.jpg,2726,2720,Modality,Is this image taken via X-Ray?,0.31799112163629756,1.2669878919628486
+xmlab526/source.jpg,2726,2721,Modality,Is this an MRI image with T1 weighted?,0.46875640882989317,1.3512168849124078
+xmlab526/source.jpg,2726,2722,Plane,What is the scanning plane of this image?,0.6741029292267164,1.913334818767966
+xmlab526/source.jpg,2726,2723,Position,Do the organs in the image exist in the head?,0.19014010227844474,1.2229000713585516
+xmlab526/source.jpg,2726,2725,Organ,What is the organ system visualized?,0.6674651799705038,1.8743152119014637
+xmlab54/source.jpg,5502,5496,Modality,What modality is used to take this image?,0.6626523692268437,1.8876485980737001
+xmlab54/source.jpg,5502,5497,Position,Which part of the body does this image belong to?,0.4076808230163026,1.178580248272561
+xmlab54/source.jpg,5502,5498,Modality,What is the mr weighting in this image?,0.583271407261053,1.5968265770001995
+xmlab54/source.jpg,5502,5499,Organ,What is the main organ in the image?,0.6539217650559687,1.8244216813357474
+xmlab54/source.jpg,5502,5500,Size,What is the largest organ in the picture?,0.6414816433808519,1.757976431660611
+xmlab54/source.jpg,5502,5501,Organ,Does the picture contain brian?,0.6061193628072168,1.6679470285638758
+xmlab87/source.jpg,5610,5603,Modality,What modality is used to take this image?,0.4615338415009479,1.3811657589106252
+xmlab87/source.jpg,5610,5604,Position,Which part of the body does this image belong to?,0.2960977542736444,0.9295729216210655
+xmlab87/source.jpg,5610,5605,Organ,What is the main organ in the image?,0.2070492437639344,0.4998433324052718
+xmlab87/source.jpg,5610,5606,Size,What is the largest organ in the picture?,0.3417597134567363,0.846197306407003
+xmlab87/source.jpg,5610,5607,Organ,Does the picture contain liver?,0.05682212191527225,0.7095615569632016
+xmlab87/source.jpg,5610,5608,Organ,Does the picture contain lung?,0.09828032448505064,0.75206346068115
+xmlab87/source.jpg,5610,5609,Organ,Does the picture contain heart?,0.05091089546838423,0.728448920833159
+xmlab87/source.jpg,5610,5613,Size,"Which is the biggest in this image,lung,liver or heart?",0.3323395814160509,0.8754553623403614
+xmlab119/source.jpg,6724,6718,Modality,What modality is used to take this image?,0.33262986885903423,1.2104671922853905
+xmlab119/source.jpg,6724,6719,Position,Which part of the body does this image belong to?,0.09124543576464117,0.5823593983970758
+xmlab119/source.jpg,6724,6720,Organ,What is the main organ in the image?,0.3111142530850183,1.128532440943995
+xmlab119/source.jpg,6724,6721,Size,What is the largest organ in the picture?,0.14755993109374577,0.3294258244250017
+xmlab119/source.jpg,6724,6722,Organ,Does the picture contain liver?,0.03797875419096397,0.5516723477986062
+xmlab119/source.jpg,6724,6723,Organ,Does the picture contain lung?,0.0560171526783102,0.6354901710517421
+xmlab119/source.jpg,6724,6727,Size,"Which is the biggest in this image,lung,liver or heart?",0.0713634071168392,0.17475793108214166
+xmlab121/source.jpg,3541,3537,Modality,What modality is used to take this image?,0.6822917602764647,2.344637181142427
+xmlab121/source.jpg,3541,3538,Position,Which part of the body does this image belong to?,0.6834908013717531,2.3534188311699467
+xmlab121/source.jpg,3541,3540,Size,What is the largest organ in the picture?,0.6677664706731046,2.242928212987434
+xmlab127/source.jpg,3548,3544,Modality,What modality is used to take this image?,0.6949462355191147,2.3756378551586548
+xmlab127/source.jpg,3548,3545,Position,Which part of the body does this image belong to?,0.6960408923380907,2.383231525316302
+xmlab127/source.jpg,3548,3547,Size,What is the largest organ in the picture?,0.6847416140413121,2.302078328656333
+xmlab137/source.jpg,4948,4944,Modality,What modality is used to take this image?,0.6963869359435437,2.3917427559523925
+xmlab137/source.jpg,4948,4945,Position,Which part of the body does this image belong to?,0.6966561598217396,2.3936045857976707
+xmlab137/source.jpg,4948,4947,Size,What is the largest organ in the picture?,0.6878622246021693,2.328911715290607
+xmlab143/source.jpg,183,180,Modality,What modality is used to take this image?,0.7429321805780036,2.51999614817208
+xmlab143/source.jpg,183,181,Position,Which part of the body does this image belong to?,0.7558087320563613,2.5835099563523722
+xmlab143/source.jpg,183,182,Size,What is the largest organ in the picture?,0.7462943626101206,2.5150985322535964
+xmlab148/source.jpg,5922,5918,Modality,What modality is used to take this image?,0.6688157814942388,2.341807125077116
+xmlab148/source.jpg,5922,5919,Position,Which part of the body does this image belong to?,0.669468308926755,2.3469546289118286
+xmlab148/source.jpg,5922,5921,Size,What is the largest organ in the picture?,0.6618866590916028,2.291006359288382
+xmlab153/source.jpg,237,234,Modality,What modality is used to take this image?,0.7333398903013599,2.472844705651215
+xmlab153/source.jpg,237,235,Position,Which part of the body does this image belong to?,0.7397973990908171,2.5114453496709905
+xmlab153/source.jpg,237,236,Size,What is the largest organ in the picture?,0.7280923283518113,2.4297830737712167
+xmlab154/source.jpg,244,241,Modality,What modality is used to take this image?,0.7222523353500573,2.4730871233522045
+xmlab154/source.jpg,244,242,Position,Which part of the body does this image belong to?,0.7255146724547635,2.4932206660155027
+xmlab154/source.jpg,244,243,Size,What is the largest organ in the picture?,0.7044945582682343,2.356935567196147
+xmlab164/source.jpg,6732,6728,Modality,What modality is used to take this image?,0.7028173471054167,2.42049430487997
+xmlab164/source.jpg,6732,6729,Position,Which part of the body does this image belong to?,0.7046826383466648,2.433425445389989
+xmlab164/source.jpg,6732,6731,Size,What is the largest organ in the picture?,0.6968700325582773,2.3773989743142727
+xmlab166/source.jpg,283,280,Modality,What modality is used to take this image?,0.6906974269426029,2.33425567480776
+xmlab166/source.jpg,283,281,Position,Which part of the body does this image belong to?,0.6909608865054417,2.3361005955863288
+xmlab166/source.jpg,283,282,Size,What is the largest organ in the picture?,0.6853506492858503,2.2947591998689836
+xmlab171/source.jpg,6097,6093,Modality,What modality is used to take this image?,0.7404206097293735,2.459090190205531
+xmlab171/source.jpg,6097,6094,Position,Which part of the body does this image belong to?,0.7404408192055978,2.45871871244314
+xmlab171/source.jpg,6097,6096,Size,What is the largest organ in the picture?,0.734825723967796,2.417296889738331
+xmlab176/source.jpg,4997,4993,Modality,What modality is used to take this image?,0.6803733020251884,2.3656743896507644
+xmlab176/source.jpg,4997,4994,Position,Which part of the body does this image belong to?,0.6821559613479633,2.3784125331114945
+xmlab176/source.jpg,4997,4996,Size,What is the largest organ in the picture?,0.6670602628396093,2.2723849534799596
+xmlab184/source.jpg,366,362,Modality,What modality is used to take this image?,0.7011825515573318,2.402414552678432
+xmlab184/source.jpg,366,363,Position,Which part of the body does this image belong to?,0.7043758797867042,2.4228938365267383
+xmlab184/source.jpg,366,365,Size,What is the largest organ in the picture?,0.6929480621618679,2.3458742020148904
+xmlab186/source.jpg,375,371,Modality,What modality is used to take this image?,0.7428151816620523,2.5593590324774427
+xmlab186/source.jpg,375,372,Position,Which part of the body does this image belong to?,0.7503516559906187,2.6009377709533066
+xmlab186/source.jpg,375,374,Size,What is the largest organ in the picture?,0.7403452558357436,2.532077100193273
+xmlab192/source.jpg,5005,5001,Modality,What modality is used to take this image?,0.7069486291516041,2.410179881049805
+xmlab192/source.jpg,5005,5002,Position,Which part of the body does this image belong to?,0.7097831150121136,2.4286655188176893
+xmlab192/source.jpg,5005,5004,Size,What is the largest organ in the picture?,0.6944045949086981,2.3265996336462087
+xmlab198/source.jpg,5023,5019,Modality,What modality is used to take this image?,0.6949781380685561,2.39695307237023
+xmlab198/source.jpg,5023,5020,Position,Which part of the body does this image belong to?,0.6964646927602344,2.407363727608398
+xmlab198/source.jpg,5023,5022,Size,What is the largest organ in the picture?,0.6869971429678644,2.339448231183596
+xmlab210/source.jpg,553,544,Modality,What modality is used to take this image?,0.014378970064433783,0.11094218910749457
+xmlab210/source.jpg,553,545,Position,Which part of the body does this image belong to?,0.014837704936096818,0.107915637066668
+xmlab210/source.jpg,553,547,Size,What is the largest organ in the picture?,0.058786571263337195,0.21908903197096133
+xmlab210/source.jpg,553,548,Organ,Does the picture contain liver?,0.14128899789337512,0.3078157035506811
+xmlab210/source.jpg,553,549,Organ,Does the picture contain kidney?,0.4732801441312764,0.5631564942629368
+xmlab210/source.jpg,553,550,Organ,Does the picture contain spleen?,0.2926126044690376,0.506327048949164
+xmlab210/source.jpg,553,551,Organ,Does the picture contain lung?,0.4026797037915806,0.5511420912066909
+xmlab210/source.jpg,553,552,Organ,Does the picture contain heart?,0.4071773519797829,0.5504567910031204
+xmlab210/source.jpg,553,554,Position,Where is the liver?,0.24044922332263408,1.0378053114123995
+xmlab210/source.jpg,553,556,Quantity,How many kidneys in this image?,0.4526140071327067,0.8709391765217838
+xmlab210/source.jpg,553,558,Organ,What is the rightmost organ in this image?,0.5324823609971918,1.3154441953845306
+xmlab210/source.jpg,553,559,Organ,What is the organ on the left side of this image?,0.26446337673287046,0.7892306450031559
+xmlab210/source.jpg,553,560,Organ,What is the organ on the top of the body in this image?,0.6626163984088802,2.006004661627005
+xmlab210/source.jpg,553,561,Plane,What is the scanning plane of this image?,0.016528324858940624,0.12413044550381047
+xmlab212/source.jpg,589,580,Modality,What modality is used to take this image?,0.3512519339205947,0.8744797309002262
+xmlab212/source.jpg,589,581,Position,Which part of the body does this image belong to?,0.21652401840805724,0.42479839317315204
+xmlab212/source.jpg,589,583,Size,What is the largest organ in the picture?,0.03971241236181855,0.0046993482059054514
+xmlab212/source.jpg,589,584,Organ,Does the picture contain liver?,0.1864110606571887,0.4448541461425106
+xmlab212/source.jpg,589,585,Organ,Does the picture contain kidney?,0.12836028835563407,0.209870507981475
+xmlab212/source.jpg,589,586,Organ,Does the picture contain spleen?,0.029396962609353094,0.24222380632435603
+xmlab212/source.jpg,589,587,Organ,Does the picture contain lung?,0.2112089266260634,0.49672806404041986
+xmlab212/source.jpg,589,588,Organ,Does the picture contain heart?,0.014224735393761234,0.26758163259167067
+xmlab212/source.jpg,589,590,Position,Where is the liver?,0.10261990155943612,0.44377308000449767
+xmlab212/source.jpg,589,592,Quantity,How many kidneys in this image?,0.00034225663396603156,0.051065982444482905
+xmlab212/source.jpg,589,594,Size,"Which is the biggest in this image, lung, heart or liver?",0.02215951290162399,0.05630168461901075
+xmlab212/source.jpg,589,595,Organ,What is the rightmost organ in this image?,0.12042345288595213,0.720391020590673
+xmlab212/source.jpg,589,596,Organ,What is the organ on the left side of this image?,0.20512077694089775,0.49633358196522037
+xmlab212/source.jpg,589,597,Organ,What is the organ on the top of the body in this image?,0.2452000795350645,1.3561072502338738
+xmlab212/source.jpg,589,598,Plane,What is the scanning plane of this image?,0.35380998505112493,0.8874060683313906
+xmlab218/source.jpg,6159,6150,Modality,What modality is used to take this image?,0.3027992423899326,0.7518481757863008
+xmlab218/source.jpg,6159,6151,Position,Which part of the body does this image belong to?,0.037714910790250245,0.03278413988175166
+xmlab218/source.jpg,6159,6153,Size,What is the largest organ in the picture?,0.008431106280946676,0.24129424901729113
+xmlab218/source.jpg,6159,6154,Organ,Does the picture contain liver?,0.09976209768623989,0.2332362198129012
+xmlab218/source.jpg,6159,6155,Organ,Does the picture contain kidney?,0.11645027058734392,0.060730344090894395
+xmlab218/source.jpg,6159,6156,Organ,Does the picture contain spleen?,0.08374474833502998,0.08291712813689867
+xmlab218/source.jpg,6159,6157,Organ,Does the picture contain lung?,0.13209830806035505,0.29704166947117955
+xmlab218/source.jpg,6159,6158,Organ,Does the picture contain heart?,0.0836205359500184,0.08526916970996823
+xmlab218/source.jpg,6159,6160,Position,Where is the liver?,0.10229407949435398,0.6980263776824123
+xmlab218/source.jpg,6159,6163,Organ,What is the rightmost organ in this image?,0.19350845257999671,0.9240742247588247
+xmlab218/source.jpg,6159,6164,Organ,What is the organ on the left side of this image?,0.25366569330679073,0.7280608694928745
+xmlab218/source.jpg,6159,6165,Plane,What is the scanning plane of this image?,0.3016911479282347,0.7423152081563821
+xmlab248/source.jpg,895,886,Modality,What modality is used to take this image?,0.009928861797135369,0.08153816494232309
+xmlab248/source.jpg,895,887,Position,Which part of the body does this image belong to?,0.005341166683162646,0.04219129671208255
+xmlab248/source.jpg,895,889,Size,What is the largest organ in the picture?,0.08938020980388406,0.3053417779880865
+xmlab248/source.jpg,895,890,Organ,Does the picture contain liver?,0.11509760027909555,0.29125632907177257
+xmlab248/source.jpg,895,891,Organ,Does the picture contain kidney?,0.46968295323336384,0.6036933734152221
+xmlab248/source.jpg,895,892,Organ,Does the picture contain spleen?,0.2888404556712544,0.5748830015290128
+xmlab248/source.jpg,895,893,Organ,Does the picture contain lung?,0.420490400921509,0.5988024773960191
+xmlab248/source.jpg,895,894,Organ,Does the picture contain heart?,0.3872070588683755,0.5813044964376123
+xmlab248/source.jpg,895,896,Position,Where is the liver?,0.2882565663027957,1.2196652231448672
+xmlab248/source.jpg,895,898,Quantity,How many kidneys in this image?,0.3792351552122899,0.85484323870905
+xmlab248/source.jpg,895,899,Size,"Which is bigger in this image, liver or spleen?",0.1836877839814165,0.5323601942044576
+xmlab248/source.jpg,895,900,Organ,What is the lower right organ with the gray color in this image?,0.5260295501790118,1.1810914208267769
+xmlab248/source.jpg,895,901,Organ,What organ is on the left of the image?,0.13779029543713972,0.49950496944212897
+xmlab248/source.jpg,895,902,Organ,What is the organ on the top of the body in this image?,0.5888073513048133,1.7209186854603613
+xmlab248/source.jpg,895,903,Plane,What is the scanning plane of this image?,0.01070535505621617,0.08690143106119741
+xmlab250/source.jpg,4308,4299,Modality,What modality is used to take this image?,0.13184045083132456,0.4639151652104152
+xmlab250/source.jpg,4308,4300,Position,Which part of the body does this image belong to?,0.0505662071303743,0.11083048849221838
+xmlab250/source.jpg,4308,4302,Size,What is the largest organ in the picture?,0.03553318517132975,0.2922700337585226
+xmlab250/source.jpg,4308,4303,Organ,Does the picture contain liver?,0.10926169890668136,0.09720607200666981
+xmlab250/source.jpg,4308,4304,Organ,Does the picture contain kidney?,0.22385548172941594,0.19287859237825494
+xmlab250/source.jpg,4308,4305,Organ,Does the picture contain spleen?,0.2821182946272328,0.21711541556156616
+xmlab250/source.jpg,4308,4306,Organ,Does the picture contain lung?,0.12266181667631826,0.10224916865419015
+xmlab250/source.jpg,4308,4307,Organ,Does the picture contain heart?,0.3670548829918596,0.2287670165874221
+xmlab250/source.jpg,4308,4309,Position,Where is the liver?,0.35670223105968213,1.004098441278778
+xmlab250/source.jpg,4308,4311,Quantity,How many kidneys in this image?,0.14658467276345377,0.3998156718604922
+xmlab250/source.jpg,4308,4312,Size,"Which is bigger in this image, liver or heart?",0.5094092343080077,1.4957291915894424
+xmlab250/source.jpg,4308,4313,Organ,What organ is the gray part on the left of the image?,0.33336691196832813,0.898145863735331
+xmlab250/source.jpg,4308,4314,Organ,What organ is the black part on the left of the image?,0.09008233352297323,0.3175672887570871
+xmlab250/source.jpg,4308,4315,Organ,What is the organ on the top of the body in this image?,0.628464005822799,1.997926023373171
+xmlab250/source.jpg,4308,4316,Plane,What is the scanning plane of this image?,0.13093537466836336,0.4559765575705935
+xmlab250/source.jpg,4308,4317,Organ,What are the white points in the black part of the body?,0.08137819178736905,0.5732884889509917
+xmlab250/source.jpg,4308,4318,Position,Which is the kidney?,0.17190031460537947,1.1037979792112256
+xmlab364/source.jpg,1830,1823,Modality,How was this image taken?,0.7077479624724501,2.440509737792872
+xmlab364/source.jpg,1830,1824,Plane,What is the scanning plane of this image?,0.6980056038470117,2.3896595635524176
+xmlab364/source.jpg,1830,1825,Position,Which part of the human body is the organ located in the image?,0.7077321604539133,2.440214857394624
+xmlab364/source.jpg,1830,1826,Position,Where is the heart in this image?,0.20280937200754656,0.6794346558557771
+xmlab364/source.jpg,1830,1828,Organ,Which organs appear in pairs?,0.6953564700237083,2.366786927962325
+xmlab364/source.jpg,1830,1829,Organ,What is the main organ in the image?,0.5306718028291313,1.8073159122403046
+xmlab364/source.jpg,1830,1833,Color,What color does the right lung show in the picture?,0.6138067580765052,2.1227813322700997
+xmlab364/source.jpg,1830,1834,Quantity,How many organs are there in this image?,0.6706450020382762,2.2412057378403043
+xmlab379/source.jpg,5793,5785,Modality,What type of medical image is this?,0.7061838280587178,2.379179819746766
+xmlab379/source.jpg,5793,5786,Plane,What scanning plane does this image belong to?,0.7195030473786361,2.4821063065349365
+xmlab379/source.jpg,5793,5787,Position,Which part of the human body is the organ located in the image?,0.7105750554895949,2.421881531205537
+xmlab379/source.jpg,5793,5788,Position,Where is the heart in this image?,0.19460001824320589,0.7403808309145763
+xmlab379/source.jpg,5793,5790,Organ,What organ system is primarily present in this image?,0.7127736693392759,2.4351770726507516
+xmlab379/source.jpg,5793,5791,Organ,Is this a study of the chest?,0.5773149480809543,2.0821372979227335
+xmlab379/source.jpg,5793,5795,Color,What color does the right lung show in the picture?,0.6039513358797184,2.098625549094005
+xmlab379/source.jpg,5793,5796,Quantity,How many existing lungs in this image?,0.6993240760739317,2.3669111990699347
+xmlab436/source.jpg,6966,6960,Modality,Is this a CT scan?,0.42447604467045863,1.4103261315940288
+xmlab436/source.jpg,6966,6961,Modality,"Which kind of weighting is this image generated with, t1 or t2?",0.4229059137187924,1.1573127296250079
+xmlab436/source.jpg,6966,6962,Plane,What is the scanning plane of this image?,0.7649725746384977,2.0300335201170565
+xmlab436/source.jpg,6966,6963,Position,Do the organs in the image exist in the head?,0.303480960038614,1.3708318162847017
+xmlab436/source.jpg,6966,6965,Organ,Which organ system is imaged?,0.6602000499754519,1.6764419747698365
+xmlab504/source.jpg,6538,6532,Modality,How was this image taken?,0.6297498191579441,1.619861144372397
+xmlab504/source.jpg,6538,6533,Modality,Is this an MRI image with T1 weighted?,0.376138848148308,1.150456701590344
+xmlab504/source.jpg,6538,6534,Plane,Is this a transverse plane?,0.34168086976409984,1.2192088225028699
+xmlab504/source.jpg,6538,6535,Position,Where does the picture show?,0.6621531793507581,1.7935825549766633
+xmlab504/source.jpg,6538,6537,Organ,Which organ system is imaged?,0.6653414918899202,1.8242900901963495
+xmlab511/source.jpg,2646,2640,Modality,What modality is used to take this image?,0.5754173541562133,1.736281465388437
+xmlab511/source.jpg,2646,2641,Modality,"Which kind of weighting is this image generated with, t1 or t2?",0.2610434412271672,0.9241446183250951
+xmlab511/source.jpg,2646,2642,Plane,In what plane is this image scanned?,0.5711876756387779,1.7120143791331752
+xmlab511/source.jpg,2646,2643,Position,Which part of the human body is the organ located in the image?,0.5619664359291758,1.6583181887107927
+xmlab511/source.jpg,2646,2645,Organ,What is the organ system visualized?,0.5741663201322633,1.726225033324508
+xmlab52/source.jpg,2691,2685,Modality,What modality is used to take this image?,0.7866188047387772,1.9984835208536669
+xmlab52/source.jpg,2691,2686,Position,Which part of the body does this image belong to?,0.2890752666380006,1.2642460199385948
+xmlab52/source.jpg,2691,2687,Modality,What is the mr weighting in this image?,0.580079633387828,1.436812972714553
+xmlab52/source.jpg,2691,2688,Organ,What is the main organ in the image?,0.7742804348077108,1.9275010387733151
+xmlab52/source.jpg,2691,2689,Size,What is the largest organ in the picture?,0.7848962055880662,1.983381714961715
+xmlab52/source.jpg,2691,2690,Organ,Does the picture contain brian?,0.7152865260932408,1.730061908572775
+xmlab61/source.jpg,4139,4133,Modality,What modality is used to take this image?,0.747636652955807,2.0458148508616305
+xmlab61/source.jpg,4139,4134,Position,Which part of the body does this image belong to?,0.6095456552740971,1.5236278124791556
+xmlab61/source.jpg,4139,4135,Modality,What is the mr weighting in this image?,0.6212455597425433,1.650694972104495
+xmlab61/source.jpg,4139,4136,Organ,What is the main organ in the image?,0.7427019523010898,2.00397321493664
+xmlab61/source.jpg,4139,4137,Size,What is the largest organ in the picture?,0.7386758874865751,1.9794782497000192
+xmlab61/source.jpg,4139,4138,Organ,Does the picture contain brian?,0.6820211258548501,1.8072818472193728
+xmlab106/source.jpg,3524,3517,Modality,What modality is used to take this image?,0.17556734011917297,0.766227347403966
+xmlab106/source.jpg,3524,3518,Position,Which part of the body does this image belong to?,0.25880707483090937,1.0733627062947648
+xmlab106/source.jpg,3524,3519,Organ,What is the main organ in the image?,0.12873661936618996,0.20176564567479227
+xmlab106/source.jpg,3524,3520,Size,What is the largest organ in the picture?,0.23679999677376273,0.9279428172364348
+xmlab106/source.jpg,3524,3521,Organ,Does the picture contain liver?,0.15320719467014599,0.45503248563816867
+xmlab106/source.jpg,3524,3522,Organ,Does the picture contain lung?,0.012229587179526824,0.5712674242562178
+xmlab106/source.jpg,3524,3523,Organ,Does the picture contain heart?,0.06482624535136139,0.5043541938069931
+xmlab110/source.jpg,48,41,Modality,What modality is used to take this image?,0.3141425429339909,0.8829096916567407
+xmlab110/source.jpg,48,42,Position,Which part of the body does this image belong to?,0.049831782102388145,0.41227356475061094
+xmlab110/source.jpg,48,43,Organ,What is the main organ in the image?,0.19238330049225882,0.5992851938703141
+xmlab110/source.jpg,48,44,Size,What is the largest organ in the picture?,0.18480181765771952,0.42317228762838366
+xmlab110/source.jpg,48,45,Organ,Does the picture contain liver?,0.1059481471356386,0.5411481725164763
+xmlab110/source.jpg,48,46,Organ,Does the picture contain lung?,0.17403795555016444,0.624730046635732
+xmlab110/source.jpg,48,47,Organ,Does the picture contain heart?,0.016335925614393454,0.4545986107513569
+xmlab110/source.jpg,48,51,Size,"Which is the biggest in this image,lung,liver or heart?",0.18051595879720095,0.4646897991304052
+xmlab115/source.jpg,87,81,Modality,What modality is used to take this image?,0.18287588429243362,0.7281684996920059
+xmlab115/source.jpg,87,82,Position,Which part of the body does this image belong to?,0.19708988569651065,0.788681988271012
+xmlab115/source.jpg,87,83,Organ,What is the main organ in the image?,0.28018903956647645,0.6384287053638371
+xmlab115/source.jpg,87,84,Size,What is the largest organ in the picture?,0.16812542827215105,0.5949767311355968
+xmlab115/source.jpg,87,85,Organ,Does the picture contain liver?,0.2075812985751383,0.22206065111437634
+xmlab115/source.jpg,87,86,Organ,Does the picture contain lung?,0.05771498351550575,0.319608956526264
+xmlab115/source.jpg,87,90,Size,"Which is the biggest in this image,lung,liver or heart?",0.17941795337590427,0.6621521686061624
+xmlab120/source.jpg,117,113,Modality,What modality is used to take this image?,0.7490863278593096,2.4602815331098045
+xmlab120/source.jpg,117,114,Position,Which part of the body does this image belong to?,0.7488432145637371,2.4577195723119654
+xmlab120/source.jpg,117,116,Size,What is the largest organ in the picture?,0.7456525296435277,2.4320263391130297
+xmlab126/source.jpg,6036,6033,Modality,What modality is used to take this image?,0.8080492932905805,2.549098559409669
+xmlab126/source.jpg,6036,6034,Position,Which part of the body does this image belong to?,0.8061560137910565,2.5330079410268183
+xmlab126/source.jpg,6036,6035,Size,What is the largest organ in the picture?,0.8054560407439263,2.526920510927309
+xmlab131/source.jpg,139,135,Modality,What modality is used to take this image?,0.8044792515343677,2.6203926488620652
+xmlab131/source.jpg,139,136,Position,Which part of the body does this image belong to?,0.8033397974416978,2.6106552495510966
+xmlab131/source.jpg,139,138,Size,What is the largest organ in the picture?,0.803164866660788,2.6084941027743014
+xmlab136/source.jpg,6051,6048,Modality,What modality is used to take this image?,0.7131218053139718,2.384420635646565
+xmlab136/source.jpg,6051,6049,Position,Which part of the body does this image belong to?,0.7132321028850999,2.3851822684443826
+xmlab136/source.jpg,6051,6050,Size,What is the largest organ in the picture?,0.7048099626042392,2.3240427590984196
+xmlab141/source.jpg,175,172,Modality,What modality is used to take this image?,0.7697455212447242,2.539381277339373
+xmlab141/source.jpg,175,173,Position,Which part of the body does this image belong to?,0.7694600743996415,2.536327334645451
+xmlab141/source.jpg,175,174,Size,What is the largest organ in the picture?,0.765941127964968,2.5078102679753087
+xmlab142/source.jpg,6849,6845,Modality,What modality is used to take this image?,0.7729151646211105,2.581156140273252
+xmlab142/source.jpg,6849,6846,Position,Which part of the body does this image belong to?,0.7725056467202025,2.5771941856564733
+xmlab142/source.jpg,6849,6848,Size,What is the largest organ in the picture?,0.7698417642175888,2.556684396249678
+xmlab146/source.jpg,208,204,Modality,What modality is used to take this image?,0.8065234463645762,2.540923821739851
+xmlab146/source.jpg,208,205,Position,Which part of the body does this image belong to?,0.8059192104740663,2.5351306700228244
+xmlab146/source.jpg,208,207,Size,What is the largest organ in the picture?,0.8043431348636838,2.5223517175660577
+xmlab149/source.jpg,6060,6056,Modality,What modality is used to take this image?,0.736650339381647,2.4545712253306267
+xmlab149/source.jpg,6060,6057,Position,Which part of the body does this image belong to?,0.7364798992528689,2.4528456325260457
+xmlab149/source.jpg,6060,6059,Size,What is the largest organ in the picture?,0.7333984655993209,2.428040734769658
+xmlab152/source.jpg,6864,6860,Modality,What modality is used to take this image?,0.7927020527780699,2.5332329505837454
+xmlab152/source.jpg,6864,6861,Position,Which part of the body does this image belong to?,0.7919809656590693,2.5266295808065515
+xmlab152/source.jpg,6864,6863,Size,What is the largest organ in the picture?,0.7903662440602881,2.512690391747547
+xmlab162/source.jpg,268,265,Modality,What modality is used to take this image?,0.8026518447392468,2.5015801993330915
+xmlab162/source.jpg,268,266,Position,Which part of the body does this image belong to?,0.8020690678058837,2.4960523102949543
+xmlab162/source.jpg,268,267,Size,What is the largest organ in the picture?,0.800254137827709,2.481582187179073
+xmlab165/source.jpg,276,272,Modality,What modality is used to take this image?,0.8133023352519958,2.6264744716661
+xmlab165/source.jpg,276,273,Position,Which part of the body does this image belong to?,0.8109665036880408,2.6076037114764485
+xmlab165/source.jpg,276,275,Size,What is the largest organ in the picture?,0.8109611507051803,2.606210009980592
+xmlab170/source.jpg,3577,3573,Modality,What modality is used to take this image?,0.7841931255897108,2.5052449184537484
+xmlab170/source.jpg,3577,3574,Position,Which part of the body does this image belong to?,0.7839182322341873,2.5023560822049036
+xmlab170/source.jpg,3577,3576,Size,What is the largest organ in the picture?,0.7814464418648451,2.4816260116041646
+xmlab174/source.jpg,292,288,Modality,What modality is used to take this image?,0.7416382366446572,2.462309812339186
+xmlab174/source.jpg,292,289,Position,Which part of the body does this image belong to?,0.7413257504354742,2.459070424465968
+xmlab174/source.jpg,292,291,Size,What is the largest organ in the picture?,0.7359468670341511,2.4189003216354443
+xmlab181/source.jpg,340,336,Modality,What modality is used to take this image?,0.8114354150731855,2.5546616875831294
+xmlab181/source.jpg,340,337,Position,Which part of the body does this image belong to?,0.8110483050942747,2.5508518429535094
+xmlab181/source.jpg,340,339,Size,What is the largest organ in the picture?,0.8094820006538299,2.537747961779007
+xmlab183/source.jpg,357,353,Modality,What modality is used to take this image?,0.7665385603663586,2.5693283591138854
+xmlab183/source.jpg,357,354,Position,Which part of the body does this image belong to?,0.7671476417202552,2.57275955176789
+xmlab183/source.jpg,357,356,Size,What is the largest organ in the picture?,0.7642942284997943,2.5493614054271
+xmlab190/source.jpg,409,405,Modality,What modality is used to take this image?,0.8239461548558203,2.6209446663727647
+xmlab190/source.jpg,409,406,Position,Which part of the body does this image belong to?,0.8231188302891002,2.6132093514321677
+xmlab190/source.jpg,409,408,Size,What is the largest organ in the picture?,0.8207144827398066,2.593344167976168
+xmlab197/source.jpg,5014,5010,Modality,What modality is used to take this image?,0.7070391836174654,2.4159963173792782
+xmlab197/source.jpg,5014,5011,Position,Which part of the body does this image belong to?,0.7067365452132333,2.4129347999533874
+xmlab197/source.jpg,5014,5013,Size,What is the largest organ in the picture?,0.7007505453073486,2.36835154070434
+xmlab204/source.jpg,6142,6134,Modality,What modality is used to take this image?,0.2289626331545319,0.7057532573384242
+xmlab204/source.jpg,6142,6135,Position,Which part of the body does this image belong to?,0.18273950917543202,0.5139593632283599
+xmlab204/source.jpg,6142,6137,Size,What is the largest organ in the picture?,0.162623431615592,0.06307188258081142
+xmlab204/source.jpg,6142,6138,Organ,Does the picture contain liver?,0.053745565374630044,0.3472611131334874
+xmlab204/source.jpg,6142,6139,Organ,Does the picture contain kidney?,0.12509194292478876,0.1939710349046404
+xmlab204/source.jpg,6142,6140,Organ,Does the picture contain spleen?,0.2326113572871299,0.16235202126669368
+xmlab204/source.jpg,6142,6141,Organ,Does the picture contain lung?,0.06386251492433004,0.3617282622628277
+xmlab204/source.jpg,6142,6143,Position,Where is the liver?,0.23131568836045924,0.7993320109878369
+xmlab204/source.jpg,6142,6145,Quantity,How many kidneys in this image?,0.10192178391467033,0.10669650770968597
+xmlab204/source.jpg,6142,6147,Size,"Which is bigger in this image, lung or liver?",0.0013379950028475918,0.15897665565822117
+xmlab204/source.jpg,6142,6148,Organ,What is the organ on the top of the body in this image?,0.20984017851695058,0.9747295806562671
+xmlab204/source.jpg,6142,6149,Plane,What is the scanning plane of this image?,0.2617600768264591,0.8405957578684626
+xmlab237/source.jpg,791,782,Modality,What modality is used to take this image?,0.43813446564846514,0.9756876907011927
+xmlab237/source.jpg,791,783,Position,Which part of the body does this image belong to?,0.24103726707575535,0.5100782316933181
+xmlab237/source.jpg,791,785,Size,What is the largest organ in the picture?,0.2879679382817587,0.44230157494158884
+xmlab237/source.jpg,791,786,Organ,Does the picture contain liver?,0.08632895087695625,0.4630328874181455
+xmlab237/source.jpg,791,787,Organ,Does the picture contain kidney?,0.25685332745806444,0.609279988757419
+xmlab237/source.jpg,791,788,Organ,Does the picture contain spleen?,0.028697725395317453,0.4398853984092177
+xmlab237/source.jpg,791,789,Organ,Does the picture contain lung?,0.22967637387090722,0.5779325362340849
+xmlab237/source.jpg,791,790,Organ,Does the picture contain heart?,0.001651708355916326,0.44088905281485513
+xmlab237/source.jpg,791,793,Quantity,How many kidneys in this image?,0.0871811559323673,0.13541299393838624
+xmlab237/source.jpg,791,794,Size,"Which is bigger in this image, liver, heart or lung?",0.04429785166322975,0.17492671941606597
+xmlab237/source.jpg,791,795,Organ,What is the rightmost organ in this image?,0.02457227020524111,0.09561230881168847
+xmlab237/source.jpg,791,796,Organ,What organ is the gray part on the left of the image?,0.013497347962275863,0.02221186986900814
+xmlab237/source.jpg,791,797,Organ,What organ is the black part on the left of the image?,0.41112256130266445,0.7991800094167327
+xmlab237/source.jpg,791,798,Organ,What is the organ on the top of the body in this image?,0.19146896736222652,0.05104422298796485
+xmlab237/source.jpg,791,799,Plane,What is the scanning plane of this image?,0.4630762178692668,1.071942669319902
+xmlab252/source.jpg,4328,4319,Modality,What modality is used to take this image?,0.037038335457766025,0.21805861750348737
+xmlab252/source.jpg,4328,4320,Position,Which part of the body does this image belong to?,0.034095346839208784,0.17416237236740656
+xmlab252/source.jpg,4328,4322,Size,What is the largest organ in the picture?,0.07457187765138207,0.3101741573822092
+xmlab252/source.jpg,4328,4323,Organ,Does the picture contain liver?,0.09968061417741814,0.14737959996955935
+xmlab252/source.jpg,4328,4324,Organ,Does the picture contain kidney?,0.43056974362083433,0.42442194112813014
+xmlab252/source.jpg,4328,4325,Organ,Does the picture contain spleen?,0.4500275925074855,0.46938358669892577
+xmlab252/source.jpg,4328,4326,Organ,Does the picture contain lung?,0.3094297881222575,0.38405075348795203
+xmlab252/source.jpg,4328,4327,Organ,Does the picture contain heart?,0.372302013587379,0.4107026896461363
+xmlab252/source.jpg,4328,4330,Quantity,How many kidneys in this image?,0.2574519003041561,0.6350410859602554
+xmlab252/source.jpg,4328,4331,Size,"Which is bigger in this image, kidney or spleen?",0.3196205073292939,0.9612529373640423
+xmlab252/source.jpg,4328,4332,Organ,What organ is the gray part on the left of the image?,0.07406983661647437,0.26268290919787507
+xmlab252/source.jpg,4328,4333,Plane,What is the scanning plane of this image?,0.04524842295705367,0.2634626013648332
+xmlab252/source.jpg,4328,4334,Shape,What is the shape of the kidney in the picture?,0.2401299656662479,0.5490273469251414
+xmlab252/source.jpg,4328,4335,Position,Which is the kidney?,0.043533797534659024,0.31099991342058664
+xmlab262/source.jpg,1005,996,Modality,What modality is used to take this image?,0.00723576354079436,0.10647595343220552
+xmlab262/source.jpg,1005,997,Position,Which part of the body does this image belong to?,0.024106950151776663,0.1579821932874283
+xmlab262/source.jpg,1005,999,Size,What is the largest organ in the picture?,0.09538230800739023,0.34606374533690704
+xmlab262/source.jpg,1005,1000,Organ,Does the picture contain liver?,0.13039251796976348,0.21919176498122234
+xmlab262/source.jpg,1005,1001,Organ,Does the picture contain kidney?,0.4039755995286878,0.45930436825347104
+xmlab262/source.jpg,1005,1002,Organ,Does the picture contain spleen?,0.42360999489553375,0.5192927605988698
+xmlab262/source.jpg,1005,1003,Organ,Does the picture contain lung?,0.42671266993856494,0.46540350301718364
+xmlab262/source.jpg,1005,1004,Organ,Does the picture contain heart?,0.45188494713139504,0.4654613614759385
+xmlab262/source.jpg,1005,1006,Position,Where is the liver?,0.37535925853081,1.3667089947118727
+xmlab262/source.jpg,1005,1008,Quantity,How many kidneys in this image?,0.4070920545874376,0.7906210832044891
+xmlab262/source.jpg,1005,1009,Size,"Which is the biggest in this image, liver, spleen or kidney?",0.18159124327647835,0.5846697938998249
+xmlab262/source.jpg,1005,1010,Organ,What is the rightmost organ in this image?,0.5069830653892027,1.2278449454834777
+xmlab262/source.jpg,1005,1011,Organ,What organ is the gray part on the lower left of the image?,0.16405070503723906,0.4898270808269081
+xmlab262/source.jpg,1005,1012,Plane,What is the scanning plane of this image?,0.032309531644972855,0.2213007447873332
+xmlab262/source.jpg,1005,1013,Organ,What organ is the black hole in the upper right corner?,0.5033535804581792,1.431054616750738
+xmlab262/source.jpg,1005,1014,Position,Which is the kidney?,0.06825905470986104,0.40550296800584246
+xmlab286/source.jpg,6220,6211,Modality,What modality is used to take this image?,0.018489010949085838,0.005494277854362406
+xmlab286/source.jpg,6220,6212,Position,Which part of the body does this image belong to?,0.02210317983806598,0.13837976440259514
+xmlab286/source.jpg,6220,6214,Size,What is the largest organ in the picture?,0.03561505148320099,0.14923167846949353
+xmlab286/source.jpg,6220,6215,Organ,Does the picture contain liver?,0.09572455468233754,0.19210744601727292
+xmlab286/source.jpg,6220,6216,Organ,Does the picture contain kidney?,0.36511081919109134,0.4887702869785637
+xmlab286/source.jpg,6220,6217,Organ,Does the picture contain spleen?,0.39367115547995624,0.5202966606534589
+xmlab286/source.jpg,6220,6218,Organ,Does the picture contain lung?,0.279481910673957,0.43571484079410544
+xmlab286/source.jpg,6220,6219,Organ,Does the picture contain heart?,0.3333773307704351,0.47207126897704305
+xmlab286/source.jpg,6220,6222,Quantity,How many kidneys in this image?,0.2890427905321026,0.7549271860284223
+xmlab286/source.jpg,6220,6225,Organ,What is the rightmost organ in this image?,0.31654311242390687,0.9757230878775975
+xmlab286/source.jpg,6220,6226,Plane,What is the scanning plane of this image?,0.025951312394104864,0.17003417671185223
+xmlab286/source.jpg,6220,6227,Position,Which is the liver?,0.639128924007322,2.3699643634285
+xmlab289/source.jpg,5154,5145,Modality,What modality is used to take this image?,0.013525127632240452,0.11678233474588393
+xmlab289/source.jpg,5154,5146,Position,Which part of the body does this image belong to?,0.034943128842662485,0.19263536153632452
+xmlab289/source.jpg,5154,5148,Size,What is the largest organ in the picture?,0.030470495816043774,0.13544929136854175
+xmlab289/source.jpg,5154,5149,Organ,Does the picture contain liver?,0.099654788893063,0.1636948641905345
+xmlab289/source.jpg,5154,5150,Organ,Does the picture contain kidney?,0.43236115063252445,0.44924869051832816
+xmlab289/source.jpg,5154,5151,Organ,Does the picture contain spleen?,0.43260929022024763,0.47533945387294174
+xmlab289/source.jpg,5154,5152,Organ,Does the picture contain lung?,0.28551399222142004,0.3894332796976997
+xmlab289/source.jpg,5154,5153,Organ,Does the picture contain heart?,0.3585762394194122,0.4294137470804479
+xmlab289/source.jpg,5154,5156,Quantity,How many kidneys in this image?,0.2835469404317752,0.701898992922132
+xmlab289/source.jpg,5154,5157,Size,"Which is bigger in this image, liver or spleen?",0.12952630855399272,0.3822081121223765
+xmlab289/source.jpg,5154,5158,Organ,What is the rightmost organ with gray color in this image?,0.31327086195233167,1.0489624137422606
+xmlab289/source.jpg,5154,5159,Organ,What organ is the gray part on the left of the image?,0.05394537548021272,0.19085913108542488
+xmlab289/source.jpg,5154,5160,Organ,What is the organ on the top of the body in this image?,0.48998128767617105,1.7843256621414307
+xmlab289/source.jpg,5154,5161,Plane,What is the scanning plane of this image?,0.03973296641844504,0.2331996864969887
+xmlab289/source.jpg,5154,5162,Organ,What does the organ the black hole on the top of the body represent?,0.5951254902157572,2.2870404988158572
+xmlab353/source.jpg,3776,3768,Modality,What modality is shown in this image?,0.7661030068998635,2.4865562238732295
+xmlab353/source.jpg,3776,3769,Plane,In what plane is this image scanned?,0.7648072191219306,2.477410136351605
+xmlab353/source.jpg,3776,3770,Position,Where does the picture show?,0.7255772253014146,2.2370851332255306
+xmlab353/source.jpg,3776,3773,Organ,What organ system is pictured?,0.7535994545438431,2.4109800522523406
+xmlab353/source.jpg,3776,3774,Organ,What organ system is primarily present in this image?,0.7580293372229954,2.4345234141367813
+xmlab353/source.jpg,3776,3778,Color,What color does the right lung show in the picture?,0.7433324447264548,2.373990380809059
+xmlab353/source.jpg,3776,3779,Quantity,How many existing heart in this image?,0.7029855256569515,2.2047473971026177
+xmlab358/source.jpg,1773,1766,Modality,What modality is shown in this image?,0.7768387086536794,2.6001400432303394
+xmlab358/source.jpg,1773,1767,Plane,What scanning plane does this image belong to?,0.7704280021080935,2.5537196009671574
+xmlab358/source.jpg,1773,1768,Position,Where does the picture show?,0.7212949609044346,2.2736436960439
+xmlab358/source.jpg,1773,1771,Organ,What organ system is primarily present in this image?,0.7660615887011606,2.532756828751035
+xmlab358/source.jpg,1773,1772,Organ,Is this a study of the abdomen?,0.2837812698346952,1.909831478847305
+xmlab358/source.jpg,1773,1776,Color,What color does the left lung show in the picture?,0.7583151841521496,2.498843478778419
+xmlab358/source.jpg,1773,1777,Quantity,How many existing lungs in this image?,0.5379799592108708,1.9666203006914742
+xmlab368/source.jpg,5297,5290,Modality,What imaging modality was used?,0.7715808801211955,2.451743744361788
+xmlab368/source.jpg,5297,5291,Plane,What scanning plane does this image belong to?,0.7680597533599081,2.4254686362759887
+xmlab368/source.jpg,5297,5292,Position,Where does the image represent in the body?,0.7708775200941058,2.444128581055831
+xmlab368/source.jpg,5297,5295,Organ,Is this a study of the chest?,0.6149226917911098,2.025228342610804
+xmlab368/source.jpg,5297,5296,Organ,Is this a study of the pelvic cavity?,0.30310446641057653,1.7586837401484032
+xmlab368/source.jpg,5297,5300,Color,What color does the left lung show in the picture?,0.7566711436891495,2.3689936265491194
+xmlab368/source.jpg,5297,5301,Quantity,How many existing heart in this image?,0.6721146493285791,2.078289793322745
+xmlab373/source.jpg,6394,6387,Modality,Is this image taken via X-Ray?,0.6618979968011331,2.1860337890161703
+xmlab373/source.jpg,6394,6388,Plane,What is the scanning plane of this image?,0.7313150157794546,2.324185280958797
+xmlab373/source.jpg,6394,6389,Position,Do the organs in the image exist in the chest?,0.3474104852835807,1.8503488450074048
+xmlab373/source.jpg,6394,6392,Organ,Is this a study of the chest?,0.674143236494047,2.2133735200147355
+xmlab373/source.jpg,6394,6393,Organ,Which organs appear in pairs?,0.7085581053421168,2.257159059046845
+xmlab373/source.jpg,6394,6397,Color,What color does the left lung show in the picture?,0.7363093605078999,2.369325394215249
+xmlab373/source.jpg,6394,6398,Quantity,How many organs are there in this image?,0.7101953480931431,2.2190369248619772
+xmlab454/source.jpg,6503,6497,Modality,Is this an MRI?,0.5961392794841829,1.6318572137103002
+xmlab454/source.jpg,6503,6498,Modality,"Which kind of weighting is this image generated with, t1 or t2?",0.759686700420513,1.9370985348617547
+xmlab454/source.jpg,6503,6499,Plane,Is this a coronal section?,0.49100498463124026,1.5083573473176775
+xmlab454/source.jpg,6503,6500,Position,Which part do the organs in this image locate from the aspect of the whole body?,0.357759336505252,1.363633919934681
+xmlab454/source.jpg,6503,6502,Organ,What organ system is primarily present in this image?,0.3795830901726411,1.3941997306744787
+xmlab480/source.jpg,5429,5423,Modality,Is this an MRI scan?,0.5435111159199522,1.4633593765997395
+xmlab480/source.jpg,5429,5424,Modality,Is this an MRI image with T1 weighted?,0.30205795270891944,1.260429777222774
+xmlab480/source.jpg,5429,5425,Plane,"Which plane is the image scanned, transverse plane or coronal plane?",0.8031206573430121,2.0300630905643593
+xmlab480/source.jpg,5429,5426,Position,Which part do the organs in this image locate from the aspect of the whole body?,0.6448934721020468,1.5609131494729358
+xmlab480/source.jpg,5429,5428,Organ,What organ system is primarily present in this image?,0.6883570393430141,1.654147992378421
+xmlab498/source.jpg,7002,6996,Modality,Is this a CT scan?,0.1219064779114366,1.0356594057179622
+xmlab498/source.jpg,7002,6997,Modality,What is the mr weighting in this image?,0.04999875891669925,0.9512261110603304
+xmlab498/source.jpg,7002,6998,Plane,Is this sagittal plane?,0.3089628384343559,1.1328286253752273
+xmlab498/source.jpg,7002,6999,Position,Do the organs in the image exist in the pelvic cavity?,0.29322249492612407,1.1096203417714592
+xmlab498/source.jpg,7002,7001,Organ,Which organ system is imaged?,0.550798802341185,1.7132006919641163
+xmlab518/source.jpg,4015,4009,Modality,Is this an MRI?,0.45921944930747566,1.3684975024756794
+xmlab518/source.jpg,4015,4010,Modality,Is this an MRI image with T1 weighted?,0.27445898481069114,1.1152536742173895
+xmlab518/source.jpg,4015,4011,Plane,What scanning plane does this image belong to?,0.6750561387992216,1.8862891558471382
+xmlab518/source.jpg,4015,4012,Position,Which part of the human body is the organ located in the image?,0.6685267699827808,1.8427655287548175
+xmlab518/source.jpg,4015,4014,Organ,Which organ system is imaged?,0.6742655636299613,1.8786669463225658
+xmlab534/source.jpg,2772,2766,Modality,Is this an MRI scan?,0.4189972864274657,1.4220502901008203
+xmlab534/source.jpg,2772,2767,Modality,"Which kind of weighting is this image generated with, t1 or t2?",0.759654109332412,1.8957967182001874
+xmlab534/source.jpg,2772,2768,Plane,Is this a transverse plane?,0.29938847095424104,1.402343236520216
+xmlab534/source.jpg,2772,2769,Position,Which part of the body does this image belong to?,0.7795188083962976,1.9893446840706988
+xmlab534/source.jpg,2772,2771,Organ,What organ system is pictured?,0.5593400104683564,1.5010144698889594
+xmlab89/source.jpg,3450,3443,Modality,What modality is used to take this image?,0.09553801189457256,0.8048773190889336
+xmlab89/source.jpg,3450,3444,Position,Which part of the body does this image belong to?,0.3381826966389777,1.459003567954743
+xmlab89/source.jpg,3450,3445,Organ,What is the main organ in the image?,0.11996170956695607,0.6571323062521285
+xmlab89/source.jpg,3450,3446,Size,What is the largest organ in the picture?,0.3319156629522132,1.4101160562201351
+xmlab89/source.jpg,3450,3447,Organ,Does the picture contain liver?,0.03382700565759311,0.8737325346836761
+xmlab89/source.jpg,3450,3448,Organ,Does the picture contain lung?,0.010686588458837631,0.8519796264142587
+xmlab89/source.jpg,3450,3449,Organ,Does the picture contain heart?,0.11714858262534,0.9664734256787503
+xmlab105/source.jpg,4183,4176,Modality,What modality is used to take this image?,0.293282298892685,1.071443194929705
+xmlab105/source.jpg,4183,4177,Position,Which part of the body does this image belong to?,0.2178723382179324,0.7870656300204317
+xmlab105/source.jpg,4183,4178,Organ,What is the main organ in the image?,0.11689877703163454,0.22500365565731573
+xmlab105/source.jpg,4183,4179,Size,What is the largest organ in the picture?,0.2664040731387287,0.8961834112235207
+xmlab105/source.jpg,4183,4180,Organ,Does the picture contain liver?,0.13494397950457115,0.4315955111298895
+xmlab105/source.jpg,4183,4181,Organ,Does the picture contain lung?,0.09495777074587586,0.45171089700261846
+xmlab105/source.jpg,4183,4182,Organ,Does the picture contain heart?,0.013142339729856456,0.5001612012895067
+xmlab109/source.jpg,29,22,Modality,What modality is used to take this image?,0.33430856581512824,0.9423258141643948
+xmlab109/source.jpg,29,23,Position,Which part of the body does this image belong to?,0.3556424208558401,1.0112193909286207
+xmlab109/source.jpg,29,24,Organ,What is the main organ in the image?,0.1610910562719865,0.2807390000967387
+xmlab109/source.jpg,29,25,Size,What is the largest organ in the picture?,0.3801328848014608,1.045509307091448
+xmlab109/source.jpg,29,26,Organ,Does the picture contain liver?,0.16322474134458131,0.6908071118519642
+xmlab109/source.jpg,29,27,Organ,Does the picture contain lung?,0.169677354129375,0.7015684443579355
+xmlab109/source.jpg,29,28,Organ,Does the picture contain heart?,0.06843317846213881,0.5638582803977658
+xmlab109/source.jpg,29,32,Size,"Which is the bigger in this image, lung or heart?",0.37808551155530123,1.014801220927608
+xmlab125/source.jpg,4941,4937,Modality,What modality is used to take this image?,0.8259864709780353,2.588186640306911
+xmlab125/source.jpg,4941,4938,Position,Which part of the body does this image belong to?,0.82711607622257,2.595970758433976
+xmlab125/source.jpg,4941,4940,Size,What is the largest organ in the picture?,0.8261267306047517,2.586712555376735
+xmlab130/source.jpg,4198,4194,Modality,What modality is used to take this image?,0.7737379944963425,2.492575262424029
+xmlab130/source.jpg,4198,4195,Position,Which part of the body does this image belong to?,0.774010945397541,2.4946737882544467
+xmlab130/source.jpg,4198,4197,Size,What is the largest organ in the picture?,0.7719974949419579,2.4773726881047664
+xmlab133/source.jpg,6044,6040,Modality,What modality is used to take this image?,0.799634230506325,2.574610807891881
+xmlab133/source.jpg,6044,6041,Position,Which part of the body does this image belong to?,0.8004794530511198,2.5811852221843985
+xmlab133/source.jpg,6044,6043,Size,What is the largest organ in the picture?,0.7981512838316013,2.5602142743845895
+xmlab138/source.jpg,4955,4952,Modality,What modality is used to take this image?,0.8125156753382916,2.639025726037388
+xmlab138/source.jpg,4955,4953,Position,Which part of the body does this image belong to?,0.8128548722576444,2.641132417676282
+xmlab138/source.jpg,4955,4954,Size,What is the largest organ in the picture?,0.8129712754886581,2.640080307832315
+xmlab147/source.jpg,6856,6852,Modality,What modality is used to take this image?,0.8154568308535154,2.6710676388216306
+xmlab147/source.jpg,6856,6853,Position,Which part of the body does this image belong to?,0.8152725619959775,2.669489103833997
+xmlab147/source.jpg,6856,6855,Size,What is the largest organ in the picture?,0.8154328553051016,2.668505455774613
+xmlab151/source.jpg,230,227,Modality,What modality is used to take this image?,0.7920925303549292,2.695379655921416
+xmlab151/source.jpg,230,228,Position,Which part of the body does this image belong to?,0.7927485136113734,2.69852227554425
+xmlab151/source.jpg,230,229,Size,What is the largest organ in the picture?,0.7948719367655873,2.708996535197636
+xmlab160/source.jpg,5928,5925,Modality,What modality is used to take this image?,0.8008199595758745,2.5551513754630277
+xmlab160/source.jpg,5928,5926,Position,Which part of the body does this image belong to?,0.7997434782401877,2.5474254754215875
+xmlab160/source.jpg,5928,5927,Size,What is the largest organ in the picture?,0.8005904597041638,2.5522239458897324
+xmlab161/source.jpg,6075,6071,Modality,What modality is used to take this image?,0.8059024640319263,2.557524442683338
+xmlab161/source.jpg,6075,6072,Position,Which part of the body does this image belong to?,0.8049630093795218,2.5505205672197038
+xmlab161/source.jpg,6075,6074,Size,What is the largest organ in the picture?,0.805472038188995,2.552962060416483
+xmlab167/source.jpg,6082,6078,Modality,What modality is used to take this image?,0.8107761744581978,2.587285354151779
+xmlab167/source.jpg,6082,6079,Position,Which part of the body does this image belong to?,0.8114040804760475,2.5910846207083886
+xmlab167/source.jpg,6082,6081,Size,What is the largest organ in the picture?,0.811463879359542,2.5899209098603513
+xmlab173/source.jpg,5936,5933,Modality,What modality is used to take this image?,0.8162129123946515,2.604701740175005
+xmlab173/source.jpg,5936,5934,Position,Which part of the body does this image belong to?,0.8167766964002252,2.6087336305433295
+xmlab173/source.jpg,5936,5935,Size,What is the largest organ in the picture?,0.8158020793996184,2.5991945204742897
+xmlab180/source.jpg,331,328,Modality,What modality is used to take this image?,0.8034356149551065,2.5665230623398303
+xmlab180/source.jpg,331,329,Position,Which part of the body does this image belong to?,0.8022800727883892,2.5581759917412032
+xmlab180/source.jpg,331,330,Size,What is the largest organ in the picture?,0.802930816153762,2.5610020907663813
+xmlab182/source.jpg,348,344,Modality,What modality is used to take this image?,0.8115738630278545,2.630894763113959
+xmlab182/source.jpg,348,345,Position,Which part of the body does this image belong to?,0.8118679042410716,2.633040859487415
+xmlab182/source.jpg,348,347,Size,What is the largest organ in the picture?,0.8119734877828159,2.6322255302786597
+xmlab196/source.jpg,6739,6735,Modality,What modality is used to take this image?,0.8024170961728467,2.530843298544528
+xmlab196/source.jpg,6739,6736,Position,Which part of the body does this image belong to?,0.8028495131062842,2.534142897474952
+xmlab196/source.jpg,6739,6738,Size,What is the largest organ in the picture?,0.8023349789512744,2.5287067267518903
+xmlab234/source.jpg,4255,4249,Modality,What modality is used to take this image?,0.3342210315311237,1.301359674786985
+xmlab234/source.jpg,4255,4250,Position,Which part of the body does this image belong to?,0.3482388816389943,1.3424344284682355
+xmlab234/source.jpg,4255,4251,Size,What is the largest organ in the picture?,0.17272301219331354,0.6423605827168838
+xmlab234/source.jpg,4255,4252,Organ,Does the picture contain liver?,0.16494732882708496,0.9186721994077011
+xmlab234/source.jpg,4255,4253,Organ,Does the picture contain kidney?,0.04215524601389942,0.7360682469952422
+xmlab234/source.jpg,4255,4254,Organ,Does the picture contain spleen?,0.13581493399606348,0.6894303150072894
+xmlab234/source.jpg,4255,4256,Position,Where is the liver?,0.147778501349141,0.41661392984210943
+xmlab234/source.jpg,4255,4258,Quantity,How many kidneys in this image?,0.051912631828955114,0.6676672888068574
+xmlab234/source.jpg,4255,4259,Size,"Which is bigger in this image, kidney or spleen?",0.09640675446118929,0.07030115521092495
+xmlab234/source.jpg,4255,4260,Organ,What is the organ on the left side of this image?,0.05332152913357202,0.15201858660716216
+xmlab234/source.jpg,4255,4262,Organ,Does the picture contain lung?,0.021531495157157465,0.771561280215777
+xmlab234/source.jpg,4255,4263,Organ,Does the picture contain heart?,0.05244752355680016,0.7336814721054927
+xmlab234/source.jpg,4255,4264,Organ,What is the rightmost organ in this image?,0.17686554149862677,0.1441574847572551
+xmlab234/source.jpg,4255,4265,Organ,What is the organ on the top of the body in this image?,0.37240650481096205,0.7964060137635152
+xmlab234/source.jpg,4255,4266,Plane,What is the scanning plane of this image?,0.345029605197661,1.341717692406453
+xmlab246/source.jpg,875,867,Modality,What modality is used to take this image?,0.26412401811814423,1.1644440987062108
+xmlab246/source.jpg,875,868,Position,Which part of the body does this image belong to?,0.2798361859680494,1.2216794052537412
+xmlab246/source.jpg,875,870,Organ,Does the picture contain liver?,0.09397097033003876,0.7776472225720448
+xmlab246/source.jpg,875,871,Organ,Does the picture contain kidney?,0.08572140454414856,0.6068274905428203
+xmlab246/source.jpg,875,872,Organ,Does the picture contain spleen?,0.21254004918171643,0.5512285988302362
+xmlab246/source.jpg,875,873,Organ,Does the picture contain lung?,0.06088686501905083,0.6217617280592505
+xmlab246/source.jpg,875,874,Organ,Does the picture contain heart?,0.08872413234540977,0.6064426908494548
+xmlab246/source.jpg,875,876,Position,Where is the liver?,0.17356228519828465,0.4791580455722193
+xmlab246/source.jpg,875,878,Quantity,How many kidneys in this image?,0.04717077827314309,0.5131797329461201
+xmlab246/source.jpg,875,879,Size,"Which is the biggest in this image, liver, spleen or kidney?",0.10906346291981839,0.025662422495687842
+xmlab246/source.jpg,875,880,Organ,What is the rightmost organ in this image?,0.3171853300570166,0.37115482985552517
+xmlab246/source.jpg,875,881,Organ,What organ is the gray part on the left of the image?,0.05594720444593937,0.20975043294848872
+xmlab246/source.jpg,875,882,Organ,What is the organ on the top of the body in this image?,0.49346436968659196,1.001704059948322
+xmlab246/source.jpg,875,883,Plane,What is the scanning plane of this image?,0.2776020629071013,1.2193771983956379
+xmlab246/source.jpg,875,884,Shape,What is the shape of the kidney in the picture?,0.0305388957347571,0.4162256363775766
+xmlab246/source.jpg,875,885,Position,Which is the kidney?,0.07819775089253556,0.4533807789760542
+xmlab251/source.jpg,913,904,Modality,What modality is used to take this image?,0.12573422132178325,0.6148472422973615
+xmlab251/source.jpg,913,905,Position,Which part of the body does this image belong to?,0.12372104161111463,0.5915492399540918
+xmlab251/source.jpg,913,907,Size,What is the largest organ in the picture?,0.010879340296352291,0.036389703613389335
+xmlab251/source.jpg,913,908,Organ,Does the picture contain liver?,0.015520655485001367,0.21748191232092073
+xmlab251/source.jpg,913,909,Organ,Does the picture contain kidney?,0.22292080883962617,0.01688041441177346
+xmlab251/source.jpg,913,910,Organ,Does the picture contain spleen?,0.2592535966844083,0.06498391660283953
+xmlab251/source.jpg,913,911,Organ,Does the picture contain lung?,0.13248061593553961,0.05905723583516986
+xmlab251/source.jpg,913,912,Organ,Does the picture contain heart?,0.21547720148633887,0.009519546550744828
+xmlab251/source.jpg,913,914,Position,Where is the liver?,0.37500433615231676,1.1779746887468425
+xmlab251/source.jpg,913,916,Quantity,How many kidneys in this image?,0.33993356803605523,0.2296397233298334
+xmlab251/source.jpg,913,917,Size,"Which is bigger in this image, liver or spleen?",0.15533395710631281,0.19554766989521355
+xmlab251/source.jpg,913,918,Organ,What is the rightmost organ in this image?,0.3060291050499898,0.7655496095267783
+xmlab251/source.jpg,913,919,Plane,What is the scanning plane of this image?,0.12633754959638677,0.6164258180208559
+xmlab284/source.jpg,1253,1244,Modality,What modality is used to take this image?,0.19055606976983774,0.849546897782045
+xmlab284/source.jpg,1253,1245,Position,Which part of the body does this image belong to?,0.19391305269173198,0.8529938600014234
+xmlab284/source.jpg,1253,1247,Size,What is the largest organ in the picture?,0.08128268437041763,0.3955933935036693
+xmlab284/source.jpg,1253,1248,Organ,Does the picture contain liver?,0.058564013409713844,0.49004113471867794
+xmlab284/source.jpg,1253,1249,Organ,Does the picture contain kidney?,0.12404938039605373,0.26949432196831813
+xmlab284/source.jpg,1253,1250,Organ,Does the picture contain spleen?,0.18297787061990045,0.2049005028630031
+xmlab284/source.jpg,1253,1251,Organ,Does the picture contain lung?,0.043438188799193145,0.3456720564459388
+xmlab284/source.jpg,1253,1252,Organ,Does the picture contain heart?,0.11067480988442746,0.28190314663981586
+xmlab284/source.jpg,1253,1255,Quantity,How many kidneys in this image?,0.26812605606843765,0.016105567464210324
+xmlab284/source.jpg,1253,1257,Size,"Which is bigger in this image, liver, spleen or lung?",0.018069666225721148,0.15896025657936552
+xmlab284/source.jpg,1253,1258,Organ,What is the rightmost organ in this image?,0.1809338646317874,0.342409777591989
+xmlab284/source.jpg,1253,1259,Organ,What organ is the gray part on the left of the image?,0.028428060593717497,0.16756497870672682
+xmlab284/source.jpg,1253,1260,Organ,What organ is the black part on the left of the image?,0.22359433787124983,0.44844874941460255
+xmlab284/source.jpg,1253,1261,Organ,What is the organ on the top of the body in this image?,0.36704524405708683,1.0616627179285796
+xmlab284/source.jpg,1253,1262,Plane,What is the scanning plane of this image?,0.19301054940105378,0.8576248267592407
+xmlab382/source.jpg,1941,1934,Modality,Is this image taken via MRI?,0.622157855418537,1.9350901288278353
+xmlab382/source.jpg,1941,1935,Plane,In what plane is this image scanned?,0.808402145357873,2.5643642921941514
+xmlab382/source.jpg,1941,1936,Position,Where does the picture show?,0.7980810011409359,2.4814486537339873
+xmlab382/source.jpg,1941,1939,Organ,Which organ system is imaged?,0.7858500361369589,2.448279887766492
+xmlab382/source.jpg,1941,1940,Organ,What is the main organ in the image?,0.799628319442508,2.501122642727416
+xmlab382/source.jpg,1941,1944,Color,What color is the lung in the picture?,0.7925303686866138,2.4734877839786025
+xmlab382/source.jpg,1941,1945,Quantity,How many organs are there in this image?,0.799738438869863,2.5013001588790225
+xmlab451/source.jpg,2383,2377,Modality,Is this an MRI?,0.558022516911023,1.5615757787791724
+xmlab451/source.jpg,2383,2378,Modality,Is this an MRI image with T2 weighted?,0.28654841682382814,1.2147985036794298
+xmlab451/source.jpg,2383,2379,Plane,What scanning plane does this image belong to?,0.7719869417101279,2.0796509721358527
+xmlab451/source.jpg,2383,2380,Position,Which part do the organs in this image locate from the aspect of the whole body?,0.735338639455434,1.9157185765168712
+xmlab451/source.jpg,2383,2382,Organ,Is this a study of the neck?,0.46620864668025264,1.4657079009890484
+xmlab49/source.jpg,6984,6978,Modality,What modality is used to take this image?,0.7248936000760783,2.124794437222731
+xmlab49/source.jpg,6984,6979,Position,Which part of the body does this image belong to?,0.6018127014409096,1.7289360287307498
+xmlab49/source.jpg,6984,6980,Modality,What is the mr weighting in this image?,0.49030854602514595,1.524382024570295
+xmlab49/source.jpg,6984,6981,Organ,What is the main organ in the image?,0.7200273944727493,2.0872385015633887
+xmlab49/source.jpg,6984,6982,Size,What is the largest organ in the picture?,0.7143651819547807,2.049399267195305
+xmlab49/source.jpg,6984,6983,Organ,Does the picture contain brian?,0.6850499577336361,1.9545795800480243
+xmlab502/source.jpg,2627,2621,Modality,Is this a CT?,0.45010847056742603,1.4441905137115163
+xmlab502/source.jpg,2627,2622,Modality,What type of MRI is shown in this image?,0.49897619994201986,1.3102583357157012
+xmlab502/source.jpg,2627,2623,Plane,What is the scanning plane of this image?,0.6664917868275753,1.92854610938016
+xmlab502/source.jpg,2627,2624,Position,Do the organs in the image exist in the abdomen?,0.37761542478872206,1.368112484567883
+xmlab502/source.jpg,2627,2626,Organ,What organ system is primarily present in this image?,0.6607661397301259,1.8990107818360369
+xmlab81/source.jpg,5599,5592,Modality,What modality is used to take this image?,0.3262107436092935,1.0857073743023482
+xmlab81/source.jpg,5599,5593,Position,Which part of the body does this image belong to?,0.3172767427849442,1.032307521840933
+xmlab81/source.jpg,5599,5594,Organ,What is the main organ in the image?,0.18078329595380682,0.4116263017456828
+xmlab81/source.jpg,5599,5595,Size,What is the largest organ in the picture?,0.3172090441738691,1.0076196021384982
+xmlab81/source.jpg,5599,5596,Organ,Does the picture contain liver?,0.005497682138863924,0.5277251415798989
+xmlab81/source.jpg,5599,5597,Organ,Does the picture contain lung?,0.04640152195672764,0.5652129683046421
+xmlab81/source.jpg,5599,5598,Organ,Does the picture contain heart?,0.08230273547103739,0.4892107311818832
+xmlab81/source.jpg,5599,5602,Size,"Which is the biggest in this image,lung,liver or heart?",0.3038498240092109,0.9432481304724818
+xmlab97/source.jpg,3486,3479,Modality,What modality is used to take this image?,0.35793827823041646,1.0164756448440653
+xmlab97/source.jpg,3486,3480,Position,Which part of the body does this image belong to?,0.3781457163136468,1.0865537216189234
+xmlab97/source.jpg,3486,3481,Organ,What is the main organ in the image?,0.13159561861916347,0.2715325687462906
+xmlab97/source.jpg,3486,3482,Size,What is the largest organ in the picture?,0.3746425576484246,1.0347435059271506
+xmlab97/source.jpg,3486,3483,Organ,Does the picture contain liver?,0.20580616364187865,0.7409245829793618
+xmlab97/source.jpg,3486,3484,Organ,Does the picture contain lung?,0.21018066157768134,0.7502529288134865
+xmlab97/source.jpg,3486,3485,Organ,Does the picture contain heart?,0.00329387152599403,0.5707602950716721
+xmlab97/source.jpg,3486,3489,Size,"Which is the biggest in this image,lung,liver or heart?",0.36867237144251175,0.9929542839983205
+xmlab104/source.jpg,6012,6005,Modality,What modality is used to take this image?,0.6051018133648215,1.4161890751250876
+xmlab104/source.jpg,6012,6006,Position,Which part of the body does this image belong to?,0.12735579813875053,0.7103259635058756
+xmlab104/source.jpg,6012,6007,Organ,What is the main organ in the image?,0.4305147945059723,0.7151053609134284
+xmlab104/source.jpg,6012,6008,Size,What is the largest organ in the picture?,0.5576954807657007,1.1946385664939285
+xmlab104/source.jpg,6012,6009,Organ,Does the picture contain liver?,0.16257522106572464,0.7266981525519689
+xmlab104/source.jpg,6012,6010,Organ,Does the picture contain lung?,0.35290931628003885,0.8689635119315677
+xmlab104/source.jpg,6012,6011,Organ,Does the picture contain heart?,0.19229288932270128,0.7536107479653109
+xmlab108/source.jpg,6022,6015,Modality,What modality is used to take this image?,0.5360955054713558,1.3441952883141353
+xmlab108/source.jpg,6022,6016,Position,Which part of the body does this image belong to?,0.20117317906135423,0.7365253951951788
+xmlab108/source.jpg,6022,6017,Organ,What is the main organ in the image?,0.008863144766125819,0.1017201544285049
+xmlab108/source.jpg,6022,6018,Size,What is the largest organ in the picture?,0.3965073522587491,0.798837197485177
+xmlab108/source.jpg,6022,6019,Organ,Does the picture contain liver?,0.16642181498202557,0.7189483131928484
+xmlab108/source.jpg,6022,6020,Organ,Does the picture contain lung?,0.31719462717800584,0.8649103366168194
+xmlab108/source.jpg,6022,6021,Organ,Does the picture contain heart?,0.05195015448131912,0.7052032434913175
+xmlab108/source.jpg,6022,6025,Size,"Which is the bigger in this image, lung or heart?",0.48855152677304414,1.0540598616845922
+xmlab113/source.jpg,67,61,Modality,What modality is used to take this image?,0.4366202215875836,1.073653474333365
+xmlab113/source.jpg,67,62,Position,Which part of the body does this image belong to?,0.46837439833126915,1.199297413344232
+xmlab113/source.jpg,67,63,Organ,What is the main organ in the image?,0.2979665008371013,0.6901537899786916
+xmlab113/source.jpg,67,64,Size,What is the largest organ in the picture?,0.4747864270521134,1.2266718858891839
+xmlab113/source.jpg,67,65,Organ,Does the picture contain liver?,0.20132958919484933,0.65580995419255
+xmlab113/source.jpg,67,66,Organ,Does the picture contain lung?,0.034413684155713664,0.5873682111378266
+xmlab113/source.jpg,67,70,Size,"Which is the biggest in this image,lung,liver or heart?",0.4764084454860167,1.2369192329350887
+xmlab124/source.jpg,5914,5911,Modality,What modality is used to take this image?,0.7361350711896397,2.4126072839071497
+xmlab124/source.jpg,5914,5912,Position,Which part of the body does this image belong to?,0.7356620864496337,2.408080677725162
+xmlab124/source.jpg,5914,5913,Size,What is the largest organ in the picture?,0.7358026024439692,2.409177211963601
+xmlab129/source.jpg,3562,3558,Modality,What modality is used to take this image?,0.7332466042699248,2.4371512001250433
+xmlab129/source.jpg,3562,3559,Position,Which part of the body does this image belong to?,0.7329884993778115,2.4343607790699067
+xmlab129/source.jpg,3562,3561,Size,What is the largest organ in the picture?,0.7313985731178558,2.421359524507757
+xmlab145/source.jpg,199,196,Modality,What modality is used to take this image?,0.7513322395694457,2.45216314791845
+xmlab145/source.jpg,199,197,Position,Which part of the body does this image belong to?,0.7510045442703889,2.4488951839741886
+xmlab145/source.jpg,199,198,Size,What is the largest organ in the picture?,0.7508663016609969,2.4475878907789235
+xmlab150/source.jpg,224,220,Modality,What modality is used to take this image?,0.7126342830987051,2.4742931944778053
+xmlab150/source.jpg,224,221,Position,Which part of the body does this image belong to?,0.7119694353548742,2.468205188335766
+xmlab150/source.jpg,224,223,Size,What is the largest organ in the picture?,0.712192392996559,2.4700399390251624
+xmlab159/source.jpg,4205,4201,Modality,What modality is used to take this image?,0.7369749802803336,2.4195085581255205
+xmlab159/source.jpg,4205,4202,Position,Which part of the body does this image belong to?,0.7366496345107469,2.4161840533837693
+xmlab159/source.jpg,4205,4204,Size,What is the largest organ in the picture?,0.7364364166589502,2.4142537317329307
+xmlab163/source.jpg,4980,4976,Modality,What modality is used to take this image?,0.7719783068389672,2.5444697958944014
+xmlab163/source.jpg,4980,4977,Position,Which part of the body does this image belong to?,0.7715674302063479,2.5405981561296533
+xmlab163/source.jpg,4980,4979,Size,What is the largest organ in the picture?,0.7713509253517143,2.538582365806539
+xmlab169/source.jpg,6871,6867,Modality,What modality is used to take this image?,0.7772312974489938,2.554993406381882
+xmlab169/source.jpg,6871,6868,Position,Which part of the body does this image belong to?,0.7782125307772648,2.5618244080141075
+xmlab169/source.jpg,6871,6870,Size,What is the largest organ in the picture?,0.7759660955628772,2.542307015357721
+xmlab175/source.jpg,300,296,Modality,What modality is used to take this image?,0.7556928718840188,2.4642398444775235
+xmlab175/source.jpg,300,297,Position,Which part of the body does this image belong to?,0.7552872721057853,2.460667370237051
+xmlab175/source.jpg,300,299,Size,What is the largest organ in the picture?,0.7545628565690163,2.4538104376637198
+xmlab179/source.jpg,324,320,Modality,What modality is used to take this image?,0.7715214428130166,2.5112859355907573
+xmlab179/source.jpg,324,321,Position,Which part of the body does this image belong to?,0.7709748253126004,2.506181954857392
+xmlab179/source.jpg,324,323,Size,What is the largest organ in the picture?,0.7709722375209895,2.5059134694833407
+xmlab187/source.jpg,383,379,Modality,What modality is used to take this image?,0.7660078988465825,2.5267503969017095
+xmlab187/source.jpg,383,380,Position,Which part of the body does this image belong to?,0.7661263678352419,2.5271704390199936
+xmlab187/source.jpg,383,382,Size,What is the largest organ in the picture?,0.7659143744620485,2.5251190816426017
+xmlab191/source.jpg,3586,3582,Modality,What modality is used to take this image?,0.7589059445028697,2.4710811140729576
+xmlab191/source.jpg,3586,3583,Position,Which part of the body does this image belong to?,0.7586383967358237,2.468346182684009
+xmlab191/source.jpg,3586,3585,Size,What is the largest organ in the picture?,0.758214272741813,2.4643182542013498
+xmlab194/source.jpg,427,423,Modality,What modality is used to take this image?,0.7336539185553156,2.474646386232461
+xmlab194/source.jpg,427,424,Position,Which part of the body does this image belong to?,0.733249179271731,2.4710141944769766
+xmlab194/source.jpg,427,426,Size,What is the largest organ in the picture?,0.7324478418051662,2.4635355317108476
+xmlab202/source.jpg,487,480,Modality,What modality is used to take this image?,0.06406581234390873,0.35177594258565054
+xmlab202/source.jpg,487,481,Position,Which part of the body does this image belong to?,0.06254087317589574,0.3365132411404988
+xmlab202/source.jpg,487,483,Size,What is the largest organ in the picture?,0.007204960377191538,0.025631318987402063
+xmlab202/source.jpg,487,484,Organ,Does the picture contain liver?,0.10543981492969468,0.09612896455016823
+xmlab202/source.jpg,487,485,Organ,Does the picture contain kidney?,0.30223072161030107,0.2949219838267789
+xmlab202/source.jpg,487,486,Organ,Does the picture contain spleen?,0.3674182986548893,0.32846811575334933
+xmlab202/source.jpg,487,488,Position,Where is the liver?,0.3845415622864343,1.4138429726960269
+xmlab202/source.jpg,487,490,Quantity,How many kidneys in this image?,0.3585249076020871,0.5313237795325595
+xmlab202/source.jpg,487,492,Size,"Which is bigger in this image, liver or spleen?",0.18595188787847583,0.45476159638565017
+xmlab202/source.jpg,487,493,Organ,What is the organ on the left side of this image?,0.17590608659072116,0.43554173958724185
+xmlab230/source.jpg,728,719,Modality,What modality is used to take this image?,0.1087410303023274,0.566062478218213
+xmlab230/source.jpg,728,720,Position,Which part of the body does this image belong to?,0.10777311727587147,0.553860621780142
+xmlab230/source.jpg,728,722,Size,What is the largest organ in the picture?,0.08919002920812957,0.18516016850403438
+xmlab230/source.jpg,728,723,Organ,Does the picture contain liver?,0.13029420012464743,0.02636296742518074
+xmlab230/source.jpg,728,724,Organ,Does the picture contain kidney?,0.2189065399062985,0.05407789387846429
+xmlab230/source.jpg,728,725,Organ,Does the picture contain spleen?,0.37068093733416785,0.11427054386824342
+xmlab230/source.jpg,728,726,Organ,Does the picture contain lung?,0.30777913431204873,0.09936892405510556
+xmlab230/source.jpg,728,727,Organ,Does the picture contain heart?,0.21826094003204544,0.05401485774402215
+xmlab230/source.jpg,728,729,Position,Where is the liver?,0.34777654844664496,1.30385792608773
+xmlab230/source.jpg,728,731,Quantity,How many kidneys in this image?,0.1753087358875789,0.18708227782520148
+xmlab230/source.jpg,728,732,Size,"Which is bigger in this image, liver or kidney?",0.5169187858697031,1.0736086149081137
+xmlab230/source.jpg,728,733,Organ,What is the organ on the left side of this image?,0.3723747092986166,0.6813862412829181
+xmlab230/source.jpg,728,734,Organ,What is the organ on the top of the body in this image?,0.6121133226101745,1.88821264381853
+xmlab230/source.jpg,728,735,Plane,What is the scanning plane of this image?,0.07808534571524628,0.43388412158727735
+xmlab230/source.jpg,728,736,Shape,What is the shape of the kidney in the picture?,0.17933039448363342,0.39584990838034906
+xmlab233/source.jpg,756,747,Modality,What modality is used to take this image?,0.0669661047805461,0.3666666549601555
+xmlab233/source.jpg,756,748,Position,Which part of the body does this image belong to?,0.06617724621594367,0.35710766853892134
+xmlab233/source.jpg,756,750,Size,What is the largest organ in the picture?,0.018001147944661122,0.0041989332156317505
+xmlab233/source.jpg,756,751,Organ,Does the picture contain liver?,0.11892626317472577,0.10648877969129866
+xmlab233/source.jpg,756,752,Organ,Does the picture contain kidney?,0.2692789240503085,0.2622278306099717
+xmlab233/source.jpg,756,753,Organ,Does the picture contain spleen?,0.38543087616570104,0.31741051394833764
+xmlab233/source.jpg,756,754,Organ,Does the picture contain lung?,0.42195800786896287,0.3144736787393049
+xmlab233/source.jpg,756,755,Organ,Does the picture contain heart?,0.2792488291139795,0.2694213286728918
+xmlab233/source.jpg,756,757,Position,Where is the liver?,0.39258666923513863,1.4640307430172328
+xmlab233/source.jpg,756,759,Quantity,How many kidneys in this image?,0.32903797009533164,0.4898233783586514
+xmlab233/source.jpg,756,760,Size,"Which is bigger in this image, kidney or spleen?",0.34270754633481837,0.8063878675072866
+xmlab233/source.jpg,756,761,Organ,What is the rightmost organ in this image?,0.47619830718518985,0.9797472846717645
+xmlab233/source.jpg,756,762,Organ,What is the organ on the left side of this image?,0.21909927706964316,0.5083865963220429
+xmlab233/source.jpg,756,763,Organ,What is the organ on the top of the body in this image?,0.6060798868732309,1.618568722949538
+xmlab233/source.jpg,756,764,Plane,What is the scanning plane of this image?,0.05703312055033616,0.3139691766181731
+xmlab233/source.jpg,756,765,Shape,What is the shape of the kidney in the picture?,0.2321384006309073,0.6484376381667445
+xmlab270/source.jpg,3660,3651,Modality,What modality is used to take this image?,0.05496650311686124,0.30598082965440987
+xmlab270/source.jpg,3660,3652,Position,Which part of the body does this image belong to?,0.05228182616594401,0.28334182969366417
+xmlab270/source.jpg,3660,3654,Size,What is the largest organ in the picture?,0.00023730707579228127,0.049713271811693216
+xmlab270/source.jpg,3660,3655,Organ,Does the picture contain liver?,0.10153300297928114,0.12172862844600418
+xmlab270/source.jpg,3660,3656,Organ,Does the picture contain kidney?,0.29675056052700466,0.33256079683498785
+xmlab270/source.jpg,3660,3657,Organ,Does the picture contain spleen?,0.3634890309193388,0.3761306096507
+xmlab270/source.jpg,3660,3658,Organ,Does the picture contain lung?,0.4108401115070833,0.3729705420349193
+xmlab270/source.jpg,3660,3659,Organ,Does the picture contain heart?,0.3309968465125207,0.3509733509672138
+xmlab270/source.jpg,3660,3661,Position,Where is the liver?,0.4765130179007787,1.6886367360381807
+xmlab270/source.jpg,3660,3663,Quantity,How many kidneys in this image?,0.45307255299278637,0.6157446436190719
+xmlab270/source.jpg,3660,3664,Size,"Which is bigger in this image, liver or lung?",0.019997875401352894,0.038852894194273846
+xmlab270/source.jpg,3660,3665,Organ,What is the rightmost organ in this image?,0.3663775709526299,0.8529221018573618
+xmlab270/source.jpg,3660,3666,Organ,What organ is the gray part on the left of the image?,0.005233731174663081,0.03371060802956327
+xmlab270/source.jpg,3660,3667,Plane,What is the scanning plane of this image?,0.04860609979264763,0.27023601702711086
+xmlab271/source.jpg,6202,6193,Modality,What modality is used to take this image?,0.06384875175620564,0.3592108808570697
+xmlab271/source.jpg,6202,6194,Position,Which part of the body does this image belong to?,0.06245029893228615,0.3448428868420836
+xmlab271/source.jpg,6202,6196,Size,What is the largest organ in the picture?,0.022105683734558568,0.01655856714813897
+xmlab271/source.jpg,6202,6197,Organ,Does the picture contain liver?,0.14074545418679751,0.13976245364141088
+xmlab271/source.jpg,6202,6198,Organ,Does the picture contain kidney?,0.24144168939981192,0.2462595920522827
+xmlab271/source.jpg,6202,6199,Organ,Does the picture contain spleen?,0.4253448430748966,0.32828681156064515
+xmlab271/source.jpg,6202,6200,Organ,Does the picture contain lung?,0.37891715770728274,0.3157590553217651
+xmlab271/source.jpg,6202,6201,Organ,Does the picture contain heart?,0.25390983761507535,0.2562280273769671
+xmlab271/source.jpg,6202,6203,Position,Where is the liver?,0.36509735129447507,1.3801842490959455
+xmlab271/source.jpg,6202,6205,Quantity,How many kidneys in this image?,0.29273173444233047,0.44642664614045285
+xmlab271/source.jpg,6202,6206,Size,"Which is the biggest in this image, liver, spleen or kidney?",0.11889898069682825,0.2874151738211697
+xmlab271/source.jpg,6202,6207,Organ,What organ is the gray part on the left of the image?,0.023678600159330543,0.000145995161963286
+xmlab271/source.jpg,6202,6208,Plane,What is the scanning plane of this image?,0.05540224053997689,0.3132064035707545
+xmlab271/source.jpg,6202,6209,Shape,What is the shape of the kidney in the picture?,0.21396258488594144,0.5409192349218093
+xmlab271/source.jpg,6202,6210,Position,Which is the kidney?,0.08908306744555605,0.5058599167029847
+xmlab275/source.jpg,1120,1111,Modality,What modality is used to take this image?,0.08445406133539446,0.4495013848353667
+xmlab275/source.jpg,1120,1112,Position,Which part of the body does this image belong to?,0.0817858700216314,0.42470533660493237
+xmlab275/source.jpg,1120,1114,Size,What is the largest organ in the picture?,0.009377556698454415,0.002969695790159821
+xmlab275/source.jpg,1120,1115,Organ,Does the picture contain liver?,0.16282856848732252,0.10853392276554563
+xmlab275/source.jpg,1120,1116,Organ,Does the picture contain kidney?,0.19398637830644094,0.13916716631685133
+xmlab275/source.jpg,1120,1117,Organ,Does the picture contain spleen?,0.37551646306168374,0.23885385020872008
+xmlab275/source.jpg,1120,1118,Organ,Does the picture contain lung?,0.39566229439480594,0.23881917129974284
+xmlab275/source.jpg,1120,1119,Organ,Does the picture contain heart?,0.24302375429970635,0.1805292495567098
+xmlab275/source.jpg,1120,1121,Position,Where is the liver?,0.3536386073491373,1.3203647905670994
+xmlab275/source.jpg,1120,1123,Quantity,How many kidneys in this image?,0.2812107440350008,0.3913073848026023
+xmlab275/source.jpg,1120,1124,Organ,What is the lower right organ in this image?,0.5897961835918126,1.6728254974018992
+xmlab275/source.jpg,1120,1125,Organ,What organ is the gray part on the left of the image?,0.01127869324143127,0.03313184891720111
+xmlab275/source.jpg,1120,1126,Organ,What is the organ on the top of the body in this image?,0.6647661516539345,1.9983356750336534
+xmlab275/source.jpg,1120,1127,Plane,What is the scanning plane of this image?,0.07634363784585352,0.40248481426997185
+xmlab275/source.jpg,1120,1128,Shape,What is the shape of the kidney in the picture?,0.20511194663272114,0.413022054938879
+xmlab275/source.jpg,1120,1129,Position,Which is the kidney?,0.031005167049713345,0.23951851649497413
+xmlab301/source.jpg,1376,1368,Modality,Is this a CT?,0.4851720230964741,1.8852351726168335
+xmlab301/source.jpg,1376,1369,Plane,Is this a coronal plane?,0.6388633933824346,2.131929482237519
+xmlab301/source.jpg,1376,1370,Position,Which part do the organs in this image locate from the aspect of the whole body?,0.7220261288682814,2.3735620660159937
+xmlab301/source.jpg,1376,1373,Organ,What organ system is primarily present in this image?,0.7292951537591393,2.417192493646033
+xmlab301/source.jpg,1376,1374,Organ,Which organ system is imaged?,0.7296130292836707,2.4188450793288307
+xmlab301/source.jpg,1376,1378,Color,What color does the left lung show in the picture?,0.7026446886781799,2.293877823913928
+xmlab301/source.jpg,1376,1379,Quantity,How many existing heart in this image?,0.6336690790668126,2.0799131033861302
+xmlab306/source.jpg,5172,5164,Modality,Is this image taken via CT?,0.2312317019584884,1.7184588355895891
+xmlab306/source.jpg,5172,5165,Plane,Is this a transverse plane?,0.36498628034877245,1.771871830907625
+xmlab306/source.jpg,5172,5166,Position,Which part do the organs in this image locate from the aspect of the whole body?,0.7162790025954731,2.348578803878165
+xmlab306/source.jpg,5172,5169,Organ,Which organs appear in pairs?,0.7222253418682656,2.38852101452062
+xmlab306/source.jpg,5172,5170,Organ,What organ system is primarily present in this image?,0.7253085032813679,2.401480514876808
+xmlab306/source.jpg,5172,5174,Color,What color does the left lung show in the picture?,0.6830074212512549,2.226424054423275
+xmlab306/source.jpg,5172,5175,Quantity,How many lungs are shown in this image?,0.6979935737797339,2.280145889310085
+xmlab351/source.jpg,5763,5755,Modality,Is this a X-Ray?,0.4093737134127392,1.8059071716079664
+xmlab351/source.jpg,5763,5756,Plane,What is the scanning plane of this image?,0.7354324688728965,2.4206717087619776
+xmlab351/source.jpg,5763,5757,Position,Which part of the human body is the organ located in the image?,0.7360647074694312,2.423695628085186
+xmlab351/source.jpg,5763,5760,Organ,What is the organ system visualized?,0.737604169191697,2.4385600105610883
+xmlab351/source.jpg,5763,5761,Organ,What organ system is primarily present in this image?,0.7341527078637347,2.4128876414788514
+xmlab351/source.jpg,5763,5765,Color,What color is the lung in the picture?,0.712241985428352,2.2931287499839845
+xmlab351/source.jpg,5763,5766,Quantity,How many lungs are shown in this image?,0.7111808130296544,2.304256358338897
+xmlab366/source.jpg,3805,3798,Modality,What modality is shown in this image?,0.6960714290850863,2.3679217352040527
+xmlab366/source.jpg,3805,3799,Plane,Is this a transverse section?,0.35545281904927584,1.668822153384519
+xmlab366/source.jpg,3805,3800,Position,Do the organs in the image exist in the abdomen?,0.448051592818107,1.8065701218928012
+xmlab366/source.jpg,3805,3803,Organ,What organ system is primarily present in this image?,0.6918314526180284,2.3388321599288013
+xmlab366/source.jpg,3805,3804,Organ,Which organ system is imaged?,0.6940022394510145,2.351812451649881
+xmlab366/source.jpg,3805,3808,Color,What color does the right lung show in the picture?,0.6526884840703491,2.1633410024441044
+xmlab366/source.jpg,3805,3809,Quantity,How many lungs are shown in this image?,0.6784992019072814,2.2709326906411644
+xmlab435/source.jpg,2267,2261,Modality,What modality is shown in this image?,0.6788360707826682,1.7272001446255543
+xmlab435/source.jpg,2267,2262,Modality,"Which kind of weighting is this image generated with, t1 or t2?",0.45324921864561435,1.0979917376987363
+xmlab435/source.jpg,2267,2263,Plane,Is this a transverse plane?,0.24666765645975058,1.0533711565715156
+xmlab435/source.jpg,2267,2264,Position,Do the organs in the image exist in the neck?,0.28687419851379586,1.0675974753553652
+xmlab435/source.jpg,2267,2266,Organ,What is the organ system visualized?,0.6712464254940593,1.6858241494470134
+xmlab44/source.jpg,2302,2296,Modality,What modality is used to take this image?,0.668317443064112,1.7886079956254597
+xmlab44/source.jpg,2302,2297,Position,Which part of the body does this image belong to?,0.40398473297237636,1.1569620315528688
+xmlab44/source.jpg,2302,2298,Modality,What is the mr weighting in this image?,0.5637422867491776,1.4324055752093572
+xmlab44/source.jpg,2302,2299,Organ,What is the main organ in the image?,0.6624169573564215,1.7462586896407455
+xmlab44/source.jpg,2302,2300,Size,What is the largest organ in the picture?,0.6603177985242417,1.7321356942293962
+xmlab44/source.jpg,2302,2301,Organ,Does the picture contain brian?,0.6220772329905538,1.6026881535981545
+xmlab459/source.jpg,2419,2413,Modality,Is this a CT scan?,0.35304803308810817,1.2037397054772996
+xmlab459/source.jpg,2419,2414,Modality,"Which kind of weighting is this image generated with, t1 or t2?",0.40595014531990425,1.141176004578255
+xmlab459/source.jpg,2419,2415,Plane,Is this sagittal plane?,0.49785454906936866,1.3399233344111967
+xmlab459/source.jpg,2419,2416,Position,Do the organs in the image exist in the pelvic cavity?,0.34615715352178256,1.1932343458760004
+xmlab459/source.jpg,2419,2418,Organ,Which organ system is imaged?,0.6649025668018974,1.6599505959161678
+xmlab501/source.jpg,2618,2612,Modality,Is this image taken via CT?,0.3438841524486788,1.0329966312505747
+xmlab501/source.jpg,2618,2613,Modality,What is the mr weighting in this image?,0.31259144890256024,0.9697944302420849
+xmlab501/source.jpg,2618,2614,Plane,In what plane is this image scanned?,0.6228426938197951,1.6454114366221944
+xmlab501/source.jpg,2618,2615,Position,Which part of the body does this image belong to?,0.3298050807694097,0.9555198520442234
+xmlab501/source.jpg,2618,2617,Organ,What is the organ system visualized?,0.6211371579109377,1.6335203832417269
+xmlab508/source.jpg,4714,4708,Modality,How was this image taken?,0.3243656729370976,0.8947519285258895
+xmlab508/source.jpg,4714,4709,Modality,What type of MRI is shown in this image?,0.021160463802379126,0.4419210779452666
+xmlab508/source.jpg,4714,4710,Plane,In what plane is this image scanned?,0.4142373431094192,1.3399982470795486
+xmlab508/source.jpg,4714,4711,Position,Where does the image represent in the body?,0.40855158012569304,1.296587270704078
+xmlab508/source.jpg,4714,4713,Organ,Is this a study of the abdomen?,0.07147842162162699,0.7038771597400825
+xmlab66/source.jpg,3327,3321,Modality,What modality is used to take this image?,0.6968361062764201,1.8128357446853454
+xmlab66/source.jpg,3327,3322,Position,Which part of the body does this image belong to?,0.49750125781478133,1.2414094237884519
+xmlab66/source.jpg,3327,3323,Modality,What is the mr weighting in this image?,0.5746326906951909,1.42113066399709
+xmlab66/source.jpg,3327,3324,Organ,What is the main organ in the image?,0.6914664250126397,1.7733123291604909
+xmlab66/source.jpg,3327,3325,Size,What is the largest organ in the picture?,0.686724616459309,1.7436317403137194
+xmlab66/source.jpg,3327,3326,Organ,Does the picture contain brian?,0.6486884543500324,1.6232299335446834
+xmlab80/source.jpg,3420,3413,Modality,What modality is used to take this image?,0.4912579634918571,1.3301122763894675
+xmlab80/source.jpg,3420,3414,Position,Which part of the body does this image belong to?,0.4916773136922998,1.3178934534686737
+xmlab80/source.jpg,3420,3415,Organ,What is the main organ in the image?,0.46170957591757894,1.1717164211109057
+xmlab80/source.jpg,3420,3416,Size,What is the largest organ in the picture?,0.5002057878457757,1.3660380651076862
+xmlab80/source.jpg,3420,3417,Organ,Does the picture contain liver?,0.006781719591529567,0.6680313882796433
+xmlab80/source.jpg,3420,3418,Organ,Does the picture contain lung?,0.3064288570965303,0.9038853900854966
+xmlab80/source.jpg,3420,3419,Organ,Does the picture contain heart?,0.0999544299914345,0.7193816842260442
+xmlab80/source.jpg,3420,3423,Size,"Which is the biggest in this image,lung,liver or heart?",0.47986107467713873,1.2719376343142912
+xmlab96/source.jpg,5630,5623,Modality,What modality is used to take this image?,0.4638717345533234,1.1251419672610166
+xmlab96/source.jpg,5630,5624,Position,Which part of the body does this image belong to?,0.4729441552345617,1.1611432852106007
+xmlab96/source.jpg,5630,5625,Organ,What is the main organ in the image?,0.3095716559349667,0.6665918631342613
+xmlab96/source.jpg,5630,5626,Size,What is the largest organ in the picture?,0.48154816045790616,1.1995478209233879
+xmlab96/source.jpg,5630,5627,Organ,Does the picture contain liver?,0.046610146009827935,0.5214544689888877
+xmlab96/source.jpg,5630,5628,Organ,Does the picture contain lung?,0.31346534389871283,0.7797187394140304
+xmlab96/source.jpg,5630,5629,Organ,Does the picture contain heart?,0.004384223630981454,0.5429119862580924
+xmlab96/source.jpg,5630,5633,Size,"Which is the biggest in this image,lung,liver or heart?",0.47827152554315433,1.1808845855082828
