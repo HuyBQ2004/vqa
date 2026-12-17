@@ -13,3 +13,5 @@ DATA/
 major_revision/round4/inputs.csv
 major_revision/round4/references.csv
 major_revision/round4/**/*.npy
+major_revision/round5/rad_inputs.csv
+major_revision/round5/rad_labels.csv
