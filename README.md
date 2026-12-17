@@ -2,6 +2,16 @@
 
 Reproduction package for *Visual Sensitivity for Failure Detection in Medical VQA — A Controlled Study of Question Mix and Image Dependence*. The primary PathVQA test includes 6,109 questions on 858 images. Adding mean-color sensitivity to the joint uncertainty baseline changes correctness AUROC by +0.000125 (paired 95% image-bootstrap interval -0.000051 to +0.000300).
 
+## Combined artifact for all five revisions
+
+[Download all rounds](https://github.com/HuyBQ2004/vqa/archive/refs/heads/main.zip) or clone this repository. This is the complete artifact. The smaller MedVQA_reproducibility.zip file is retained as the original frozen baseline.
+
+* [Guide and version history](combined/README.md)
+* [Evidence for the twelve review topics](combined/index.tsv)
+* [Concordance of original and final reference numbers](combined/references.tsv)
+
+Run python combined/verify_all.py using the environment in major_revision/versions.txt. The offline check covers the original ZIP contents, the four additional manifests and saved-score checks.
+
 ## Round 5
 
 The [new analyses](major_revision/round5/README.md) include [held-out MORQA evaluation](major_revision/round5/validation.csv), [fixed-score PathVQA results](major_revision/round5/path_metrics.csv) and [local VQA-RAD edits with two generators](major_revision/round5/rad_vlm_metrics.csv). BERTScore was selected on development but discriminated weakly on held-out encounters. The transferred labels are automatic. VQA-RAD uses 38 calibration questions and 111 test questions on 20 separate images. Run python verify.py from major_revision/round5 to check the saved scores.
@@ -12,11 +22,11 @@ The [external evaluations](major_revision/round4/README.md) include [MedGemma an
 
 ## Round 3
 
-The [third-round release](major_revision/round3/README.md) includes an expanded MedGemma and LLaVA-Med pilot with six new test images and four calibration images, a separate plan for 100 test images, five-fold liver controls, uncertainty-matched question interactions and mathematical bounds for label changes. See [pilot results](major_revision/round3/pilot_vlm_metrics.csv) and [control contrasts](major_revision/round3/interaction.csv). The 100-image run and clinical adjudication are pending.
+The [third-round release](major_revision/round3/README.md) includes an expanded MedGemma and LLaVA-Med pilot with six new test images and four calibration images, a separate plan for 100 test images, five-fold liver controls, uncertainty-matched question interactions and mathematical bounds for label changes. See [pilot results](major_revision/round3/pilot_vlm_metrics.csv) and [control contrasts](major_revision/round3/interaction.csv). The 100-image PathVQA run is a plan. The later analyses use previously published physician ratings on different systems.
 
 ## Round 2
 
-The [Round 2 analyses](major_revision/round2/README.md) include a four-image PathVQA pilot, repeated GRU training seeds, segmentation and question controls, within-modality shuffling, and a MeSH lexical check. Run score.py in that directory to recompute [the pilot results](major_revision/round2/vlm_metrics.csv). The pilot does not establish performance on a larger population. Independent clinician judgments are pending.
+The [Round 2 analyses](major_revision/round2/README.md) include a four-image PathVQA pilot, repeated GRU training seeds, segmentation and question controls, within-modality shuffling, and a MeSH lexical check. Run score.py in that directory to recompute [the pilot results](major_revision/round2/vlm_metrics.csv). The pilot does not establish performance on a larger population. The sampling forms document the original proposal. The later work uses published MORQA ratings.
 
 ## Original revision archive
 

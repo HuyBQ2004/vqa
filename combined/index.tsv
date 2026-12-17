@@ -1,0 +1,13 @@
+Review ID	Versions	Scope	Paths from repository root
+01	I–V	VLM generation and scoring	major_revision/pilot_scored.csv|major_revision/round2/vlm_metrics.csv|major_revision/round3/pilot_vlm_metrics.csv|major_revision/round4/rad12/metrics.csv|major_revision/round5/rad_vlm_metrics.csv|major_revision/round5/rad_diagnostics.csv
+02	I–V	Reference-free inference	major_revision/protocol.md|major_revision/pathvqa.py|major_revision/round5/infer.py
+03	I–III	Anatomical controls	major_revision/controls.csv|major_revision/round2/anatomy.py|major_revision/round3/liver_qc.csv|major_revision/round3/oof_kl.csv
+04	I–III	Question mix and text baselines	major_revision/strata.csv|major_revision/text_joint.csv|major_revision/identical_questions.csv|major_revision/round2/group_detection.csv
+05	I–IV	Image dependence and question interactions	major_revision/shuffled.csv|major_revision/round2/group_shuffling.csv|major_revision/round3/interaction.csv|major_revision/round3/robustness.csv|major_revision/round4/rad12/metrics.csv
+06	I–V	Study scope and claims	major_revision/protocol.md|major_revision/audit_test.csv|major_revision/round3/interaction.csv
+07	I–V	Controlled comparisons and training seeds	major_revision/protocol.md|major_revision/pathvqa_results.csv|major_revision/round2/seeds.py|major_revision/round2/seed2027_results.csv|major_revision/round2/seed2028_results.csv|major_revision/round3/folds.csv
+08	I–III	Correlation and feature ablation	major_revision/rho.csv|major_revision/audit_path.py|major_revision/audit_test.csv
+09	I–V	Equivalence margins and selective prediction	major_revision/protocol.md|major_revision/M1_coverage.csv|major_revision/M2_mean_coverage.csv|major_revision/round5/path_metrics.csv|major_revision/round5/path_curves.csv.gz
+10	I–V	Medical terminology and external physician ratings	major_revision/round2/mesh_pairs.csv|major_revision/round3/label_bounds.csv|major_revision/round4/morqa_summary.csv|major_revision/round5/validation.csv|major_revision/round5/selection.json|major_revision/round5/path_labels.csv
+11	I–V	Interpretation and limits	major_revision/audit_test.csv|major_revision/rho.csv|major_revision/round3/interaction.csv|major_revision/round5/path_metrics.csv|major_revision/round5/rad_vlm_metrics.csv
+12	I–V	Provenance and saved-score replay	major_revision/pathvqa_manifest.csv|major_revision/pathvqa_predictions.csv|major_revision/versions.txt|major_revision/protocol.md|major_revision/verify_primary.py|major_revision/round5/manifest.csv|major_revision/round5/verify.py

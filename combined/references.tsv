@@ -1,0 +1,30 @@
+Final number	Round 5 number	Reference
+1	1	B. Liu, L.-M. Zhan, L. Xu, L. Ma, Y. Yang, and X.-M. Wu, “SLAKE: A semantically-labeled knowledge-enhanced dataset for medical visual question answering,” in Proc. IEEE Int. Symp. Biomed. Imaging (ISBI), 2021, pp. 1650–1654, doi: 10.1109/ISBI48211.2021.9434010.
+2	2	S. Zhang et al., “A multimodal biomedical foundation model trained from fifteen million image-text pairs,” NEJM AI, vol. 2, no. 1, 2025, doi: 10.1056/AIoa2400640.
+3	3	R. Cadene, C. Dancette, H. Ben-Younes, M. Cord, and D. Parikh, “RUBi: Reducing unimodal biases for visual question answering,” in Advances in Neural Information Processing Systems, vol. 32, 2019.
+4	4	C. Clark, M. Yatskar, and L. Zettlemoyer, “Don’t take the easy way out: Ensemble based methods for avoiding known dataset biases,” in Proc. EMNLP-IJCNLP, 2019, pp. 4067–4080, doi: 10.18653/v1/D19-1418.
+5	5	Q. Chen, W. He, and H. Xu, “De-biasing multi-question learning in medical visual question answering via semanticaware natural direct effect subtraction,” in Proc. Int. Joint Conf. Neural Networks (IJCNN), 2026, pp. 1–8, doi: 10.1109/IJCNN69854.2026.11728509.
+6	6	A. Ramakrishnan, A. Agrawal, and S. Lee, “Overcoming language priors in visual question answering with adversarial regularization,” in Advances in Neural Information Processing Systems, vol. 31, 2018.
+7	24	Google, “MedGemma 1.5 4B IT,” model card. https://huggingface.co/google/medgemma-1.5-4b-it
+8	25	Microsoft, “LLaVA-Med v1.5 Mistral 7B,” model card. https://huggingface.co/microsoft/llava-med-v1.5-mistral-7b
+9	21	J. J. Lau, S. Gayen, A. Ben Abacha, and D. Demner-Fushman, “A dataset of clinically generated visual questions and answers about radiology images,” Scientific Data, vol. 5, 180251, 2018, doi: 10.1038/sdata.2018.251.
+10	7	M. Sundararajan, A. Taly, and Q. Yan, “Axiomatic attribution for deep networks,” in Proc. Int. Conf. Machine Learning, 2017, pp. 3319–3328.
+11	8	R. Achtibat et al., “AttnLRP: Attention-aware layer-wise relevance propagation for Transformers,” in Proc. Int. Conf. Machine Learning, 2024, pp. 135–168.
+12	9	L. Cai, H. Fang, N. Xu, and B. Ren, “Counterfactual causaleffect intervention for interpretable medical visual question answering,” IEEE Trans. Med. Imaging, vol. 43, no. 12, pp. 4430– 4441, 2024, doi: 10.1109/TMI.2024.3425533.
+13	10	L. Fan, X. Gong, C. Zheng, and Y. Ou, “Tri-VQA:Triangular reasoning medical visual question answering for multiattribute analysis,” in Proc. IEEE Int. Conf. Bioinformatics and Biomedicine (BIBM), 2024, pp. 1485–1488, doi: 10.1109/BIBM62325.2024.10822825.
+14	11	Y. Fang, Z. Jin, X. Xing, S. Walsh, and G. Yang, “Decoding decision reasoning: A counterfactual-powered model for knowledge discovery,” in Proc. IEEE Int. Symp. Biomed. Imaging (ISBI), 2024, pp. 1–5, doi: 10.1109/ISBI56570.2024.10635275.
+15	12	W. Yang, H. Xue, Q. Peng, H. Hu, Q. Huang, and T. Zhang, “Making medical vision-language models think causally across modalities with retrieval-augmented crossmodal reasoning,” in Proc. IEEE Int. Conf. Acoust., Speech Signal Process. (ICASSP), 2026, pp. 7817–7821, doi: 10.1109/ICASSP55912.2026.11462104.
+16	13	Y. Zhang, Y. Hu, C. Cai, Y.-A. Huang, Z.-A. Huang, and K. C. Tan, “Anti-confounding hashing: Enhancing radiological image retrieval via debiased weighting and counterfactual reasoning,” IEEE Trans. Neural Netw. Learn. Syst., vol. 36, no. 8, pp. 15055–15069, 2025, doi: 10.1109/TNNLS.2025.3526760.
+17	14	Z. Huang, Z. Zhu, Z. Huang, Y. Zhang, H. Zhang, and X. Wu, “Med-CAP: Counterfactual evidence and adaptive prior suppression for robust medical visual question answering,” in Medical Image Computing and Computer Assisted Intervention (MICCAI), 2026, pp. 313–323, doi: 10.1007/978-3-032-38059- 3_30.
+18	15	T. Padhi et al., “Cross-modal grounding for calibrated confidence in vision language models,” in Proc. 1st Workshop Grounding Language Models (GroundLM), 2026, pp. 480–504, doi: 10.18653/2026.groundlm-1.39.
+19	16	D. Hendrycks and K. Gimpel, “A baseline for detecting misclassified and out-of-distribution examples in neural networks,” in ICLR, 2017, arXiv:1610.02136.
+20	17	C. Guo, G. Pleiss, Y. Sun, and K. Q. Weinberger, “On calibration of modern neural networks,” in ICML, 2017, pp. 1321–1330.
+21	18	Y. Geifman and R. El-Yaniv, “Selective classification for deep neural networks,” in Advances in Neural Information Processing Systems, vol. 30, 2017.
+22	19	J. Adebayo et al., “Sanity checks for saliency maps,” in NeurIPS, 2018.
+23	20	K. He, X. Zhang, S. Ren, and J. Sun, “Deep residual learning for image recognition,” in Proc. IEEE Conf. Computer Vision and Pattern Recognition, 2016, pp. 770–778, doi: 10.1109/CVPR.2016.90.
+24	22	X. He, Y. Zhang, L. Mou, E. Xing, and P. Xie, PathVQA: 30000+ questions for medical visual question answering, arXiv:2003.10286, 2020.
+25	26	U.S. National Library of Medicine, “Medical Subject Headings,” 2026 XML descriptor records, desc2026.gz. https://www.nlm.nih.gov/databases/download/mesh.html
+26	27	W. Yim, A. Ben Abacha, Z. Yu, R. Doerning, F. Xia, and M. Yetisgen, “MORQA: Benchmarking Evaluation Metrics for Medical Open-Ended Question Answering,” in Proc. LREC, 2026, pp. 5035–5054. https://aclanthology.org/2026.lrec-1.396/
+27	23	hop1um, BLIP-VQA-RAD, model checkpoint, Hugging Face, revision 9fcab76, 2024. https://huggingface.co/hop1um/blip-vqa-rad.
+28	28	T. Zhang, V. Kishore, F. Wu, K. Q. Weinberger, and Y. Artzi, “BERTScore: Evaluating Text Generation with BERT,” ICLR, 2020. https://arxiv.org/abs/1904.09675
+29	29	Qwen Team, “Qwen2.5-0.5B-Instruct-GGUF,” model release. https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF
