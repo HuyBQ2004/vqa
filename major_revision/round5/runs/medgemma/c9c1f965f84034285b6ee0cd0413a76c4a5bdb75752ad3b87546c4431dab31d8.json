@@ -1,0 +1,160 @@
+[
+ {
+  "row": 49,
+  "answer": "The hyperintensities are located in the periventricular white matter.",
+  "tokens": [
+   818,
+   10835,
+   92586,
+   1236,
+   659,
+   5628,
+   528,
+   506,
+   810,
+   39150,
+   37852,
+   2173,
+   4217,
+   236761,
+   107,
+   106
+  ],
+  "confidence": 0.6764111614723332,
+  "neg_entropy": -1.5598786327503331,
+  "prob_margin": 0.6022885549512433,
+  "seq_logp": -0.19819164396957686,
+  "tile": 1,
+  "target": 0.06610798395222467,
+  "control": 0.09652383124121461
+ },
+ {
+  "row": 50,
+  "answer": "The hyperintensities are located in the periventricular white matter.",
+  "tokens": [
+   818,
+   10835,
+   92586,
+   1236,
+   659,
+   5628,
+   528,
+   506,
+   810,
+   39150,
+   37852,
+   2173,
+   4217,
+   236761,
+   107,
+   106
+  ],
+  "confidence": 0.6431133205369935,
+  "neg_entropy": -1.746192895654447,
+  "prob_margin": 0.5639853796117298,
+  "seq_logp": -0.11961978550782787,
+  "tile": 2,
+  "control": 0.03553836197346724,
+  "target": 0.05403281253025541
+ },
+ {
+  "row": 60,
+  "answer": "MRI",
+  "tokens": [
+   99845,
+   106
+  ],
+  "confidence": 0.9145441877240562,
+  "neg_entropy": -0.4570015967034658,
+  "prob_margin": 0.8844330981412238,
+  "seq_logp": -0.2456469192068393,
+  "tile": 2,
+  "control": 0.00951508207990166,
+  "target": 0.008538441995294686
+ },
+ {
+  "row": 61,
+  "answer": "MRI",
+  "tokens": [
+   99845,
+   107,
+   106
+  ],
+  "confidence": 0.9094602155863036,
+  "neg_entropy": -0.4499690332344414,
+  "prob_margin": 0.8780376801014971,
+  "seq_logp": -0.21489487347049666,
+  "tile": 1,
+  "target": 0.007940281267064975,
+  "control": 0.0230544089203541
+ },
+ {
+  "row": 98,
+  "answer": "The hyperintensities likely represent white matter lesions.",
+  "tokens": [
+   818,
+   10835,
+   92586,
+   1236,
+   4547,
+   2754,
+   2173,
+   4217,
+   38821,
+   236761,
+   107,
+   106
+  ],
+  "confidence": 0.24569587926652625,
+  "neg_entropy": -2.907000180818824,
+  "prob_margin": 0.10720233534512666,
+  "seq_logp": -0.28261006147016915,
+  "tile": 2,
+  "control": 0.026114895670230055,
+  "target": 0.05487371917800147
+ },
+ {
+  "row": 99,
+  "answer": "The hyperintensities are signaling the presence of lesions or abnormalities in the brain.",
+  "tokens": [
+   818,
+   10835,
+   92586,
+   1236,
+   659,
+   26453,
+   506,
+   6219,
+   529,
+   38821,
+   653,
+   60585,
+   528,
+   506,
+   7875,
+   236761
+  ],
+  "confidence": 0.5223590111249209,
+  "neg_entropy": -2.1711007880674775,
+  "prob_margin": 0.41471781743125624,
+  "seq_logp": -0.4648731123816394,
+  "tile": 1,
+  "target": 0.04154954691414489,
+  "control": 0.05473596873964125
+ },
+ {
+  "row": 170,
+  "answer": "yes",
+  "tokens": [
+   4443,
+   106
+  ],
+  "confidence": 0.5444335367896408,
+  "neg_entropy": -0.7997871025189974,
+  "prob_margin": 0.10483684202878313,
+  "seq_logp": -0.41635729152181944,
+  "tile": 2,
+  "control": 0.06362866579995631,
+  "target": 0.4950331334162883
+ }
+]

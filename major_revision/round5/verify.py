@@ -38,7 +38,7 @@ if Path('rad_vlm_metrics.csv').exists():
     t=pd.read_csv('rad_'+r.model+'_'+r.scoring+'.csv',keep_default_na=False)
     assert len(t)==149 and t.img_name.nunique()==20 and t.groupby('img_name').split.nunique().max()==1
     assert np.allclose(t.delta_kl,t.target-t.control)
-    assert not set(t.img_name)&set(pd.read_csv('../round4/rad12/medgemma_scores.csv').img_name)
+    assert not set(t.img_name)&set(pd.read_csv('../round4/rad12/medgemma_scores.csv').image_id)
     g=t[t.split=='test']
     if r.group!='all':g=g[g.format==r.group]
     assert len(g)==r.n and g.correct.sum()==r.hits
@@ -46,3 +46,4 @@ if Path('rad_vlm_metrics.csv').exists():
         if g[name].eq('').any():assert pd.isna(getattr(r,'auc_'+name))
         else:check(g.correct.to_numpy(),g[name].to_numpy(float),r,name)
  print('VQA-RAD split, scores and descriptive metrics verified.')
+
