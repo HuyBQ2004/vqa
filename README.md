@@ -2,6 +2,10 @@
 
 Reproduction package for *Visual Sensitivity for Failure Detection in Medical VQA — A Controlled Study of Question Mix and Image Dependence*. The primary PathVQA test includes 6,109 questions on 858 images. Adding mean-color sensitivity to the joint uncertainty baseline changes correctness AUROC by +0.000125 (paired 95% image-bootstrap interval -0.000051 to +0.000300).
 
+## Round 4
+
+The [external evaluations](major_revision/round4/README.md) include [MedGemma and LLaVA-Med outputs](major_revision/round4/rad12/metrics.csv) on 88 VQA-RAD questions and an [independent scoring analysis](major_revision/round4/morqa_summary.csv) of 279 published wound-care answers with two physician ratings. The physicians evaluated the systems in MORQA. The local model outputs have reference-based scores only. A [Round 3 replay](major_revision/round4/audit3.json) verified 161 files before and after reanalysis.
+
 ## Round 3
 
 The [third-round release](major_revision/round3/README.md) includes an expanded MedGemma and LLaVA-Med pilot with six new test images and four calibration images, a separate plan for 100 test images, five-fold liver controls, uncertainty-matched question interactions and mathematical bounds for label changes. See [pilot results](major_revision/round3/pilot_vlm_metrics.csv) and [control contrasts](major_revision/round3/interaction.csv). The 100-image run and clinical adjudication are pending.

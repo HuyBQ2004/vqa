@@ -1,0 +1,193 @@
+[
+ {
+  "row": 171,
+  "answer": "No, the sigmoid colon is not visualized at this axial section",
+  "ids": [
+   1770,
+   28725,
+   272,
+   4819,
+   28719,
+   806,
+   8039,
+   349,
+   459,
+   8809,
+   1332,
+   438,
+   456,
+   6056,
+   505,
+   4211
+  ],
+  "seq_lp": -0.07527802065929509,
+  "maxprob": 0.4648921965980432,
+  "first": 1770
+ },
+ {
+  "row": 444,
+  "answer": "The patient received intravenous contrast.",
+  "ids": [
+   415,
+   7749,
+   3874,
+   7677,
+   3146,
+   607,
+   9349,
+   28723,
+   28705,
+   2
+  ],
+  "seq_lp": -0.2453311112394901,
+  "maxprob": 0.9980355033949452,
+  "first": 415
+ },
+ {
+  "row": 445,
+  "answer": "The patient had both intravenous (IV) and oral contrast.",
+  "ids": [
+   415,
+   7749,
+   553,
+   1560,
+   7677,
+   3146,
+   607,
+   325,
+   6042,
+   28731,
+   304,
+   21210,
+   9349,
+   28723,
+   28705,
+   2
+  ],
+  "seq_lp": -0.3339652004175662,
+  "maxprob": 0.53970894994372,
+  "first": 415
+ },
+ {
+  "row": 455,
+  "answer": "The image shows a mass located in the sigmoid colon.",
+  "ids": [
+   415,
+   3469,
+   4370,
+   264,
+   3042,
+   5651,
+   297,
+   272,
+   4819,
+   28719,
+   806,
+   8039,
+   28723,
+   28705,
+   2
+  ],
+  "seq_lp": -0.3554201504815284,
+  "maxprob": 0.5891590748180113,
+  "first": 415
+ },
+ {
+  "row": 456,
+  "answer": "The CT scan shows multiple diverticula in the sigmoid colon.",
+  "ids": [
+   415,
+   22023,
+   12794,
+   4370,
+   5166,
+   890,
+   2035,
+   294,
+   3712,
+   297,
+   272,
+   4819,
+   28719,
+   806,
+   8039,
+   28723
+  ],
+  "seq_lp": -0.4674143441776991,
+  "maxprob": 0.9591822367948781,
+  "first": 415
+ },
+ {
+  "row": 493,
+  "answer": "The internal morphologic features of this mass are not visible in the image.",
+  "ids": [
+   415,
+   5757,
+   18087,
+   1165,
+   294,
+   4190,
+   302,
+   456,
+   3042,
+   460,
+   459,
+   9141,
+   297,
+   272,
+   3469,
+   28723
+  ],
+  "seq_lp": -0.3031250420727924,
+  "maxprob": 0.9713529532623784,
+  "first": 415
+ },
+ {
+  "row": 494,
+  "answer": "The image shows a cystic mass.",
+  "ids": [
+   415,
+   3469,
+   4370,
+   264,
+   277,
+   827,
+   294,
+   3042,
+   28723,
+   28705,
+   2
+  ],
+  "seq_lp": -0.29973410285941093,
+  "maxprob": 0.7552055649059319,
+  "first": 415
+ },
+ {
+  "row": 334,
+  "first": 851
+ },
+ {
+  "row": 1441,
+  "first": 851
+ },
+ {
+  "row": 1442,
+  "first": 851
+ },
+ {
+  "row": 1476,
+  "first": 415
+ },
+ {
+  "row": 1477,
+  "first": 415
+ },
+ {
+  "row": 1501,
+  "first": 5592
+ },
+ {
+  "row": 1502,
+  "first": 5592
+ }
+]

@@ -1,0 +1,276 @@
+[
+ {
+  "row": 265,
+  "answer": "The mass appears to be heterogeneous in appearance.",
+  "ids": [
+   415,
+   3042,
+   8045,
+   298,
+   347,
+   23402,
+   23239,
+   297,
+   9293,
+   28723,
+   28705,
+   2
+  ],
+  "seq_lp": -0.17594322954364283,
+  "maxprob": 0.9850184104396236,
+  "first": 415
+ },
+ {
+  "row": 336,
+  "answer": "Yes, the liver, spleen, n, stomach, and esophag",
+  "ids": [
+   5592,
+   28725,
+   272,
+   24824,
+   28725,
+   668,
+   26943,
+   28725,
+   307,
+   28725,
+   11752,
+   28725,
+   304,
+   1037,
+   3126,
+   357
+  ],
+  "seq_lp": -0.3405239040877822,
+  "maxprob": 0.7276979260649254,
+  "first": 5592
+ },
+ {
+  "row": 626,
+  "answer": "Yes, the mass is compressing the inferior vena cava.",
+  "ids": [
+   5592,
+   28725,
+   272,
+   3042,
+   349,
+   25595,
+   288,
+   272,
+   24797,
+   363,
+   3594,
+   277,
+   1750,
+   28723,
+   28705,
+   2
+  ],
+  "seq_lp": -0.14288942317657738,
+  "maxprob": 0.7376037812828073,
+  "first": 5592
+ },
+ {
+  "row": 627,
+  "answer": "Yes, the inferior vena cava appears to be compressed by the tum",
+  "ids": [
+   5592,
+   28725,
+   272,
+   24797,
+   363,
+   3594,
+   277,
+   1750,
+   8045,
+   298,
+   347,
+   623,
+   10025,
+   486,
+   272,
+   14284
+  ],
+  "seq_lp": -0.11471815635248642,
+  "maxprob": 0.661254146742611,
+  "first": 5592
+ },
+ {
+  "row": 961,
+  "answer": "Yes, the arterial contrast phase was selected in the image.",
+  "ids": [
+   5592,
+   28725,
+   272,
+   597,
+   360,
+   505,
+   9349,
+   6896,
+   403,
+   5937,
+   297,
+   272,
+   3469,
+   28723,
+   28705,
+   2
+  ],
+  "seq_lp": -0.2098908103697324,
+  "maxprob": 0.5324842298992278,
+  "first": 5592
+ },
+ {
+  "row": 972,
+  "answer": "Yes, the gastric cardia is included in this plane of section.",
+  "ids": [
+   5592,
+   28725,
+   272,
+   5135,
+   434,
+   294,
+   4148,
+   515,
+   349,
+   4658,
+   297,
+   456,
+   8573,
+   302,
+   4211,
+   28723
+  ],
+  "seq_lp": -0.22968186413056565,
+  "maxprob": 0.5081009484736011,
+  "first": 5592
+ },
+ {
+  "row": 1438,
+  "answer": "No, there is no evidence of portal venous congestion in the image",
+  "ids": [
+   1770,
+   28725,
+   736,
+   349,
+   708,
+   5566,
+   302,
+   21474,
+   6780,
+   607,
+   379,
+   5111,
+   296,
+   297,
+   272,
+   3469
+  ],
+  "seq_lp": -0.10546784280519964,
+  "maxprob": 0.5614648496392451,
+  "first": 1770
+ },
+ {
+  "row": 1449,
+  "answer": "Yes, the portal vein appears to be engorged in the image.",
+  "ids": [
+   5592,
+   28725,
+   272,
+   21474,
+   1773,
+   262,
+   8045,
+   298,
+   347,
+   2536,
+   1909,
+   286,
+   297,
+   272,
+   3469,
+   28723
+  ],
+  "seq_lp": -0.09004002321384574,
+  "maxprob": 0.6544402613795534,
+  "first": 5592
+ },
+ {
+  "row": 1549,
+  "answer": "No, there is no evidence of ectopic tissue present in surrounding organs",
+  "ids": [
+   1770,
+   28725,
+   736,
+   349,
+   708,
+   5566,
+   302,
+   317,
+   310,
+   22773,
+   18983,
+   2169,
+   297,
+   12028,
+   2247,
+   509
+  ],
+  "seq_lp": -0.12128807801840161,
+  "maxprob": 0.5258781123281044,
+  "first": 1770
+ },
+ {
+  "row": 1560,
+  "answer": "No, there is no evidence of metastatic tissue on organs surrounding the",
+  "ids": [
+   1770,
+   28725,
+   736,
+   349,
+   708,
+   5566,
+   302,
+   1424,
+   529,
+   1711,
+   18983,
+   356,
+   2247,
+   509,
+   12028,
+   272
+  ],
+  "seq_lp": -0.1163505604553416,
+  "maxprob": 0.40424859660260026,
+  "first": 1770
+ },
+ {
+  "row": 171,
+  "first": 1770
+ },
+ {
+  "row": 444,
+  "first": 415
+ },
+ {
+  "row": 445,
+  "first": 415
+ },
+ {
+  "row": 455,
+  "first": 415
+ },
+ {
+  "row": 456,
+  "first": 415
+ },
+ {
+  "row": 493,
+  "first": 415
+ },
+ {
+  "row": 494,
+  "first": 415
+ }
+]

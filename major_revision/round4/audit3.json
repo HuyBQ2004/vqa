@@ -1,0 +1,8 @@
+{
+  "commit": "bfb40989e49161d6296d778cdf4de2fee24b48bf",
+  "before": "round2 81 digests verified\nround3 80 digests verified",
+  "primary": "6109 QA, 858 images: M1=0.857357, M2=0.857482, delta=+0.000125, 95% CI [-0.000051, +0.000300]",
+  "after": "round2 81 digests verified\nround3 80 digests verified",
+  "checked_vlm_rows": 12,
+  "tracked_differences": ""
+}

@@ -9,3 +9,7 @@ DATA/
 **/ratings_*.json
 **/adjudicate.csv
 **/Reviewer_*.html
+
+major_revision/round4/inputs.csv
+major_revision/round4/references.csv
+major_revision/round4/**/*.npy
